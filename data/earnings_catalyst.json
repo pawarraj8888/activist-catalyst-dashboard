@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T22:30:56.834316",
+  "last_updated": "2026-12-24T04:40:01.689684",
   "events": [
     {
       "ticker": "UNH",
@@ -1088,6 +1088,23 @@
       },
       "beat_rate": 1.0,
       "last_surprise": 8.9567
+    },
+    {
+      "ticker": "MU",
+      "earnings_date": "2027-03-24",
+      "implied_move": 0.2517,
+      "implied_move_pct": 25.17,
+      "stock_price": 771.03,
+      "straddle_cost": 194.08,
+      "options_expiry": "2027-04-16",
+      "avg_realized_move": 0.0171,
+      "avg_realized_pct": 1.71,
+      "mispricing": {
+        "ratio": 14.72,
+        "signal": "RICH"
+      },
+      "beat_rate": null,
+      "last_surprise": null
     },
     {
       "ticker": "SNPS",
