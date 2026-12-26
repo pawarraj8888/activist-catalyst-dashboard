@@ -1,1957 +1,18 @@
 {
-  "last_updated": "2026-12-26T04:19:44.250072",
+  "last_updated": "2026-12-26T12:20:07.922821",
   "data": {
-    "ILMN": {
-      "short_pct_float": 7.92,
-      "days_to_cover": 3.5,
-      "shares_short": 7325052,
-      "float_shares": 150740352,
-      "squeeze_risk": "LOW"
-    },
-    "SPB": {
-      "short_pct_float": 22.98,
-      "days_to_cover": 9.8,
-      "shares_short": 3888176,
-      "float_shares": 20257707,
-      "squeeze_risk": "HIGH"
-    },
-    "LPX": {
-      "short_pct_float": 11.1,
-      "days_to_cover": 7.8,
-      "shares_short": 7711249,
-      "float_shares": 58508772,
-      "squeeze_risk": "MEDIUM"
-    },
-    "V": {
-      "short_pct_float": 1.32,
-      "days_to_cover": 3.4,
-      "shares_short": 22695191,
-      "float_shares": 1699834616,
-      "squeeze_risk": "LOW"
-    },
-    "HUBB": {
-      "short_pct_float": 5.99,
-      "days_to_cover": 5.4,
-      "shares_short": 2748964,
-      "float_shares": 52558708,
-      "squeeze_risk": "LOW"
-    },
-    "IFF": {
-      "short_pct_float": 6.73,
-      "days_to_cover": 5.7,
-      "shares_short": 12199574,
-      "float_shares": 249737772,
-      "squeeze_risk": "LOW"
-    },
-    "HON": {
-      "short_pct_float": 2.59,
-      "days_to_cover": 2.9,
-      "shares_short": 8229865,
-      "float_shares": 297628339,
-      "squeeze_risk": "LOW"
-    },
-    "ESEA": {
-      "short_pct_float": 1.71,
-      "days_to_cover": 1.6,
-      "shares_short": 48508,
-      "float_shares": 2843107,
-      "squeeze_risk": "LOW"
-    },
-    "GEHC": {
-      "short_pct_float": 4.57,
-      "days_to_cover": 4.8,
-      "shares_short": 18223444,
-      "float_shares": 450681947,
-      "squeeze_risk": "LOW"
-    },
-    "TXT": {
-      "short_pct_float": 4.74,
-      "days_to_cover": 2.8,
-      "shares_short": 6914242,
-      "float_shares": 168149807,
-      "squeeze_risk": "LOW"
-    },
-    "GOOGL": {
-      "short_pct_float": 1.49,
-      "days_to_cover": 2.1,
-      "shares_short": 87515524,
-      "float_shares": 10952109900,
-      "squeeze_risk": "LOW"
-    },
-    "AMZN": {
-      "short_pct_float": 1.03,
-      "days_to_cover": 1.9,
-      "shares_short": 101693563,
-      "float_shares": 9838333888,
-      "squeeze_risk": "LOW"
-    },
-    "EFSC": {
-      "short_pct_float": 3.14,
-      "days_to_cover": 4.5,
-      "shares_short": 1097206,
-      "float_shares": 34505688,
-      "squeeze_risk": "LOW"
-    },
-    "GXO": {
-      "short_pct_float": 5.5,
-      "days_to_cover": 4.2,
-      "shares_short": 5467909,
-      "float_shares": 104120214,
-      "squeeze_risk": "LOW"
-    },
-    "ABT": {
-      "short_pct_float": 1.27,
-      "days_to_cover": 2.8,
-      "shares_short": 19663094,
-      "float_shares": 1721792423,
-      "squeeze_risk": "LOW"
-    },
-    "LNG": {
-      "short_pct_float": 2.3,
-      "days_to_cover": 2.0,
-      "shares_short": 4662198,
-      "float_shares": 202488601,
-      "squeeze_risk": "LOW"
-    },
-    "RYAN": {
-      "short_pct_float": 10.55,
-      "days_to_cover": 7.3,
-      "shares_short": 10845264,
-      "float_shares": 103810706,
-      "squeeze_risk": "MEDIUM"
-    },
-    "SJM": {
-      "short_pct_float": 5.24,
-      "days_to_cover": 3.6,
-      "shares_short": 5473426,
-      "float_shares": 104702164,
-      "squeeze_risk": "LOW"
-    },
-    "TFIN": {
-      "short_pct_float": 10.97,
-      "days_to_cover": 8.4,
-      "shares_short": 2127053,
-      "float_shares": 21326983,
-      "squeeze_risk": "MEDIUM"
-    },
-    "CAT": {
-      "short_pct_float": 2.58,
-      "days_to_cover": 3.1,
-      "shares_short": 10565863,
-      "float_shares": 456152752,
-      "squeeze_risk": "LOW"
-    },
-    "MRK": {
-      "short_pct_float": 1.24,
-      "days_to_cover": 2.6,
-      "shares_short": 30551730,
-      "float_shares": 2461227338,
-      "squeeze_risk": "LOW"
-    },
-    "CCI": {
-      "short_pct_float": 3.07,
-      "days_to_cover": 3.6,
-      "shares_short": 10954978,
-      "float_shares": 424477053,
-      "squeeze_risk": "LOW"
-    },
-    "REGN": {
-      "short_pct_float": 2.81,
-      "days_to_cover": 2.5,
-      "shares_short": 2746558,
-      "float_shares": 96279757,
-      "squeeze_risk": "LOW"
-    },
-    "BA": {
-      "short_pct_float": 0.02,
-      "days_to_cover": 0.0,
-      "shares_short": 174195,
-      "float_shares": 791419755,
-      "squeeze_risk": "LOW"
-    },
-    "BLK": {
-      "short_pct_float": 1.35,
-      "days_to_cover": 3.0,
-      "shares_short": 2042969,
-      "float_shares": 143377514,
-      "squeeze_risk": "LOW"
-    },
-    "RRBI": {
-      "short_pct_float": 6.96,
-      "days_to_cover": 5.4,
-      "shares_short": 385784,
-      "float_shares": 5222645,
-      "squeeze_risk": "LOW"
-    },
-    "ARW": {
-      "short_pct_float": 4.71,
-      "days_to_cover": 4.1,
-      "shares_short": 2075153,
-      "float_shares": 46945176,
-      "squeeze_risk": "LOW"
-    },
-    "SHAK": {
-      "short_pct_float": 15.86,
-      "days_to_cover": 4.2,
-      "shares_short": 5231671,
-      "float_shares": 38511656,
-      "squeeze_risk": "MEDIUM"
-    },
-    "XYL": {
-      "short_pct_float": 5.54,
-      "days_to_cover": 4.0,
-      "shares_short": 9771181,
-      "float_shares": 228612188,
-      "squeeze_risk": "LOW"
-    },
-    "SGI": {
-      "short_pct_float": 11.92,
-      "days_to_cover": 7.2,
-      "shares_short": 23117483,
-      "float_shares": 223344736,
-      "squeeze_risk": "MEDIUM"
-    },
-    "BWFG": {
-      "short_pct_float": 10.14,
-      "days_to_cover": 11.5,
-      "shares_short": 639066,
-      "float_shares": 5967824,
-      "squeeze_risk": "MEDIUM"
-    },
-    "OKE": {
-      "short_pct_float": 4.74,
-      "days_to_cover": 8.7,
-      "shares_short": 26539548,
-      "float_shares": 628748221,
-      "squeeze_risk": "LOW"
-    },
-    "SUI": {
-      "short_pct_float": 8.81,
-      "days_to_cover": 4.9,
-      "shares_short": 7599971,
-      "float_shares": 117731666,
-      "squeeze_risk": "LOW"
-    },
-    "MTDR": {
-      "short_pct_float": 12.41,
-      "days_to_cover": 9.0,
-      "shares_short": 14604373,
-      "float_shares": 115551959,
-      "squeeze_risk": "MEDIUM"
-    },
-    "SAIC": {
-      "short_pct_float": 6.49,
-      "days_to_cover": 5.8,
-      "shares_short": 2421828,
-      "float_shares": 41523584,
-      "squeeze_risk": "LOW"
-    },
-    "EFX": {
-      "short_pct_float": 6.43,
-      "days_to_cover": 5.5,
-      "shares_short": 6480647,
-      "float_shares": 116609954,
-      "squeeze_risk": "LOW"
-    },
-    "TPC": {
-      "short_pct_float": 4.69,
-      "days_to_cover": 3.7,
-      "shares_short": 1772411,
-      "float_shares": 48786243,
-      "squeeze_risk": "LOW"
-    },
-    "LKFN": {
-      "short_pct_float": 8.68,
-      "days_to_cover": 10.0,
-      "shares_short": 1741042,
-      "float_shares": 23672347,
-      "squeeze_risk": "LOW"
-    },
-    "THO": {
-      "short_pct_float": 12.41,
-      "days_to_cover": 5.2,
-      "shares_short": 4690358,
-      "float_shares": 49225758,
-      "squeeze_risk": "MEDIUM"
-    },
-    "ABG": {
-      "short_pct_float": 15.52,
-      "days_to_cover": 7.9,
-      "shares_short": 1620443,
-      "float_shares": 15643641,
-      "squeeze_risk": "MEDIUM"
-    },
-    "NTB": {
-      "short_pct_float": 2.26,
-      "days_to_cover": 4.1,
-      "shares_short": 881485,
-      "float_shares": 38865393,
-      "squeeze_risk": "LOW"
-    },
-    "BALL": {
-      "short_pct_float": 4.24,
-      "days_to_cover": 5.2,
-      "shares_short": 9459455,
-      "float_shares": 259312846,
-      "squeeze_risk": "LOW"
-    },
-    "RDDT": {
-      "short_pct_float": 16.9,
-      "days_to_cover": 6.1,
-      "shares_short": 24643208,
-      "float_shares": 141445020,
-      "squeeze_risk": "MEDIUM"
-    },
-    "LULU": {
-      "short_pct_float": 12.28,
-      "days_to_cover": 4.5,
-      "shares_short": 12752321,
-      "float_shares": 98926963,
-      "squeeze_risk": "MEDIUM"
-    },
-    "CTAS": {
-      "short_pct_float": 4.36,
-      "days_to_cover": 6.8,
-      "shares_short": 12931295,
-      "float_shares": 339208840,
-      "squeeze_risk": "LOW"
-    },
-    "ICFI": {
-      "short_pct_float": 3.09,
-      "days_to_cover": 2.5,
-      "shares_short": 544991,
-      "float_shares": 17635639,
-      "squeeze_risk": "LOW"
-    },
-    "WHR": {
-      "short_pct_float": 0.03,
-      "days_to_cover": null,
-      "shares_short": 18514,
-      "float_shares": 61674182,
-      "squeeze_risk": "LOW"
-    },
-    "AYI": {
-      "short_pct_float": 2.88,
-      "days_to_cover": 3.0,
-      "shares_short": 738053,
-      "float_shares": 29299081,
-      "squeeze_risk": "LOW"
-    },
-    "MU": {
-      "short_pct_float": 2.16,
-      "days_to_cover": 0.7,
-      "shares_short": 24407771,
-      "float_shares": 1126901301,
-      "squeeze_risk": "LOW"
-    },
-    "BMI": {
-      "short_pct_float": 17.62,
-      "days_to_cover": 10.0,
-      "shares_short": 3492886,
-      "float_shares": 28381130,
-      "squeeze_risk": "MEDIUM"
-    },
-    "HOOD": {
-      "short_pct_float": 5.2,
-      "days_to_cover": 2.1,
-      "shares_short": 40791534,
-      "float_shares": 787047386,
-      "squeeze_risk": "LOW"
-    },
-    "NMM": {
-      "short_pct_float": 5.59,
-      "days_to_cover": 6.3,
-      "shares_short": 1003610,
-      "float_shares": 15844989,
-      "squeeze_risk": "LOW"
-    },
-    "INTC": {
-      "short_pct_float": 3.37,
-      "days_to_cover": 1.1,
-      "shares_short": 179277408,
-      "float_shares": 4872473100,
-      "squeeze_risk": "LOW"
-    },
-    "NSP": {
-      "short_pct_float": 8.4,
-      "days_to_cover": 7.0,
-      "shares_short": 2587800,
-      "float_shares": 35728433,
-      "squeeze_risk": "LOW"
-    },
-    "MNPR": {
-      "short_pct_float": 24.9,
-      "days_to_cover": 7.5,
-      "shares_short": 1157995,
-      "float_shares": 4532441,
-      "squeeze_risk": "HIGH"
-    },
-    "TFX": {
-      "short_pct_float": 11.89,
-      "days_to_cover": 4.0,
-      "shares_short": 2890143,
-      "float_shares": 39500633,
-      "squeeze_risk": "MEDIUM"
-    },
-    "AXP": {
-      "short_pct_float": 2.03,
-      "days_to_cover": 3.8,
-      "shares_short": 10515586,
-      "float_shares": 517619219,
-      "squeeze_risk": "LOW"
-    },
-    "MRVL": {
-      "short_pct_float": 4.79,
-      "days_to_cover": 1.1,
-      "shares_short": 35980548,
-      "float_shares": 875178992,
-      "squeeze_risk": "LOW"
-    },
-    "NVT": {
-      "short_pct_float": 4.24,
-      "days_to_cover": 2.2,
-      "shares_short": 6020945,
-      "float_shares": 160773910,
-      "squeeze_risk": "LOW"
-    },
-    "HCA": {
-      "short_pct_float": 3.7,
-      "days_to_cover": 3.8,
-      "shares_short": 4930224,
-      "float_shares": 136937389,
-      "squeeze_risk": "LOW"
-    },
-    "ENVA": {
-      "short_pct_float": 8.72,
-      "days_to_cover": 6.1,
-      "shares_short": 1700199,
-      "float_shares": 23390928,
-      "squeeze_risk": "LOW"
-    },
-    "HLNE": {
-      "short_pct_float": 9.54,
-      "days_to_cover": 5.7,
-      "shares_short": 3504194,
-      "float_shares": 40520000,
-      "squeeze_risk": "LOW"
-    },
-    "AWI": {
-      "short_pct_float": 4.01,
-      "days_to_cover": 2.6,
-      "shares_short": 1432028,
-      "float_shares": 41125233,
-      "squeeze_risk": "LOW"
-    },
-    "ARES": {
-      "short_pct_float": 13.28,
-      "days_to_cover": 7.6,
-      "shares_short": 14266955,
-      "float_shares": 219981918,
-      "squeeze_risk": "MEDIUM"
-    },
-    "CBZ": {
-      "short_pct_float": 3.36,
-      "days_to_cover": 1.6,
-      "shares_short": 1774483,
-      "float_shares": 49790383,
-      "squeeze_risk": "LOW"
-    },
-    "MCB": {
-      "short_pct_float": 7.38,
-      "days_to_cover": 5.4,
-      "shares_short": 850886,
-      "float_shares": 11801215,
-      "squeeze_risk": "LOW"
-    },
-    "NEE": {
-      "short_pct_float": 0.0,
-      "days_to_cover": null,
-      "shares_short": 40565,
-      "float_shares": 2092712949,
-      "squeeze_risk": "LOW"
-    },
-    "AMR": {
-      "short_pct_float": 17.67,
-      "days_to_cover": 6.8,
-      "shares_short": 1544158,
-      "float_shares": 10714497,
-      "squeeze_risk": "MEDIUM"
-    },
-    "AMGN": {
-      "short_pct_float": 2.75,
-      "days_to_cover": 5.0,
-      "shares_short": 14856353,
-      "float_shares": 539445620,
-      "squeeze_risk": "LOW"
-    },
-    "MDLZ": {
-      "short_pct_float": 2.97,
-      "days_to_cover": 3.8,
-      "shares_short": 33553553,
-      "float_shares": 1262572516,
-      "squeeze_risk": "LOW"
-    },
-    "NKE": {
-      "short_pct_float": 8.23,
-      "days_to_cover": 3.1,
-      "shares_short": 78625986,
-      "float_shares": 1179701460,
-      "squeeze_risk": "LOW"
-    },
-    "AMG": {
-      "short_pct_float": 4.69,
-      "days_to_cover": 3.3,
-      "shares_short": 846026,
-      "float_shares": 23688979,
-      "squeeze_risk": "LOW"
-    },
-    "STZ": {
-      "short_pct_float": 6.56,
-      "days_to_cover": 5.2,
-      "shares_short": 9727861,
-      "float_shares": 153204154,
-      "squeeze_risk": "LOW"
-    },
-    "SAFT": {
-      "short_pct_float": 3.84,
-      "days_to_cover": 3.2,
-      "shares_short": 407882,
-      "float_shares": 13597650,
-      "squeeze_risk": "LOW"
-    },
-    "TEAM": {
-      "short_pct_float": 3.0,
-      "days_to_cover": 1.3,
-      "shares_short": 4716991,
-      "float_shares": 155831509,
-      "squeeze_risk": "LOW"
-    },
-    "GS": {
-      "short_pct_float": 2.01,
-      "days_to_cover": 2.2,
-      "shares_short": 5776427,
-      "float_shares": 298216315,
-      "squeeze_risk": "LOW"
-    },
-    "ERIE": {
-      "short_pct_float": 9.95,
-      "days_to_cover": 11.9,
-      "shares_short": 2492275,
-      "float_shares": 25150381,
-      "squeeze_risk": "LOW"
-    },
-    "ELV": {
-      "short_pct_float": 2.85,
-      "days_to_cover": 3.3,
-      "shares_short": 5503432,
-      "float_shares": 215576247,
-      "squeeze_risk": "LOW"
-    },
-    "NDAQ": {
-      "short_pct_float": 2.23,
-      "days_to_cover": 2.5,
-      "shares_short": 8374074,
-      "float_shares": 492396250,
-      "squeeze_risk": "LOW"
-    },
-    "TMCI": {
-      "short_pct_float": 3.46,
-      "days_to_cover": 5.2,
-      "shares_short": 1812475,
-      "float_shares": 48365937,
-      "squeeze_risk": "LOW"
-    },
-    "MTH": {
-      "short_pct_float": 8.79,
-      "days_to_cover": 5.5,
-      "shares_short": 3833094,
-      "float_shares": 62705702,
-      "squeeze_risk": "LOW"
-    },
-    "PNFP": {
-      "short_pct_float": 4.27,
-      "days_to_cover": 3.1,
-      "shares_short": 5732848,
-      "float_shares": 148650236,
-      "squeeze_risk": "LOW"
-    },
-    "LLY": {
-      "short_pct_float": 0.8,
-      "days_to_cover": 2.4,
-      "shares_short": 7151399,
-      "float_shares": 888464724,
-      "squeeze_risk": "LOW"
-    },
-    "CROX": {
-      "short_pct_float": 9.45,
-      "days_to_cover": 2.6,
-      "shares_short": 3153637,
-      "float_shares": 43854885,
-      "squeeze_risk": "LOW"
-    },
-    "PAYX": {
-      "short_pct_float": 6.37,
-      "days_to_cover": 7.8,
-      "shares_short": 20336426,
-      "float_shares": 319657721,
-      "squeeze_risk": "LOW"
-    },
-    "CMS": {
-      "short_pct_float": 0.01,
-      "days_to_cover": 0.0,
-      "shares_short": 23789,
-      "float_shares": 311609005,
-      "squeeze_risk": "LOW"
-    },
-    "SON": {
-      "short_pct_float": 12.61,
-      "days_to_cover": 10.8,
-      "shares_short": 9721360,
-      "float_shares": 97746576,
-      "squeeze_risk": "MEDIUM"
-    },
-    "AXSM": {
-      "short_pct_float": 10.15,
-      "days_to_cover": 3.2,
-      "shares_short": 3452581,
-      "float_shares": 44682109,
-      "squeeze_risk": "MEDIUM"
-    },
-    "PTN": {
-      "short_pct_float": 20.81,
-      "days_to_cover": 8.4,
-      "shares_short": 276626,
-      "float_shares": 1434155,
-      "squeeze_risk": "HIGH"
-    },
-    "KLAC": {
-      "short_pct_float": 2.0,
-      "days_to_cover": 1.7,
-      "shares_short": 26098109,
-      "float_shares": 1300161066,
-      "squeeze_risk": "LOW"
-    },
-    "CB": {
-      "short_pct_float": 0.84,
-      "days_to_cover": 1.7,
-      "shares_short": 3190690,
-      "float_shares": 346201983,
-      "squeeze_risk": "LOW"
-    },
-    "CDW": {
-      "short_pct_float": 7.72,
-      "days_to_cover": 5.1,
-      "shares_short": 8315733,
-      "float_shares": 124345032,
-      "squeeze_risk": "LOW"
-    },
-    "AUGO": {
-      "short_pct_float": 14.44,
-      "days_to_cover": 5.7,
-      "shares_short": 4999426,
-      "float_shares": 40282189,
-      "squeeze_risk": "MEDIUM"
-    },
-    "PEP": {
-      "short_pct_float": 2.41,
-      "days_to_cover": 3.0,
-      "shares_short": 29531490,
-      "float_shares": 1359715807,
-      "squeeze_risk": "LOW"
-    },
-    "AJG": {
-      "short_pct_float": 2.81,
-      "days_to_cover": 4.9,
-      "shares_short": 7115907,
-      "float_shares": 253674468,
-      "squeeze_risk": "LOW"
-    },
-    "FRPT": {
-      "short_pct_float": 19.27,
-      "days_to_cover": 7.0,
-      "shares_short": 8093032,
-      "float_shares": 47191570,
-      "squeeze_risk": "MEDIUM"
-    },
-    "TCI": {
-      "short_pct_float": 1.54,
-      "days_to_cover": 1.3,
-      "shares_short": 29687,
-      "float_shares": 1072657,
-      "squeeze_risk": "LOW"
-    },
-    "SNEX": {
-      "short_pct_float": 5.49,
-      "days_to_cover": 3.2,
-      "shares_short": 4745299,
-      "float_shares": 109741649,
-      "squeeze_risk": "LOW"
-    },
-    "IT": {
-      "short_pct_float": 13.9,
-      "days_to_cover": 6.9,
-      "shares_short": 6190538,
-      "float_shares": 57271559,
-      "squeeze_risk": "MEDIUM"
-    },
-    "CDNL": {
-      "short_pct_float": 17.51,
-      "days_to_cover": 1.2,
-      "shares_short": 3444804,
-      "float_shares": 16628820,
-      "squeeze_risk": "MEDIUM"
-    },
-    "OKTA": {
-      "short_pct_float": 4.86,
-      "days_to_cover": 1.4,
-      "shares_short": 7266922,
-      "float_shares": 166970595,
-      "squeeze_risk": "LOW"
-    },
-    "MSCI": {
-      "short_pct_float": 2.48,
-      "days_to_cover": 2.8,
-      "shares_short": 1474559,
-      "float_shares": 67608255,
-      "squeeze_risk": "LOW"
-    },
-    "CINF": {
-      "short_pct_float": 2.98,
-      "days_to_cover": 6.0,
-      "shares_short": 3918918,
-      "float_shares": 150628935,
-      "squeeze_risk": "LOW"
-    },
-    "ITIC": {
-      "short_pct_float": 9.01,
-      "days_to_cover": 3.0,
-      "shares_short": 127722,
-      "float_shares": 1513111,
-      "squeeze_risk": "LOW"
-    },
-    "LQDA": {
-      "short_pct_float": 21.05,
-      "days_to_cover": 7.4,
-      "shares_short": 15310634,
-      "float_shares": 60518190,
-      "squeeze_risk": "HIGH"
-    },
-    "WEX": {
-      "short_pct_float": 11.82,
-      "days_to_cover": 6.3,
-      "shares_short": 2917752,
-      "float_shares": 30184971,
-      "squeeze_risk": "MEDIUM"
-    },
-    "MORN": {
-      "short_pct_float": 4.41,
-      "days_to_cover": 3.8,
-      "shares_short": 972035,
-      "float_shares": 19355093,
-      "squeeze_risk": "LOW"
-    },
-    "ENPH": {
-      "short_pct_float": 23.96,
-      "days_to_cover": 3.8,
-      "shares_short": 26356839,
-      "float_shares": 129781782,
-      "squeeze_risk": "HIGH"
-    },
-    "HRI": {
-      "short_pct_float": 13.19,
-      "days_to_cover": 8.2,
-      "shares_short": 3295727,
-      "float_shares": 30640424,
-      "squeeze_risk": "MEDIUM"
-    },
-    "NVDA": {
-      "short_pct_float": 1.44,
-      "days_to_cover": 0.9,
-      "shares_short": 333748482,
-      "float_shares": 23082720000,
-      "squeeze_risk": "LOW"
-    },
-    "WMT": {
-      "short_pct_float": 2.16,
-      "days_to_cover": 3.7,
-      "shares_short": 94948051,
-      "float_shares": 4835176089,
-      "squeeze_risk": "LOW"
-    },
-    "LRCX": {
-      "short_pct_float": 2.58,
-      "days_to_cover": 2.2,
-      "shares_short": 32195567,
-      "float_shares": 1244274250,
-      "squeeze_risk": "LOW"
-    },
-    "RSG": {
-      "short_pct_float": 2.43,
-      "days_to_cover": 3.6,
-      "shares_short": 4721699,
-      "float_shares": 303987724,
-      "squeeze_risk": "LOW"
-    },
-    "TMDX": {
-      "short_pct_float": 42.58,
-      "days_to_cover": 7.8,
-      "shares_short": 9507710,
-      "float_shares": 33580371,
-      "squeeze_risk": "HIGH"
-    },
-    "MTN": {
-      "short_pct_float": 23.91,
-      "days_to_cover": 7.0,
-      "shares_short": 5903945,
-      "float_shares": 31702955,
-      "squeeze_risk": "HIGH"
-    },
-    "PVH": {
-      "short_pct_float": 11.79,
-      "days_to_cover": 4.0,
-      "shares_short": 3555252,
-      "float_shares": 43169511,
-      "squeeze_risk": "MEDIUM"
-    },
-    "PVLA": {
-      "short_pct_float": 18.56,
-      "days_to_cover": 9.1,
-      "shares_short": 2403620,
-      "float_shares": 11014130,
-      "squeeze_risk": "MEDIUM"
-    },
-    "AMRZ": {
-      "short_pct_float": 3.17,
-      "days_to_cover": 4.0,
-      "shares_short": 16787856,
-      "float_shares": 472023536,
-      "squeeze_risk": "LOW"
-    },
-    "DUOL": {
-      "short_pct_float": 16.71,
-      "days_to_cover": 3.6,
-      "shares_short": 5932028,
-      "float_shares": 37733172,
-      "squeeze_risk": "MEDIUM"
-    },
-    "ABBV": {
-      "short_pct_float": 1.17,
-      "days_to_cover": 3.1,
-      "shares_short": 18611058,
-      "float_shares": 1764522977,
-      "squeeze_risk": "LOW"
-    },
-    "CMC": {
+    "EMN": {
       "short_pct_float": 6.77,
-      "days_to_cover": 5.4,
-      "shares_short": 5613675,
-      "float_shares": 109098070,
+      "days_to_cover": 4.1,
+      "shares_short": 5785998,
+      "float_shares": 113264106,
       "squeeze_risk": "LOW"
     },
-    "TSM": {
-      "short_pct_float": 0.67,
-      "days_to_cover": 1.9,
-      "shares_short": 32410950,
-      "float_shares": 37842996515,
-      "squeeze_risk": "LOW"
-    },
-    "L": {
-      "short_pct_float": 3.04,
-      "days_to_cover": 4.5,
-      "shares_short": 4971681,
-      "float_shares": 162489995,
-      "squeeze_risk": "LOW"
-    },
-    "PATK": {
-      "short_pct_float": 24.08,
-      "days_to_cover": 8.9,
-      "shares_short": 5341584,
-      "float_shares": 30734288,
-      "squeeze_risk": "HIGH"
-    },
-    "BSX": {
-      "short_pct_float": 2.4,
-      "days_to_cover": 2.5,
-      "shares_short": 34744571,
-      "float_shares": 1445197276,
-      "squeeze_risk": "LOW"
-    },
-    "NTRS": {
-      "short_pct_float": 2.9,
-      "days_to_cover": 4.5,
-      "shares_short": 4538920,
-      "float_shares": 178015258,
-      "squeeze_risk": "LOW"
-    },
-    "CR": {
-      "short_pct_float": 2.02,
-      "days_to_cover": 2.5,
-      "shares_short": 1001548,
-      "float_shares": 54227839,
-      "squeeze_risk": "LOW"
-    },
-    "AAPL": {
-      "short_pct_float": 1.14,
-      "days_to_cover": 3.2,
-      "shares_short": 164838306,
-      "float_shares": 14507477291,
-      "squeeze_risk": "LOW"
-    },
-    "MAA": {
-      "short_pct_float": 3.0,
-      "days_to_cover": 2.3,
-      "shares_short": 3461777,
-      "float_shares": 101919755,
-      "squeeze_risk": "LOW"
-    },
-    "ASND": {
-      "short_pct_float": 4.54,
-      "days_to_cover": 3.5,
-      "shares_short": 2512796,
-      "float_shares": 65541422,
-      "squeeze_risk": "LOW"
-    },
-    "FCN": {
-      "short_pct_float": 5.96,
-      "days_to_cover": 2.6,
-      "shares_short": 999802,
-      "float_shares": 26014516,
-      "squeeze_risk": "LOW"
-    },
-    "STC": {
-      "short_pct_float": 5.96,
-      "days_to_cover": 2.9,
-      "shares_short": 1523157,
-      "float_shares": 29881960,
-      "squeeze_risk": "LOW"
-    },
-    "TXN": {
-      "short_pct_float": 2.97,
-      "days_to_cover": 2.5,
-      "shares_short": 24414574,
-      "float_shares": 911577267,
-      "squeeze_risk": "LOW"
-    },
-    "CHD": {
-      "short_pct_float": 6.01,
-      "days_to_cover": 5.6,
-      "shares_short": 12334113,
-      "float_shares": 235345199,
-      "squeeze_risk": "LOW"
-    },
-    "BFC": {
-      "short_pct_float": 6.37,
-      "days_to_cover": 8.0,
-      "shares_short": 668198,
-      "float_shares": 9865004,
-      "squeeze_risk": "LOW"
-    },
-    "SXT": {
-      "short_pct_float": 6.76,
-      "days_to_cover": 4.0,
-      "shares_short": 1654575,
-      "float_shares": 42011415,
-      "squeeze_risk": "LOW"
-    },
-    "HWKN": {
-      "short_pct_float": 7.9,
-      "days_to_cover": 12.3,
-      "shares_short": 1331331,
-      "float_shares": 19914637,
-      "squeeze_risk": "LOW"
-    },
-    "DIS": {
-      "short_pct_float": 1.85,
-      "days_to_cover": 2.4,
-      "shares_short": 31569276,
-      "float_shares": 1705143098,
-      "squeeze_risk": "LOW"
-    },
-    "ISRG": {
-      "short_pct_float": 2.13,
-      "days_to_cover": 2.9,
-      "shares_short": 7361566,
-      "float_shares": 344619319,
-      "squeeze_risk": "LOW"
-    },
-    "ALSN": {
-      "short_pct_float": 3.72,
-      "days_to_cover": 3.3,
-      "shares_short": 2198367,
-      "float_shares": 81405412,
-      "squeeze_risk": "LOW"
-    },
-    "MSM": {
-      "short_pct_float": 4.51,
-      "days_to_cover": 2.3,
-      "shares_short": 2040487,
-      "float_shares": 40841880,
-      "squeeze_risk": "LOW"
-    },
-    "IONQ": {
-      "short_pct_float": 11.89,
-      "days_to_cover": 1.8,
-      "shares_short": 54819431,
-      "float_shares": 429686241,
-      "squeeze_risk": "MEDIUM"
-    },
-    "KO": {
-      "short_pct_float": 1.3,
-      "days_to_cover": 2.7,
-      "shares_short": 55377168,
-      "float_shares": 3873346824,
-      "squeeze_risk": "LOW"
-    },
-    "CME": {
-      "short_pct_float": 1.48,
-      "days_to_cover": 2.4,
-      "shares_short": 4747994,
-      "float_shares": 353101777,
-      "squeeze_risk": "LOW"
-    },
-    "CVCO": {
-      "short_pct_float": 5.72,
-      "days_to_cover": 3.1,
-      "shares_short": 355475,
-      "float_shares": 7519465,
-      "squeeze_risk": "LOW"
-    },
-    "MDGL": {
-      "short_pct_float": 15.91,
-      "days_to_cover": 5.0,
-      "shares_short": 3146258,
-      "float_shares": 15804232,
-      "squeeze_risk": "MEDIUM"
-    },
-    "KGS": {
-      "short_pct_float": 11.4,
-      "days_to_cover": 5.5,
-      "shares_short": 9153263,
-      "float_shares": 100719535,
-      "squeeze_risk": "MEDIUM"
-    },
-    "BAC": {
-      "short_pct_float": 0.0,
-      "days_to_cover": null,
-      "shares_short": 1040,
-      "float_shares": 6873229189,
-      "squeeze_risk": "LOW"
-    },
-    "META": {
-      "short_pct_float": 2.68,
+    "VRSK": {
+      "short_pct_float": 5.37,
       "days_to_cover": 3.4,
-      "shares_short": 59306095,
-      "float_shares": 2211225371,
-      "squeeze_risk": "LOW"
-    },
-    "SYK": {
-      "short_pct_float": 2.05,
-      "days_to_cover": 3.0,
-      "shares_short": 7490534,
-      "float_shares": 365931614,
-      "squeeze_risk": "LOW"
-    },
-    "CSW": {
-      "short_pct_float": 7.31,
-      "days_to_cover": 7.7,
-      "shares_short": 877109,
-      "float_shares": 16078880,
-      "squeeze_risk": "LOW"
-    },
-    "IBM": {
-      "short_pct_float": 2.55,
-      "days_to_cover": 3.5,
-      "shares_short": 21679661,
-      "float_shares": 943202210,
-      "squeeze_risk": "LOW"
-    },
-    "DE": {
-      "short_pct_float": 2.0,
-      "days_to_cover": 4.1,
-      "shares_short": 5391870,
-      "float_shares": 269014140,
-      "squeeze_risk": "LOW"
-    },
-    "CI": {
-      "short_pct_float": 2.67,
-      "days_to_cover": 2.8,
-      "shares_short": 6302426,
-      "float_shares": 262214033,
-      "squeeze_risk": "LOW"
-    },
-    "CLX": {
-      "short_pct_float": 8.59,
-      "days_to_cover": 4.2,
-      "shares_short": 9036156,
-      "float_shares": 120712477,
-      "squeeze_risk": "LOW"
-    },
-    "CVSA": {
-      "short_pct_float": 18.84,
-      "days_to_cover": 12.7,
-      "shares_short": 3669501,
-      "float_shares": 32338061,
-      "squeeze_risk": "MEDIUM"
-    },
-    "ZBRA": {
-      "short_pct_float": 3.39,
-      "days_to_cover": 1.8,
-      "shares_short": 1361584,
-      "float_shares": 46643419,
-      "squeeze_risk": "LOW"
-    },
-    "UPS": {
-      "short_pct_float": 3.08,
-      "days_to_cover": 4.3,
-      "shares_short": 23179750,
-      "float_shares": 750859751,
-      "squeeze_risk": "LOW"
-    },
-    "AIN": {
-      "short_pct_float": 3.88,
-      "days_to_cover": 4.2,
-      "shares_short": 809699,
-      "float_shares": 28215684,
-      "squeeze_risk": "LOW"
-    },
-    "MKL": {
-      "short_pct_float": 1.48,
-      "days_to_cover": 2.8,
-      "shares_short": 179335,
-      "float_shares": 11990036,
-      "squeeze_risk": "LOW"
-    },
-    "FOX": {
-      "short_pct_float": 4.29,
-      "days_to_cover": 8.5,
-      "shares_short": 9329429,
-      "float_shares": 344324930,
-      "squeeze_risk": "LOW"
-    },
-    "SRE": {
-      "short_pct_float": 2.28,
-      "days_to_cover": 2.6,
-      "shares_short": 13169368,
-      "float_shares": 652844058,
-      "squeeze_risk": "LOW"
-    },
-    "FCNCA": {
-      "short_pct_float": 5.34,
-      "days_to_cover": 6.4,
-      "shares_short": 460372,
-      "float_shares": 7932484,
-      "squeeze_risk": "LOW"
-    },
-    "HHH": {
-      "short_pct_float": 13.4,
-      "days_to_cover": 8.5,
-      "shares_short": 4188926,
-      "float_shares": 30444403,
-      "squeeze_risk": "MEDIUM"
-    },
-    "TJX": {
-      "short_pct_float": 1.53,
-      "days_to_cover": 2.0,
-      "shares_short": 16762923,
-      "float_shares": 1091539080,
-      "squeeze_risk": "LOW"
-    },
-    "PRIM": {
-      "short_pct_float": 12.7,
-      "days_to_cover": 4.5,
-      "shares_short": 4819760,
-      "float_shares": 52007092,
-      "squeeze_risk": "MEDIUM"
-    },
-    "CHTR": {
-      "short_pct_float": 40.76,
-      "days_to_cover": 4.6,
-      "shares_short": 16199858,
-      "float_shares": 110554767,
-      "squeeze_risk": "HIGH"
-    },
-    "ECL": {
-      "short_pct_float": 1.59,
-      "days_to_cover": 2.9,
-      "shares_short": 3899848,
-      "float_shares": 279904045,
-      "squeeze_risk": "LOW"
-    },
-    "CHMG": {
-      "short_pct_float": 4.95,
-      "days_to_cover": 4.0,
-      "shares_short": 208485,
-      "float_shares": 3304452,
-      "squeeze_risk": "LOW"
-    },
-    "MSTR": {
-      "short_pct_float": 7.5,
-      "days_to_cover": 1.3,
-      "shares_short": 30383777,
-      "float_shares": 402111151,
-      "squeeze_risk": "LOW"
-    },
-    "SIGI": {
-      "short_pct_float": 3.3,
-      "days_to_cover": 3.2,
-      "shares_short": 1468993,
-      "float_shares": 55346722,
-      "squeeze_risk": "LOW"
-    },
-    "HTO": {
-      "short_pct_float": 8.29,
-      "days_to_cover": 3.8,
-      "shares_short": 3147761,
-      "float_shares": 42958482,
-      "squeeze_risk": "LOW"
-    },
-    "GEF": {
-      "short_pct_float": 2.04,
-      "days_to_cover": 1.4,
-      "shares_short": 468381,
-      "float_shares": 26737300,
-      "squeeze_risk": "LOW"
-    },
-    "ITW": {
-      "short_pct_float": 3.17,
-      "days_to_cover": 7.6,
-      "shares_short": 8979199,
-      "float_shares": 257147002,
-      "squeeze_risk": "LOW"
-    },
-    "BAH": {
-      "short_pct_float": 8.02,
-      "days_to_cover": 3.1,
-      "shares_short": 7232667,
-      "float_shares": 116986084,
-      "squeeze_risk": "LOW"
-    },
-    "THFF": {
-      "short_pct_float": 4.42,
-      "days_to_cover": 4.0,
-      "shares_short": 499734,
-      "float_shares": 11293615,
-      "squeeze_risk": "LOW"
-    },
-    "CARR": {
-      "short_pct_float": 3.03,
-      "days_to_cover": 2.7,
-      "shares_short": 20397841,
-      "float_shares": 777980358,
-      "squeeze_risk": "LOW"
-    },
-    "CELC": {
-      "short_pct_float": 31.73,
-      "days_to_cover": 9.9,
-      "shares_short": 10412540,
-      "float_shares": 33320905,
-      "squeeze_risk": "HIGH"
-    },
-    "AMD": {
-      "short_pct_float": 2.73,
-      "days_to_cover": 1.0,
-      "shares_short": 45076565,
-      "float_shares": 1631722806,
-      "squeeze_risk": "LOW"
-    },
-    "HII": {
-      "short_pct_float": 3.68,
-      "days_to_cover": 3.5,
-      "shares_short": 1256133,
-      "float_shares": 38855163,
-      "squeeze_risk": "LOW"
-    },
-    "WAL": {
-      "short_pct_float": 0.03,
-      "days_to_cover": 0.0,
-      "shares_short": 35611,
-      "float_shares": 100405234,
-      "squeeze_risk": "LOW"
-    },
-    "NFLX": {
-      "short_pct_float": 2.26,
-      "days_to_cover": 2.3,
-      "shares_short": 92383214,
-      "float_shares": 4077417369,
-      "squeeze_risk": "LOW"
-    },
-    "XMTR": {
-      "short_pct_float": 7.23,
-      "days_to_cover": 3.9,
-      "shares_short": 3456727,
-      "float_shares": 52479893,
-      "squeeze_risk": "LOW"
-    },
-    "MP": {
-      "short_pct_float": 22.29,
-      "days_to_cover": 5.4,
-      "shares_short": 36530587,
-      "float_shares": 144395278,
-      "squeeze_risk": "HIGH"
-    },
-    "KMPR": {
-      "short_pct_float": 9.17,
-      "days_to_cover": 6.7,
-      "shares_short": 4822295,
-      "float_shares": 58258153,
-      "squeeze_risk": "LOW"
-    },
-    "MA": {
-      "short_pct_float": 0.89,
-      "days_to_cover": 2.7,
-      "shares_short": 7735371,
-      "float_shares": 863562035,
-      "squeeze_risk": "LOW"
-    },
-    "NHC": {
-      "short_pct_float": 5.82,
-      "days_to_cover": 8.1,
-      "shares_short": 739558,
-      "float_shares": 12713776,
-      "squeeze_risk": "LOW"
-    },
-    "COR": {
-      "short_pct_float": 2.38,
-      "days_to_cover": 3.0,
-      "shares_short": 3976377,
-      "float_shares": 179756585,
-      "squeeze_risk": "LOW"
-    },
-    "KKR": {
-      "short_pct_float": 2.74,
-      "days_to_cover": 3.6,
-      "shares_short": 18780698,
-      "float_shares": 685769817,
-      "squeeze_risk": "LOW"
-    },
-    "D": {
-      "short_pct_float": 3.2,
-      "days_to_cover": 4.7,
-      "shares_short": 24571495,
-      "float_shares": 877877311,
-      "squeeze_risk": "LOW"
-    },
-    "POST": {
-      "short_pct_float": 12.27,
-      "days_to_cover": 6.4,
-      "shares_short": 4449279,
-      "float_shares": 34868371,
-      "squeeze_risk": "MEDIUM"
-    },
-    "GPN": {
-      "short_pct_float": 5.29,
-      "days_to_cover": 4.4,
-      "shares_short": 11642904,
-      "float_shares": 219618612,
-      "squeeze_risk": "LOW"
-    },
-    "TMO": {
-      "short_pct_float": 1.42,
-      "days_to_cover": 2.9,
-      "shares_short": 5262734,
-      "float_shares": 369637745,
-      "squeeze_risk": "LOW"
-    },
-    "PLMR": {
-      "short_pct_float": 3.92,
-      "days_to_cover": 2.6,
-      "shares_short": 866043,
-      "float_shares": 25618380,
-      "squeeze_risk": "LOW"
-    },
-    "PANW": {
-      "short_pct_float": 2.9,
-      "days_to_cover": 2.9,
-      "shares_short": 23703170,
-      "float_shares": 815745600,
-      "squeeze_risk": "LOW"
-    },
-    "AVGO": {
-      "short_pct_float": 1.29,
-      "days_to_cover": 1.9,
-      "shares_short": 60409816,
-      "float_shares": 4726138029,
-      "squeeze_risk": "LOW"
-    },
-    "NVR": {
-      "short_pct_float": 10.27,
-      "days_to_cover": 4.4,
-      "shares_short": 177849,
-      "float_shares": 2601894,
-      "squeeze_risk": "MEDIUM"
-    },
-    "SCHW": {
-      "short_pct_float": 0.0,
-      "days_to_cover": null,
-      "shares_short": 43971,
-      "float_shares": 1624742833,
-      "squeeze_risk": "LOW"
-    },
-    "PFX": {
-      "short_pct_float": 0.16,
-      "days_to_cover": 2.7,
-      "shares_short": 2245,
-      "float_shares": 1374194,
-      "squeeze_risk": "LOW"
-    },
-    "DUK": {
-      "short_pct_float": 3.64,
-      "days_to_cover": 5.6,
-      "shares_short": 25503630,
-      "float_shares": 777517317,
-      "squeeze_risk": "LOW"
-    },
-    "DKS": {
-      "short_pct_float": 23.05,
-      "days_to_cover": 4.1,
-      "shares_short": 9994691,
-      "float_shares": 45498524,
-      "squeeze_risk": "HIGH"
-    },
-    "ITGR": {
-      "short_pct_float": 11.99,
-      "days_to_cover": 4.1,
-      "shares_short": 3432036,
-      "float_shares": 28900796,
-      "squeeze_risk": "MEDIUM"
-    },
-    "MIRM": {
-      "short_pct_float": 13.87,
-      "days_to_cover": 10.4,
-      "shares_short": 7045593,
-      "float_shares": 56743805,
-      "squeeze_risk": "MEDIUM"
-    },
-    "DLTR": {
-      "short_pct_float": 6.67,
-      "days_to_cover": 3.7,
-      "shares_short": 9891875,
-      "float_shares": 175907750,
-      "squeeze_risk": "LOW"
-    },
-    "UTHR": {
-      "short_pct_float": 4.22,
-      "days_to_cover": 3.2,
-      "shares_short": 1537858,
-      "float_shares": 38939724,
-      "squeeze_risk": "LOW"
-    },
-    "WDFC": {
-      "short_pct_float": 5.13,
-      "days_to_cover": 4.7,
-      "shares_short": 491806,
-      "float_shares": 13329672,
-      "squeeze_risk": "LOW"
-    },
-    "BRO": {
-      "short_pct_float": 6.68,
-      "days_to_cover": 7.5,
-      "shares_short": 16691501,
-      "float_shares": 284714315,
-      "squeeze_risk": "LOW"
-    },
-    "FTAI": {
-      "short_pct_float": 10.1,
-      "days_to_cover": 3.5,
-      "shares_short": 6454063,
-      "float_shares": 101031379,
-      "squeeze_risk": "MEDIUM"
-    },
-    "MMS": {
-      "short_pct_float": 11.38,
-      "days_to_cover": 4.7,
-      "shares_short": 3356002,
-      "float_shares": 51726453,
-      "squeeze_risk": "MEDIUM"
-    },
-    "TNC": {
-      "short_pct_float": 13.51,
-      "days_to_cover": 9.2,
-      "shares_short": 1560263,
-      "float_shares": 16599219,
-      "squeeze_risk": "MEDIUM"
-    },
-    "MELI": {
-      "short_pct_float": 2.68,
-      "days_to_cover": 1.9,
-      "shares_short": 1356134,
-      "float_shares": 50581720,
-      "squeeze_risk": "LOW"
-    },
-    "Q": {
-      "short_pct_float": 2.89,
-      "days_to_cover": 2.7,
-      "shares_short": 5240840,
-      "float_shares": 208476848,
-      "squeeze_risk": "LOW"
-    },
-    "JKHY": {
-      "short_pct_float": 5.9,
-      "days_to_cover": 4.0,
-      "shares_short": 3560956,
-      "float_shares": 69258784,
-      "squeeze_risk": "LOW"
-    },
-    "TBBK": {
-      "short_pct_float": 15.99,
-      "days_to_cover": 6.9,
-      "shares_short": 3979114,
-      "float_shares": 37444734,
-      "squeeze_risk": "MEDIUM"
-    },
-    "RLI": {
-      "short_pct_float": 8.75,
-      "days_to_cover": 9.4,
-      "shares_short": 7095182,
-      "float_shares": 81615824,
-      "squeeze_risk": "LOW"
-    },
-    "HSY": {
-      "short_pct_float": 10.29,
-      "days_to_cover": 5.8,
-      "shares_short": 12837955,
-      "float_shares": 90955685,
-      "squeeze_risk": "MEDIUM"
-    },
-    "CRSP": {
-      "short_pct_float": 16.89,
-      "days_to_cover": 6.3,
-      "shares_short": 14316886,
-      "float_shares": 96592440,
-      "squeeze_risk": "MEDIUM"
-    },
-    "POOL": {
-      "short_pct_float": 10.16,
-      "days_to_cover": 4.9,
-      "shares_short": 3049422,
-      "float_shares": 34436462,
-      "squeeze_risk": "MEDIUM"
-    },
-    "CABO": {
-      "short_pct_float": 53.91,
-      "days_to_cover": 0.7,
-      "shares_short": 2660535,
-      "float_shares": 4533730,
-      "squeeze_risk": "HIGH"
-    },
-    "BLDR": {
-      "short_pct_float": 9.67,
-      "days_to_cover": 4.7,
-      "shares_short": 8715462,
-      "float_shares": 104492192,
-      "squeeze_risk": "LOW"
-    },
-    "ESTC": {
-      "short_pct_float": 7.29,
-      "days_to_cover": 2.5,
-      "shares_short": 6774165,
-      "float_shares": 91462663,
-      "squeeze_risk": "LOW"
-    },
-    "LMND": {
-      "short_pct_float": 17.83,
-      "days_to_cover": 8.7,
-      "shares_short": 12712586,
-      "float_shares": 72241537,
-      "squeeze_risk": "MEDIUM"
-    },
-    "CAR": {
-      "short_pct_float": 43.35,
-      "days_to_cover": 8.6,
-      "shares_short": 4215526,
-      "float_shares": 14321713,
-      "squeeze_risk": "HIGH"
-    },
-    "AMAT": {
-      "short_pct_float": 2.78,
-      "days_to_cover": 2.4,
-      "shares_short": 21932224,
-      "float_shares": 783829506,
-      "squeeze_risk": "LOW"
-    },
-    "MSFT": {
-      "short_pct_float": 1.08,
-      "days_to_cover": 2.7,
-      "shares_short": 80190741,
-      "float_shares": 7415500832,
-      "squeeze_risk": "LOW"
-    },
-    "BHRB": {
-      "short_pct_float": 4.34,
-      "days_to_cover": 7.3,
-      "shares_short": 799549,
-      "float_shares": 17347584,
-      "squeeze_risk": "LOW"
-    },
-    "HD": {
-      "short_pct_float": 1.77,
-      "days_to_cover": 3.2,
-      "shares_short": 15874684,
-      "float_shares": 996205791,
-      "squeeze_risk": "LOW"
-    },
-    "PLD": {
-      "short_pct_float": 2.28,
-      "days_to_cover": 5.2,
-      "shares_short": 18954669,
-      "float_shares": 945912517,
-      "squeeze_risk": "LOW"
-    },
-    "SYBT": {
-      "short_pct_float": 3.71,
-      "days_to_cover": 8.6,
-      "shares_short": 1129138,
-      "float_shares": 26628241,
-      "squeeze_risk": "LOW"
-    },
-    "COST": {
-      "short_pct_float": 2.0,
-      "days_to_cover": 3.2,
-      "shares_short": 8845976,
-      "float_shares": 442890127,
-      "squeeze_risk": "LOW"
-    },
-    "ADI": {
-      "short_pct_float": 2.55,
-      "days_to_cover": 1.7,
-      "shares_short": 11020420,
-      "float_shares": 481040140,
-      "squeeze_risk": "LOW"
-    },
-    "ASST": {
-      "short_pct_float": 10.09,
-      "days_to_cover": 1.6,
-      "shares_short": 11839680,
-      "float_shares": 117142074,
-      "squeeze_risk": "MEDIUM"
-    },
-    "WRB": {
-      "short_pct_float": 0.01,
-      "days_to_cover": 0.0,
-      "shares_short": 32704,
-      "float_shares": 248336416,
-      "squeeze_risk": "LOW"
-    },
-    "ELF": {
-      "short_pct_float": 7.81,
-      "days_to_cover": 3.1,
-      "shares_short": 3922195,
-      "float_shares": 57583773,
-      "squeeze_risk": "LOW"
-    },
-    "CRM": {
-      "short_pct_float": 2.99,
-      "days_to_cover": 2.1,
-      "shares_short": 20460741,
-      "float_shares": 770575760,
-      "squeeze_risk": "LOW"
-    },
-    "AMT": {
-      "short_pct_float": 1.76,
-      "days_to_cover": 2.8,
-      "shares_short": 7070349,
-      "float_shares": 462692261,
-      "squeeze_risk": "LOW"
-    },
-    "ADBE": {
-      "short_pct_float": 5.12,
-      "days_to_cover": 4.4,
-      "shares_short": 17778801,
-      "float_shares": 385997670,
-      "squeeze_risk": "LOW"
-    },
-    "WFC": {
-      "short_pct_float": 0.0,
-      "days_to_cover": null,
-      "shares_short": 846,
-      "float_shares": 2994195599,
-      "squeeze_risk": "LOW"
-    },
-    "FTNT": {
-      "short_pct_float": 2.08,
-      "days_to_cover": 2.2,
-      "shares_short": 12647989,
-      "float_shares": 620102369,
-      "squeeze_risk": "LOW"
-    },
-    "SLGL": {
-      "short_pct_float": 14.31,
-      "days_to_cover": 1.1,
-      "shares_short": 188044,
-      "float_shares": 118604,
-      "squeeze_risk": "MEDIUM"
-    },
-    "PODD": {
-      "short_pct_float": 11.27,
-      "days_to_cover": 4.5,
-      "shares_short": 6930529,
-      "float_shares": 59666728,
-      "squeeze_risk": "MEDIUM"
-    },
-    "QCOM": {
-      "short_pct_float": 3.65,
-      "days_to_cover": 2.2,
-      "shares_short": 34946254,
-      "float_shares": 1068074000,
-      "squeeze_risk": "LOW"
-    },
-    "GGG": {
-      "short_pct_float": 4.31,
-      "days_to_cover": 3.0,
-      "shares_short": 5386357,
-      "float_shares": 158917322,
-      "squeeze_risk": "LOW"
-    },
-    "PG": {
-      "short_pct_float": 1.36,
-      "days_to_cover": 3.5,
-      "shares_short": 31589919,
-      "float_shares": 2313564778,
-      "squeeze_risk": "LOW"
-    },
-    "APPF": {
-      "short_pct_float": 9.5,
-      "days_to_cover": 7.9,
-      "shares_short": 2286135,
-      "float_shares": 23246580,
-      "squeeze_risk": "LOW"
-    },
-    "EXE": {
-      "short_pct_float": 5.83,
-      "days_to_cover": 4.5,
-      "shares_short": 13442715,
-      "float_shares": 229763299,
-      "squeeze_risk": "LOW"
-    },
-    "EXP": {
-      "short_pct_float": 9.5,
-      "days_to_cover": 5.8,
-      "shares_short": 2207578,
-      "float_shares": 29981588,
-      "squeeze_risk": "LOW"
-    },
-    "PSX": {
-      "short_pct_float": 1.88,
-      "days_to_cover": 1.7,
-      "shares_short": 6350456,
-      "float_shares": 389101082,
-      "squeeze_risk": "LOW"
-    },
-    "KNSL": {
-      "short_pct_float": 10.21,
-      "days_to_cover": 10.8,
-      "shares_short": 2168589,
-      "float_shares": 21251189,
-      "squeeze_risk": "MEDIUM"
-    },
-    "FRHC": {
-      "short_pct_float": 5.52,
-      "days_to_cover": 7.6,
-      "shares_short": 1161256,
-      "float_shares": 20744852,
-      "squeeze_risk": "LOW"
-    },
-    "COP": {
-      "short_pct_float": 1.66,
-      "days_to_cover": 2.9,
-      "shares_short": 19617199,
-      "float_shares": 1179852153,
-      "squeeze_risk": "LOW"
-    },
-    "SBUX": {
-      "short_pct_float": 4.48,
-      "days_to_cover": 5.4,
-      "shares_short": 45922173,
-      "float_shares": 1138492459,
-      "squeeze_risk": "LOW"
-    },
-    "FND": {
-      "short_pct_float": 16.42,
-      "days_to_cover": 6.7,
-      "shares_short": 16885060,
-      "float_shares": 102732196,
-      "squeeze_risk": "MEDIUM"
-    },
-    "AAON": {
-      "short_pct_float": 7.76,
-      "days_to_cover": 3.2,
-      "shares_short": 5329320,
-      "float_shares": 68951049,
-      "squeeze_risk": "LOW"
-    },
-    "C": {
-      "short_pct_float": 0.03,
-      "days_to_cover": 0.0,
-      "shares_short": 434717,
-      "float_shares": 1650520290,
-      "squeeze_risk": "LOW"
-    },
-    "BJ": {
-      "short_pct_float": 7.0,
-      "days_to_cover": 3.7,
-      "shares_short": 8785116,
-      "float_shares": 125642985,
-      "squeeze_risk": "LOW"
-    },
-    "STRA": {
-      "short_pct_float": 10.5,
-      "days_to_cover": 3.5,
-      "shares_short": 1566434,
-      "float_shares": 20790872,
-      "squeeze_risk": "MEDIUM"
-    },
-    "NBR": {
-      "short_pct_float": 5.95,
-      "days_to_cover": 3.9,
-      "shares_short": 864919,
-      "float_shares": 14400613,
-      "squeeze_risk": "LOW"
-    },
-    "HEI": {
-      "short_pct_float": 1.06,
-      "days_to_cover": 1.1,
-      "shares_short": 536775,
-      "float_shares": 124002263,
-      "squeeze_risk": "LOW"
-    },
-    "SNPS": {
-      "short_pct_float": 2.77,
-      "days_to_cover": 3.1,
-      "shares_short": 5259739,
-      "float_shares": 189204116,
-      "squeeze_risk": "LOW"
-    },
-    "SPGI": {
-      "short_pct_float": 2.6,
-      "days_to_cover": 5.2,
-      "shares_short": 7547176,
-      "float_shares": 289302806,
-      "squeeze_risk": "LOW"
-    },
-    "VRTS": {
-      "short_pct_float": 9.1,
-      "days_to_cover": 3.1,
-      "shares_short": 386528,
-      "float_shares": 6140324,
-      "squeeze_risk": "LOW"
-    },
-    "ES": {
-      "short_pct_float": 3.32,
-      "days_to_cover": 3.3,
-      "shares_short": 9508850,
-      "float_shares": 376326284,
-      "squeeze_risk": "LOW"
-    },
-    "VRTX": {
-      "short_pct_float": 2.74,
-      "days_to_cover": 3.6,
-      "shares_short": 6153395,
-      "float_shares": 252782132,
-      "squeeze_risk": "LOW"
-    },
-    "NEGG": {
-      "short_pct_float": 14.54,
-      "days_to_cover": 3.6,
-      "shares_short": 156926,
-      "float_shares": 1835382,
-      "squeeze_risk": "MEDIUM"
-    },
-    "CAVA": {
-      "short_pct_float": 14.56,
-      "days_to_cover": 6.5,
-      "shares_short": 16029459,
-      "float_shares": 107961026,
-      "squeeze_risk": "MEDIUM"
-    },
-    "NUTX": {
-      "short_pct_float": 29.43,
-      "days_to_cover": 9.2,
-      "shares_short": 1275163,
-      "float_shares": 4089857,
-      "squeeze_risk": "HIGH"
-    },
-    "SMG": {
-      "short_pct_float": 11.46,
-      "days_to_cover": 6.1,
-      "shares_short": 5127692,
-      "float_shares": 44536759,
-      "squeeze_risk": "MEDIUM"
-    },
-    "CVX": {
-      "short_pct_float": 1.33,
-      "days_to_cover": 3.2,
-      "shares_short": 25869427,
-      "float_shares": 1858237423,
-      "squeeze_risk": "LOW"
-    },
-    "ADSK": {
-      "short_pct_float": 4.82,
-      "days_to_cover": 4.1,
-      "shares_short": 8970806,
-      "float_shares": 207455040,
-      "squeeze_risk": "LOW"
-    },
-    "LODE": {
-      "short_pct_float": 12.79,
-      "days_to_cover": 5.2,
-      "shares_short": 9472091,
-      "float_shares": 74002413,
-      "squeeze_risk": "MEDIUM"
-    },
-    "MSEX": {
-      "short_pct_float": 4.22,
-      "days_to_cover": 4.6,
-      "shares_short": 655944,
-      "float_shares": 18642063,
-      "squeeze_risk": "LOW"
-    },
-    "J": {
-      "short_pct_float": 3.19,
-      "days_to_cover": 3.6,
-      "shares_short": 3237958,
-      "float_shares": 115262019,
-      "squeeze_risk": "LOW"
-    },
-    "ASTS": {
-      "short_pct_float": 25.32,
-      "days_to_cover": 3.8,
-      "shares_short": 78592686,
-      "float_shares": 273581424,
-      "squeeze_risk": "HIGH"
-    },
-    "ORCL": {
-      "short_pct_float": 2.8,
-      "days_to_cover": 1.5,
-      "shares_short": 55258790,
-      "float_shares": 1974743557,
-      "squeeze_risk": "LOW"
-    },
-    "SO": {
-      "short_pct_float": 3.22,
-      "days_to_cover": 5.8,
-      "shares_short": 37484015,
-      "float_shares": 1161804438,
-      "squeeze_risk": "LOW"
-    },
-    "JNJ": {
-      "short_pct_float": 0.89,
-      "days_to_cover": 2.3,
-      "shares_short": 19162648,
-      "float_shares": 2403554862,
-      "squeeze_risk": "LOW"
-    },
-    "CLS": {
-      "short_pct_float": 4.13,
-      "days_to_cover": 1.8,
-      "shares_short": 5160498,
-      "float_shares": 125143269,
-      "squeeze_risk": "LOW"
-    },
-    "MOH": {
-      "short_pct_float": 6.82,
-      "days_to_cover": 3.9,
-      "shares_short": 3059169,
-      "float_shares": 47962926,
+      "shares_short": 5950925,
+      "float_shares": 127901558,
       "squeeze_risk": "LOW"
     },
     "CRH": {
@@ -1961,102 +22,11 @@
       "float_shares": 663441280,
       "squeeze_risk": "LOW"
     },
-    "VAC": {
-      "short_pct_float": 8.86,
+    "GXO": {
+      "short_pct_float": 5.5,
       "days_to_cover": 4.2,
-      "shares_short": 1986469,
-      "float_shares": 29288812,
-      "squeeze_risk": "LOW"
-    },
-    "SAIA": {
-      "short_pct_float": 3.66,
-      "days_to_cover": 2.8,
-      "shares_short": 974537,
-      "float_shares": 26509399,
-      "squeeze_risk": "LOW"
-    },
-    "PM": {
-      "short_pct_float": 0.81,
-      "days_to_cover": 2.0,
-      "shares_short": 12629787,
-      "float_shares": 1554992788,
-      "squeeze_risk": "LOW"
-    },
-    "XOM": {
-      "short_pct_float": 1.25,
-      "days_to_cover": 3.3,
-      "shares_short": 45507775,
-      "float_shares": 4067922998,
-      "squeeze_risk": "LOW"
-    },
-    "USB": {
-      "short_pct_float": 0.0,
-      "days_to_cover": null,
-      "shares_short": 6275,
-      "float_shares": 1553674437,
-      "squeeze_risk": "LOW"
-    },
-    "AGYS": {
-      "short_pct_float": 5.95,
-      "days_to_cover": 5.6,
-      "shares_short": 1341702,
-      "float_shares": 26879094,
-      "squeeze_risk": "LOW"
-    },
-    "SUNC": {
-      "short_pct_float": 4.64,
-      "days_to_cover": 4.4,
-      "shares_short": 2388165,
-      "float_shares": 51501228,
-      "squeeze_risk": "LOW"
-    },
-    "TPL": {
-      "short_pct_float": 8.94,
-      "days_to_cover": 8.4,
-      "shares_short": 5242065,
-      "float_shares": 58982321,
-      "squeeze_risk": "LOW"
-    },
-    "MDT": {
-      "short_pct_float": 1.8,
-      "days_to_cover": 2.4,
-      "shares_short": 22004108,
-      "float_shares": 1224077463,
-      "squeeze_risk": "LOW"
-    },
-    "AWR": {
-      "short_pct_float": 3.37,
-      "days_to_cover": 3.9,
-      "shares_short": 944069,
-      "float_shares": 39125216,
-      "squeeze_risk": "LOW"
-    },
-    "NXPI": {
-      "short_pct_float": 3.2,
-      "days_to_cover": 1.3,
-      "shares_short": 7243556,
-      "float_shares": 251531238,
-      "squeeze_risk": "LOW"
-    },
-    "LOAR": {
-      "short_pct_float": 13.63,
-      "days_to_cover": 7.2,
-      "shares_short": 6014728,
-      "float_shares": 46087280,
-      "squeeze_risk": "MEDIUM"
-    },
-    "AXON": {
-      "short_pct_float": 8.01,
-      "days_to_cover": 2.9,
-      "shares_short": 5507604,
-      "float_shares": 77398535,
-      "squeeze_risk": "LOW"
-    },
-    "ETR": {
-      "short_pct_float": 3.5,
-      "days_to_cover": 3.8,
-      "shares_short": 14861851,
-      "float_shares": 475782021,
+      "shares_short": 5467909,
+      "float_shares": 104120214,
       "squeeze_risk": "LOW"
     },
     "DINO": {
@@ -2066,18 +36,53 @@
       "float_shares": 165882146,
       "squeeze_risk": "LOW"
     },
-    "TSLA": {
-      "short_pct_float": 1.95,
+    "CVS": {
+      "short_pct_float": 1.47,
       "days_to_cover": 1.7,
-      "shares_short": 63279086,
-      "float_shares": 3246123408,
+      "shares_short": 18657003,
+      "float_shares": 1277593361,
       "squeeze_risk": "LOW"
     },
-    "UNH": {
-      "short_pct_float": 1.67,
-      "days_to_cover": 1.6,
-      "shares_short": 13438209,
-      "float_shares": 893451026,
+    "ILMN": {
+      "short_pct_float": 8.25,
+      "days_to_cover": 5.1,
+      "shares_short": 7627215,
+      "float_shares": 150740352,
+      "squeeze_risk": "LOW"
+    },
+    "PATK": {
+      "short_pct_float": 23.45,
+      "days_to_cover": 11.5,
+      "shares_short": 5201643,
+      "float_shares": 30734288,
+      "squeeze_risk": "HIGH"
+    },
+    "ORCL": {
+      "short_pct_float": 2.8,
+      "days_to_cover": 1.5,
+      "shares_short": 55258790,
+      "float_shares": 1974774952,
+      "squeeze_risk": "LOW"
+    },
+    "USB": {
+      "short_pct_float": 0.0,
+      "days_to_cover": null,
+      "shares_short": 6275,
+      "float_shares": 1553736766,
+      "squeeze_risk": "LOW"
+    },
+    "WEX": {
+      "short_pct_float": 11.82,
+      "days_to_cover": 6.3,
+      "shares_short": 2917752,
+      "float_shares": 30184971,
+      "squeeze_risk": "MEDIUM"
+    },
+    "CINF": {
+      "short_pct_float": 2.9,
+      "days_to_cover": 7.0,
+      "shares_short": 3805927,
+      "float_shares": 150628935,
       "squeeze_risk": "LOW"
     },
     "FIS": {
@@ -2087,473 +92,25 @@
       "float_shares": 514186723,
       "squeeze_risk": "LOW"
     },
-    "GSHD": {
-      "short_pct_float": 12.74,
+    "TBBK": {
+      "short_pct_float": 17.23,
+      "days_to_cover": 7.4,
+      "shares_short": 4288172,
+      "float_shares": 37444734,
+      "squeeze_risk": "MEDIUM"
+    },
+    "WELL": {
+      "short_pct_float": 2.42,
       "days_to_cover": 5.2,
-      "shares_short": 2208528,
-      "float_shares": 21140951,
-      "squeeze_risk": "MEDIUM"
-    },
-    "TNL": {
-      "short_pct_float": 11.77,
-      "days_to_cover": 7.1,
-      "shares_short": 5691802,
-      "float_shares": 58979426,
-      "squeeze_risk": "MEDIUM"
-    },
-    "CLH": {
-      "short_pct_float": 3.69,
-      "days_to_cover": 4.2,
-      "shares_short": 1849651,
-      "float_shares": 49991580,
+      "shares_short": 15687687,
+      "float_shares": 732590145,
       "squeeze_risk": "LOW"
     },
-    "NIC": {
-      "short_pct_float": 6.51,
-      "days_to_cover": 8.8,
-      "shares_short": 1285522,
-      "float_shares": 19682869,
-      "squeeze_risk": "LOW"
-    },
-    "LIN": {
-      "short_pct_float": 1.56,
-      "days_to_cover": 3.1,
-      "shares_short": 7139010,
-      "float_shares": 457573393,
-      "squeeze_risk": "LOW"
-    },
-    "AZO": {
-      "short_pct_float": 3.79,
-      "days_to_cover": 2.9,
-      "shares_short": 601141,
-      "float_shares": 15845287,
-      "squeeze_risk": "LOW"
-    },
-    "WTW": {
-      "short_pct_float": 2.5,
-      "days_to_cover": 3.3,
-      "shares_short": 2016670,
-      "float_shares": 91760684,
-      "squeeze_risk": "LOW"
-    },
-    "CDNS": {
-      "short_pct_float": 2.67,
-      "days_to_cover": 3.5,
-      "shares_short": 7287533,
-      "float_shares": 273355566,
-      "squeeze_risk": "LOW"
-    },
-    "ETN": {
-      "short_pct_float": 2.2,
-      "days_to_cover": 2.9,
-      "shares_short": 8552414,
-      "float_shares": 387827895,
-      "squeeze_risk": "LOW"
-    },
-    "ZTS": {
-      "short_pct_float": 3.91,
-      "days_to_cover": 3.1,
-      "shares_short": 14019547,
-      "float_shares": 405515704,
-      "squeeze_risk": "LOW"
-    },
-    "GVH": {
-      "short_pct_float": 0.64,
-      "days_to_cover": 0.7,
-      "shares_short": 27200,
-      "float_shares": 2348636,
-      "squeeze_risk": "LOW"
-    },
-    "WCC": {
-      "short_pct_float": 2.98,
-      "days_to_cover": 2.1,
-      "shares_short": 1282661,
-      "float_shares": 47845847,
-      "squeeze_risk": "LOW"
-    },
-    "IEX": {
-      "short_pct_float": 3.27,
-      "days_to_cover": 3.0,
-      "shares_short": 2100883,
-      "float_shares": 73266231,
-      "squeeze_risk": "LOW"
-    },
-    "GLP": {
-      "short_pct_float": 0.81,
-      "days_to_cover": 1.9,
-      "shares_short": 188781,
-      "float_shares": 27327069,
-      "squeeze_risk": "LOW"
-    },
-    "CMPR": {
-      "short_pct_float": 13.94,
-      "days_to_cover": 6.6,
-      "shares_short": 2087808,
-      "float_shares": 14892737,
-      "squeeze_risk": "MEDIUM"
-    },
-    "ZION": {
-      "short_pct_float": 4.57,
-      "days_to_cover": 3.9,
-      "shares_short": 5638324,
-      "float_shares": 142457245,
-      "squeeze_risk": "LOW"
-    },
-    "MUSA": {
-      "short_pct_float": 6.88,
-      "days_to_cover": 4.7,
-      "shares_short": 1205615,
-      "float_shares": 16302592,
-      "squeeze_risk": "LOW"
-    },
-    "SXI": {
-      "short_pct_float": 5.2,
-      "days_to_cover": 2.9,
-      "shares_short": 456378,
-      "float_shares": 11878823,
-      "squeeze_risk": "LOW"
-    },
-    "DBD": {
-      "short_pct_float": 20.88,
-      "days_to_cover": 14.1,
-      "shares_short": 3404133,
-      "float_shares": 29128370,
-      "squeeze_risk": "HIGH"
-    },
-    "RHLD": {
-      "short_pct_float": 4.92,
-      "days_to_cover": 2.5,
-      "shares_short": 372738,
-      "float_shares": 2735060,
-      "squeeze_risk": "LOW"
-    },
-    "MCD": {
-      "short_pct_float": 2.09,
-      "days_to_cover": 3.0,
-      "shares_short": 13193487,
-      "float_shares": 704775472,
-      "squeeze_risk": "LOW"
-    },
-    "SANM": {
-      "short_pct_float": 5.88,
-      "days_to_cover": 1.5,
-      "shares_short": 1739458,
-      "float_shares": 51038762,
-      "squeeze_risk": "LOW"
-    },
-    "CVS": {
-      "short_pct_float": 1.47,
-      "days_to_cover": 1.7,
-      "shares_short": 18657003,
-      "float_shares": 1277580566,
-      "squeeze_risk": "LOW"
-    },
-    "DHR": {
-      "short_pct_float": 1.32,
-      "days_to_cover": 2.6,
-      "shares_short": 8275060,
-      "float_shares": 626374591,
-      "squeeze_risk": "LOW"
-    },
-    "UBER": {
-      "short_pct_float": 2.28,
-      "days_to_cover": 2.1,
-      "shares_short": 44891269,
-      "float_shares": 2035833633,
-      "squeeze_risk": "LOW"
-    },
-    "BATRK": {
-      "short_pct_float": 6.92,
-      "days_to_cover": 7.2,
-      "shares_short": 3590404,
-      "float_shares": 58607031,
-      "squeeze_risk": "LOW"
-    },
-    "CALM": {
-      "short_pct_float": 15.37,
-      "days_to_cover": 6.2,
-      "shares_short": 5933696,
-      "float_shares": 41593932,
-      "squeeze_risk": "MEDIUM"
-    },
-    "TKO": {
-      "short_pct_float": 11.22,
-      "days_to_cover": 6.2,
-      "shares_short": 7365088,
-      "float_shares": 59080804,
-      "squeeze_risk": "MEDIUM"
-    },
-    "TYL": {
-      "short_pct_float": 8.65,
-      "days_to_cover": 5.0,
-      "shares_short": 2941927,
-      "float_shares": 36705595,
-      "squeeze_risk": "LOW"
-    },
-    "AIG": {
-      "short_pct_float": 2.68,
-      "days_to_cover": 3.6,
-      "shares_short": 12005414,
-      "float_shares": 516909483,
-      "squeeze_risk": "LOW"
-    },
-    "WM": {
-      "short_pct_float": 1.68,
-      "days_to_cover": 3.5,
-      "shares_short": 6650050,
-      "float_shares": 396382366,
-      "squeeze_risk": "LOW"
-    },
-    "INTU": {
-      "short_pct_float": 3.09,
-      "days_to_cover": 2.3,
-      "shares_short": 7955487,
-      "float_shares": 257728803,
-      "squeeze_risk": "LOW"
-    },
-    "HUM": {
-      "short_pct_float": 3.33,
-      "days_to_cover": 2.1,
-      "shares_short": 3516518,
-      "float_shares": 119840224,
-      "squeeze_risk": "LOW"
-    },
-    "COO": {
-      "short_pct_float": 6.05,
-      "days_to_cover": 3.2,
-      "shares_short": 9867977,
-      "float_shares": 185845373,
-      "squeeze_risk": "LOW"
-    },
-    "SEZL": {
-      "short_pct_float": 24.85,
-      "days_to_cover": 7.0,
-      "shares_short": 4743031,
-      "float_shares": 18723775,
-      "squeeze_risk": "HIGH"
-    },
-    "ALLE": {
-      "short_pct_float": 2.7,
-      "days_to_cover": 2.8,
-      "shares_short": 2272671,
-      "float_shares": 83893079,
-      "squeeze_risk": "LOW"
-    },
-    "EMN": {
+    "CMC": {
       "short_pct_float": 6.77,
-      "days_to_cover": 4.1,
-      "shares_short": 5785998,
-      "float_shares": 113264106,
-      "squeeze_risk": "LOW"
-    },
-    "GE": {
-      "short_pct_float": 1.37,
-      "days_to_cover": 3.4,
-      "shares_short": 14134677,
-      "float_shares": 1029580186,
-      "squeeze_risk": "LOW"
-    },
-    "KYMR": {
-      "short_pct_float": 9.17,
-      "days_to_cover": 3.8,
-      "shares_short": 7359244,
-      "float_shares": 66973007,
-      "squeeze_risk": "LOW"
-    },
-    "JCI": {
-      "short_pct_float": 1.91,
-      "days_to_cover": 2.0,
-      "shares_short": 8979243,
-      "float_shares": 598249087,
-      "squeeze_risk": "LOW"
-    },
-    "TMUS": {
-      "short_pct_float": 3.98,
-      "days_to_cover": 3.3,
-      "shares_short": 18455307,
-      "float_shares": 472869868,
-      "squeeze_risk": "LOW"
-    },
-    "SPG": {
-      "short_pct_float": 0.0,
-      "days_to_cover": null,
-      "shares_short": 654,
-      "float_shares": 318803725,
-      "squeeze_risk": "LOW"
-    },
-    "ICUI": {
-      "short_pct_float": 7.51,
       "days_to_cover": 5.4,
-      "shares_short": 1567994,
-      "float_shares": 24559167,
-      "squeeze_risk": "LOW"
-    },
-    "CHE": {
-      "short_pct_float": 5.9,
-      "days_to_cover": 4.0,
-      "shares_short": 648443,
-      "float_shares": 11895166,
-      "squeeze_risk": "LOW"
-    },
-    "TMP": {
-      "short_pct_float": 3.94,
-      "days_to_cover": 5.7,
-      "shares_short": 476229,
-      "float_shares": 13021023,
-      "squeeze_risk": "LOW"
-    },
-    "LOW": {
-      "short_pct_float": 1.88,
-      "days_to_cover": 2.9,
-      "shares_short": 9484785,
-      "float_shares": 559808000,
-      "squeeze_risk": "LOW"
-    },
-    "CASY": {
-      "short_pct_float": 7.72,
-      "days_to_cover": 5.4,
-      "shares_short": 2249773,
-      "float_shares": 36639680,
-      "squeeze_risk": "LOW"
-    },
-    "MIDD": {
-      "short_pct_float": 4.47,
-      "days_to_cover": 2.7,
-      "shares_short": 1485213,
-      "float_shares": 36033022,
-      "squeeze_risk": "LOW"
-    },
-    "JBHT": {
-      "short_pct_float": 3.71,
-      "days_to_cover": 2.7,
-      "shares_short": 2322646,
-      "float_shares": 72536284,
-      "squeeze_risk": "LOW"
-    },
-    "BH": {
-      "short_pct_float": 12.14,
-      "days_to_cover": 1.6,
-      "shares_short": 96164,
-      "float_shares": 192412,
-      "squeeze_risk": "MEDIUM"
-    },
-    "CECO": {
-      "short_pct_float": 3.35,
-      "days_to_cover": 2.1,
-      "shares_short": 1749975,
-      "float_shares": 51676379,
-      "squeeze_risk": "LOW"
-    },
-    "BFH": {
-      "short_pct_float": 0.12,
-      "days_to_cover": 0.1,
-      "shares_short": 33391,
-      "float_shares": 37378537,
-      "squeeze_risk": "LOW"
-    },
-    "CPAY": {
-      "short_pct_float": 5.85,
-      "days_to_cover": 6.9,
-      "shares_short": 3596418,
-      "float_shares": 61600391,
-      "squeeze_risk": "LOW"
-    },
-    "CNS": {
-      "short_pct_float": 7.29,
-      "days_to_cover": 7.0,
-      "shares_short": 2060035,
-      "float_shares": 27833954,
-      "squeeze_risk": "LOW"
-    },
-    "EOG": {
-      "short_pct_float": 3.72,
-      "days_to_cover": 4.7,
-      "shares_short": 17223870,
-      "float_shares": 516275481,
-      "squeeze_risk": "LOW"
-    },
-    "TDG": {
-      "short_pct_float": 3.39,
-      "days_to_cover": 4.0,
-      "shares_short": 1380412,
-      "float_shares": 54291230,
-      "squeeze_risk": "LOW"
-    },
-    "FBK": {
-      "short_pct_float": 8.08,
-      "days_to_cover": 7.9,
-      "shares_short": 2826654,
-      "float_shares": 47842321,
-      "squeeze_risk": "LOW"
-    },
-    "RHP": {
-      "short_pct_float": 6.15,
-      "days_to_cover": 5.2,
-      "shares_short": 2958436,
-      "float_shares": 66999387,
-      "squeeze_risk": "LOW"
-    },
-    "EG": {
-      "short_pct_float": 4.32,
-      "days_to_cover": 3.1,
-      "shares_short": 1356198,
-      "float_shares": 36694792,
-      "squeeze_risk": "LOW"
-    },
-    "WOR": {
-      "short_pct_float": 2.84,
-      "days_to_cover": 3.8,
-      "shares_short": 862244,
-      "float_shares": 30171413,
-      "squeeze_risk": "LOW"
-    },
-    "JPM": {
-      "short_pct_float": 1.0,
-      "days_to_cover": 3.3,
-      "shares_short": 26492146,
-      "float_shares": 2641508223,
-      "squeeze_risk": "LOW"
-    },
-    "NOW": {
-      "short_pct_float": 2.37,
-      "days_to_cover": 1.3,
-      "shares_short": 24577180,
-      "float_shares": 1035280691,
-      "squeeze_risk": "LOW"
-    },
-    "APTV": {
-      "short_pct_float": 7.53,
-      "days_to_cover": 2.9,
-      "shares_short": 11023560,
-      "float_shares": 199838969,
-      "squeeze_risk": "LOW"
-    },
-    "VRSK": {
-      "short_pct_float": 3.97,
-      "days_to_cover": 3.4,
-      "shares_short": 4399090,
-      "float_shares": 127901558,
-      "squeeze_risk": "LOW"
-    },
-    "NSC": {
-      "short_pct_float": 3.66,
-      "days_to_cover": 7.5,
-      "shares_short": 8205020,
-      "float_shares": 224248315,
-      "squeeze_risk": "LOW"
-    },
-    "ACGL": {
-      "short_pct_float": 3.15,
-      "days_to_cover": 4.7,
-      "shares_short": 8647283,
-      "float_shares": 313863099,
-      "squeeze_risk": "LOW"
-    },
-    "WAT": {
-      "short_pct_float": 3.06,
-      "days_to_cover": 3.3,
-      "shares_short": 3001954,
-      "float_shares": 98104788,
+      "shares_short": 5613675,
+      "float_shares": 109098070,
       "squeeze_risk": "LOW"
     },
     "USPH": {
@@ -2563,60 +120,151 @@
       "float_shares": 14550323,
       "squeeze_risk": "LOW"
     },
-    "SSB": {
-      "short_pct_float": 4.25,
-      "days_to_cover": 4.1,
-      "shares_short": 3698319,
-      "float_shares": 95411326,
+    "BHRB": {
+      "short_pct_float": 5.21,
+      "days_to_cover": 5.4,
+      "shares_short": 960010,
+      "float_shares": 17347584,
       "squeeze_risk": "LOW"
     },
-    "ALGN": {
-      "short_pct_float": 7.3,
-      "days_to_cover": 4.0,
-      "shares_short": 4495500,
-      "float_shares": 66398099,
-      "squeeze_risk": "LOW"
-    },
-    "SYY": {
-      "short_pct_float": 3.01,
+    "ETR": {
+      "short_pct_float": 3.5,
       "days_to_cover": 3.8,
-      "shares_short": 12972265,
-      "float_shares": 491630804,
+      "shares_short": 14861851,
+      "float_shares": 475786799,
       "squeeze_risk": "LOW"
     },
-    "EEFT": {
-      "short_pct_float": 17.66,
-      "days_to_cover": 8.2,
-      "shares_short": 6016891,
-      "float_shares": 33962945,
+    "TMUS": {
+      "short_pct_float": 3.44,
+      "days_to_cover": 3.2,
+      "shares_short": 15962574,
+      "float_shares": 472869868,
+      "squeeze_risk": "LOW"
+    },
+    "CROX": {
+      "short_pct_float": 9.27,
+      "days_to_cover": 3.0,
+      "shares_short": 3093418,
+      "float_shares": 43854885,
+      "squeeze_risk": "LOW"
+    },
+    "MKL": {
+      "short_pct_float": 1.48,
+      "days_to_cover": 2.8,
+      "shares_short": 179335,
+      "float_shares": 11990036,
+      "squeeze_risk": "LOW"
+    },
+    "HLNE": {
+      "short_pct_float": 10.72,
+      "days_to_cover": 6.9,
+      "shares_short": 3935197,
+      "float_shares": 40520000,
       "squeeze_risk": "MEDIUM"
     },
-    "DASH": {
+    "CHE": {
+      "short_pct_float": 5.9,
+      "days_to_cover": 4.0,
+      "shares_short": 648443,
+      "float_shares": 11895166,
+      "squeeze_risk": "LOW"
+    },
+    "SGI": {
+      "short_pct_float": 11.92,
+      "days_to_cover": 7.2,
+      "shares_short": 23117483,
+      "float_shares": 223344736,
+      "squeeze_risk": "MEDIUM"
+    },
+    "BJ": {
+      "short_pct_float": 7.0,
+      "days_to_cover": 3.7,
+      "shares_short": 8785116,
+      "float_shares": 125642985,
+      "squeeze_risk": "LOW"
+    },
+    "TYL": {
+      "short_pct_float": 8.65,
+      "days_to_cover": 5.0,
+      "shares_short": 2941927,
+      "float_shares": 36705595,
+      "squeeze_risk": "LOW"
+    },
+    "MDLZ": {
+      "short_pct_float": 3.12,
+      "days_to_cover": 3.8,
+      "shares_short": 35260201,
+      "float_shares": 1262572516,
+      "squeeze_risk": "LOW"
+    },
+    "DUK": {
       "short_pct_float": 3.64,
-      "days_to_cover": 2.4,
-      "shares_short": 14895155,
-      "float_shares": 407703266,
+      "days_to_cover": 5.6,
+      "shares_short": 25503630,
+      "float_shares": 777532911,
       "squeeze_risk": "LOW"
     },
-    "WGS": {
-      "short_pct_float": 44.08,
-      "days_to_cover": 6.1,
-      "shares_short": 6933970,
-      "float_shares": 18787958,
-      "squeeze_risk": "HIGH"
-    },
-    "BG": {
-      "short_pct_float": 7.35,
-      "days_to_cover": 6.3,
-      "shares_short": 9698073,
-      "float_shares": 130972889,
+    "ITIC": {
+      "short_pct_float": 8.56,
+      "days_to_cover": 3.1,
+      "shares_short": 121249,
+      "float_shares": 1513111,
       "squeeze_risk": "LOW"
     },
-    "ADC": {
-      "short_pct_float": 0.01,
-      "days_to_cover": 0.0,
-      "shares_short": 9038,
-      "float_shares": 127620763,
+    "OKE": {
+      "short_pct_float": 4.74,
+      "days_to_cover": 8.7,
+      "shares_short": 26539548,
+      "float_shares": 628760830,
+      "squeeze_risk": "LOW"
+    },
+    "MCB": {
+      "short_pct_float": 7.38,
+      "days_to_cover": 5.4,
+      "shares_short": 850886,
+      "float_shares": 11801215,
+      "squeeze_risk": "LOW"
+    },
+    "RRBI": {
+      "short_pct_float": 7.22,
+      "days_to_cover": 5.7,
+      "shares_short": 399979,
+      "float_shares": 5222645,
+      "squeeze_risk": "LOW"
+    },
+    "INTC": {
+      "short_pct_float": 3.52,
+      "days_to_cover": 1.7,
+      "shares_short": 187186120,
+      "float_shares": 4872526250,
+      "squeeze_risk": "LOW"
+    },
+    "THO": {
+      "short_pct_float": 12.41,
+      "days_to_cover": 5.2,
+      "shares_short": 4690358,
+      "float_shares": 49225758,
+      "squeeze_risk": "MEDIUM"
+    },
+    "SNEX": {
+      "short_pct_float": 5.78,
+      "days_to_cover": 3.0,
+      "shares_short": 4993764,
+      "float_shares": 109741649,
+      "squeeze_risk": "LOW"
+    },
+    "VRTX": {
+      "short_pct_float": 2.63,
+      "days_to_cover": 4.3,
+      "shares_short": 5900220,
+      "float_shares": 252782132,
+      "squeeze_risk": "LOW"
+    },
+    "LRCX": {
+      "short_pct_float": 2.85,
+      "days_to_cover": 2.7,
+      "shares_short": 35490736,
+      "float_shares": 1244274250,
       "squeeze_risk": "LOW"
     },
     "NEU": {
@@ -2626,6 +274,104 @@
       "float_shares": 7633619,
       "squeeze_risk": "LOW"
     },
+    "WRB": {
+      "short_pct_float": 0.01,
+      "days_to_cover": 0.0,
+      "shares_short": 32704,
+      "float_shares": 248336416,
+      "squeeze_risk": "LOW"
+    },
+    "PSX": {
+      "short_pct_float": 1.88,
+      "days_to_cover": 1.7,
+      "shares_short": 6350456,
+      "float_shares": 389104983,
+      "squeeze_risk": "LOW"
+    },
+    "CELC": {
+      "short_pct_float": 31.94,
+      "days_to_cover": 10.3,
+      "shares_short": 10479867,
+      "float_shares": 33328274,
+      "squeeze_risk": "HIGH"
+    },
+    "BH": {
+      "short_pct_float": 12.14,
+      "days_to_cover": 1.6,
+      "shares_short": 96164,
+      "float_shares": 192412,
+      "squeeze_risk": "MEDIUM"
+    },
+    "GOOGL": {
+      "short_pct_float": 1.49,
+      "days_to_cover": 2.4,
+      "shares_short": 87542289,
+      "float_shares": 10952232840,
+      "squeeze_risk": "LOW"
+    },
+    "RHP": {
+      "short_pct_float": 6.15,
+      "days_to_cover": 5.2,
+      "shares_short": 2958436,
+      "float_shares": 66999387,
+      "squeeze_risk": "LOW"
+    },
+    "CRM": {
+      "short_pct_float": 2.99,
+      "days_to_cover": 2.1,
+      "shares_short": 20460741,
+      "float_shares": 770567800,
+      "squeeze_risk": "LOW"
+    },
+    "VAC": {
+      "short_pct_float": 8.86,
+      "days_to_cover": 4.2,
+      "shares_short": 1986469,
+      "float_shares": 29288812,
+      "squeeze_risk": "LOW"
+    },
+    "AMT": {
+      "short_pct_float": 1.76,
+      "days_to_cover": 2.8,
+      "shares_short": 7070349,
+      "float_shares": 462692261,
+      "squeeze_risk": "LOW"
+    },
+    "HTO": {
+      "short_pct_float": 8.94,
+      "days_to_cover": 5.2,
+      "shares_short": 3393833,
+      "float_shares": 42958482,
+      "squeeze_risk": "LOW"
+    },
+    "NHC": {
+      "short_pct_float": 5.82,
+      "days_to_cover": 8.1,
+      "shares_short": 739558,
+      "float_shares": 12712679,
+      "squeeze_risk": "LOW"
+    },
+    "CDW": {
+      "short_pct_float": 6.45,
+      "days_to_cover": 5.4,
+      "shares_short": 6952304,
+      "float_shares": 124345032,
+      "squeeze_risk": "LOW"
+    },
+    "CI": {
+      "short_pct_float": 2.67,
+      "days_to_cover": 2.8,
+      "shares_short": 6302426,
+      "float_shares": 262216669,
+      "squeeze_risk": "LOW"
+    },
+    "TNL": {
+      "short_pct_float": 11.77,
+      "days_to_cover": 7.1,
+      "shares_short": 5691802,
+      "float_shares": 58979426,
+      "squeeze_risk": "MEDIUM"
+    },
     "ALG": {
       "short_pct_float": 6.91,
       "days_to_cover": 3.0,
@@ -2633,18 +379,389 @@
       "float_shares": 12000709,
       "squeeze_risk": "LOW"
     },
-    "BX": {
-      "short_pct_float": 3.0,
-      "days_to_cover": 5.4,
-      "shares_short": 22408251,
-      "float_shares": 754946564,
+    "SUNC": {
+      "short_pct_float": 4.64,
+      "days_to_cover": 4.4,
+      "shares_short": 2388165,
+      "float_shares": 51501228,
       "squeeze_risk": "LOW"
     },
-    "MS": {
-      "short_pct_float": 0.01,
+    "CDNS": {
+      "short_pct_float": 2.49,
+      "days_to_cover": 3.0,
+      "shares_short": 6811447,
+      "float_shares": 273355566,
+      "squeeze_risk": "LOW"
+    },
+    "UPS": {
+      "short_pct_float": 3.08,
+      "days_to_cover": 4.3,
+      "shares_short": 23179750,
+      "float_shares": 750868266,
+      "squeeze_risk": "LOW"
+    },
+    "XOM": {
+      "short_pct_float": 1.25,
+      "days_to_cover": 3.3,
+      "shares_short": 45507775,
+      "float_shares": 4067963790,
+      "squeeze_risk": "LOW"
+    },
+    "CAT": {
+      "short_pct_float": 2.58,
+      "days_to_cover": 3.1,
+      "shares_short": 10565863,
+      "float_shares": 456166480,
+      "squeeze_risk": "LOW"
+    },
+    "SCHW": {
+      "short_pct_float": 0.0,
+      "days_to_cover": null,
+      "shares_short": 43971,
+      "float_shares": 1624760093,
+      "squeeze_risk": "LOW"
+    },
+    "NKE": {
+      "short_pct_float": 8.23,
+      "days_to_cover": 3.1,
+      "shares_short": 78625986,
+      "float_shares": 1179701460,
+      "squeeze_risk": "LOW"
+    },
+    "WAL": {
+      "short_pct_float": 0.03,
       "days_to_cover": 0.0,
-      "shares_short": 90159,
-      "float_shares": 1184771619,
+      "shares_short": 35611,
+      "float_shares": 100405234,
+      "squeeze_risk": "LOW"
+    },
+    "ECL": {
+      "short_pct_float": 1.59,
+      "days_to_cover": 2.9,
+      "shares_short": 3899848,
+      "float_shares": 279909654,
+      "squeeze_risk": "LOW"
+    },
+    "INTU": {
+      "short_pct_float": 3.38,
+      "days_to_cover": 2.2,
+      "shares_short": 8713840,
+      "float_shares": 257734083,
+      "squeeze_risk": "LOW"
+    },
+    "LLY": {
+      "short_pct_float": 0.8,
+      "days_to_cover": 2.4,
+      "shares_short": 7151399,
+      "float_shares": 888473631,
+      "squeeze_risk": "LOW"
+    },
+    "SHAK": {
+      "short_pct_float": 15.86,
+      "days_to_cover": 4.2,
+      "shares_short": 5231671,
+      "float_shares": 38511656,
+      "squeeze_risk": "MEDIUM"
+    },
+    "ADBE": {
+      "short_pct_float": 5.51,
+      "days_to_cover": 3.5,
+      "shares_short": 19133742,
+      "float_shares": 386001540,
+      "squeeze_risk": "LOW"
+    },
+    "IBM": {
+      "short_pct_float": 2.55,
+      "days_to_cover": 3.5,
+      "shares_short": 21679661,
+      "float_shares": 943211661,
+      "squeeze_risk": "LOW"
+    },
+    "BFH": {
+      "short_pct_float": 0.12,
+      "days_to_cover": 0.1,
+      "shares_short": 33391,
+      "float_shares": 37378537,
+      "squeeze_risk": "LOW"
+    },
+    "TPL": {
+      "short_pct_float": 8.94,
+      "days_to_cover": 8.4,
+      "shares_short": 5242065,
+      "float_shares": 58982321,
+      "squeeze_risk": "LOW"
+    },
+    "REGN": {
+      "short_pct_float": 2.63,
+      "days_to_cover": 3.0,
+      "shares_short": 2575048,
+      "float_shares": 96279757,
+      "squeeze_risk": "LOW"
+    },
+    "MU": {
+      "short_pct_float": 2.32,
+      "days_to_cover": 0.7,
+      "shares_short": 26195695,
+      "float_shares": 1126901301,
+      "squeeze_risk": "LOW"
+    },
+    "TDG": {
+      "short_pct_float": 3.39,
+      "days_to_cover": 4.0,
+      "shares_short": 1380412,
+      "float_shares": 54291230,
+      "squeeze_risk": "LOW"
+    },
+    "ENVA": {
+      "short_pct_float": 8.72,
+      "days_to_cover": 6.1,
+      "shares_short": 1700199,
+      "float_shares": 23390928,
+      "squeeze_risk": "LOW"
+    },
+    "NVDA": {
+      "short_pct_float": 1.6,
+      "days_to_cover": 1.1,
+      "shares_short": 368321563,
+      "float_shares": 23084640000,
+      "squeeze_risk": "LOW"
+    },
+    "UTHR": {
+      "short_pct_float": 4.56,
+      "days_to_cover": 3.9,
+      "shares_short": 1660878,
+      "float_shares": 38939724,
+      "squeeze_risk": "LOW"
+    },
+    "TFX": {
+      "short_pct_float": 11.89,
+      "days_to_cover": 4.0,
+      "shares_short": 2890143,
+      "float_shares": 39500633,
+      "squeeze_risk": "MEDIUM"
+    },
+    "APTV": {
+      "short_pct_float": 7.53,
+      "days_to_cover": 2.9,
+      "shares_short": 11023560,
+      "float_shares": 199838969,
+      "squeeze_risk": "LOW"
+    },
+    "MSTR": {
+      "short_pct_float": 9.18,
+      "days_to_cover": 1.1,
+      "shares_short": 38099441,
+      "float_shares": 402111151,
+      "squeeze_risk": "LOW"
+    },
+    "MRVL": {
+      "short_pct_float": 5.46,
+      "days_to_cover": 1.4,
+      "shares_short": 40917882,
+      "float_shares": 875178992,
+      "squeeze_risk": "LOW"
+    },
+    "HII": {
+      "short_pct_float": 3.68,
+      "days_to_cover": 3.5,
+      "shares_short": 1256133,
+      "float_shares": 38855163,
+      "squeeze_risk": "LOW"
+    },
+    "NEGG": {
+      "short_pct_float": 14.98,
+      "days_to_cover": 3.0,
+      "shares_short": 161649,
+      "float_shares": 1842524,
+      "squeeze_risk": "MEDIUM"
+    },
+    "NTRS": {
+      "short_pct_float": 2.86,
+      "days_to_cover": 4.4,
+      "shares_short": 4489892,
+      "float_shares": 178015258,
+      "squeeze_risk": "LOW"
+    },
+    "ASST": {
+      "short_pct_float": 19.12,
+      "days_to_cover": 2.1,
+      "shares_short": 22866980,
+      "float_shares": 117142074,
+      "squeeze_risk": "MEDIUM"
+    },
+    "SMG": {
+      "short_pct_float": 11.46,
+      "days_to_cover": 6.1,
+      "shares_short": 5127692,
+      "float_shares": 44536759,
+      "squeeze_risk": "MEDIUM"
+    },
+    "SBUX": {
+      "short_pct_float": 4.57,
+      "days_to_cover": 5.9,
+      "shares_short": 46853680,
+      "float_shares": 1138503860,
+      "squeeze_risk": "LOW"
+    },
+    "BA": {
+      "short_pct_float": 0.02,
+      "days_to_cover": 0.0,
+      "shares_short": 174195,
+      "float_shares": 791427680,
+      "squeeze_risk": "LOW"
+    },
+    "FTNT": {
+      "short_pct_float": 2.01,
+      "days_to_cover": 2.0,
+      "shares_short": 12196858,
+      "float_shares": 620102369,
+      "squeeze_risk": "LOW"
+    },
+    "TPC": {
+      "short_pct_float": 4.69,
+      "days_to_cover": 3.7,
+      "shares_short": 1772411,
+      "float_shares": 48786243,
+      "squeeze_risk": "LOW"
+    },
+    "WGS": {
+      "short_pct_float": 48.23,
+      "days_to_cover": 8.0,
+      "shares_short": 7585676,
+      "float_shares": 18787958,
+      "squeeze_risk": "HIGH"
+    },
+    "BFC": {
+      "short_pct_float": 4.14,
+      "days_to_cover": 5.3,
+      "shares_short": 492504,
+      "float_shares": 9865004,
+      "squeeze_risk": "LOW"
+    },
+    "ICFI": {
+      "short_pct_float": 1.91,
+      "days_to_cover": 1.7,
+      "shares_short": 337467,
+      "float_shares": 17626309,
+      "squeeze_risk": "LOW"
+    },
+    "DLTR": {
+      "short_pct_float": 6.26,
+      "days_to_cover": 3.7,
+      "shares_short": 9283185,
+      "float_shares": 175907750,
+      "squeeze_risk": "LOW"
+    },
+    "HD": {
+      "short_pct_float": 1.77,
+      "days_to_cover": 3.2,
+      "shares_short": 15874684,
+      "float_shares": 996205791,
+      "squeeze_risk": "LOW"
+    },
+    "OKTA": {
+      "short_pct_float": 4.94,
+      "days_to_cover": 1.8,
+      "shares_short": 7386144,
+      "float_shares": 166981093,
+      "squeeze_risk": "LOW"
+    },
+    "NUTX": {
+      "short_pct_float": 27.09,
+      "days_to_cover": 10.3,
+      "shares_short": 1174128,
+      "float_shares": 4089857,
+      "squeeze_risk": "HIGH"
+    },
+    "LIN": {
+      "short_pct_float": 1.57,
+      "days_to_cover": 3.3,
+      "shares_short": 7213700,
+      "float_shares": 457573393,
+      "squeeze_risk": "LOW"
+    },
+    "PNFP": {
+      "short_pct_float": 4.27,
+      "days_to_cover": 3.1,
+      "shares_short": 5732848,
+      "float_shares": 148650236,
+      "squeeze_risk": "LOW"
+    },
+    "DUOL": {
+      "short_pct_float": 16.5,
+      "days_to_cover": 5.6,
+      "shares_short": 5859560,
+      "float_shares": 37733172,
+      "squeeze_risk": "MEDIUM"
+    },
+    "SYBT": {
+      "short_pct_float": 4.1,
+      "days_to_cover": 8.0,
+      "shares_short": 1248934,
+      "float_shares": 26628241,
+      "squeeze_risk": "LOW"
+    },
+    "EG": {
+      "short_pct_float": 4.32,
+      "days_to_cover": 3.1,
+      "shares_short": 1356198,
+      "float_shares": 36694792,
+      "squeeze_risk": "LOW"
+    },
+    "ADI": {
+      "short_pct_float": 3.03,
+      "days_to_cover": 2.3,
+      "shares_short": 13088225,
+      "float_shares": 481040140,
+      "squeeze_risk": "LOW"
+    },
+    "WMT": {
+      "short_pct_float": 2.18,
+      "days_to_cover": 4.0,
+      "shares_short": 95622159,
+      "float_shares": 4835176089,
+      "squeeze_risk": "LOW"
+    },
+    "NXPI": {
+      "short_pct_float": 3.25,
+      "days_to_cover": 1.4,
+      "shares_short": 7362461,
+      "float_shares": 251531238,
+      "squeeze_risk": "LOW"
+    },
+    "POOL": {
+      "short_pct_float": 10.74,
+      "days_to_cover": 5.8,
+      "shares_short": 3224043,
+      "float_shares": 34436462,
+      "squeeze_risk": "MEDIUM"
+    },
+    "MSEX": {
+      "short_pct_float": 4.43,
+      "days_to_cover": 4.9,
+      "shares_short": 689700,
+      "float_shares": 18666358,
+      "squeeze_risk": "LOW"
+    },
+    "GSHD": {
+      "short_pct_float": 11.13,
+      "days_to_cover": 5.2,
+      "shares_short": 1929452,
+      "float_shares": 21194485,
+      "squeeze_risk": "MEDIUM"
+    },
+    "MCD": {
+      "short_pct_float": 2.09,
+      "days_to_cover": 3.0,
+      "shares_short": 13193487,
+      "float_shares": 704782530,
+      "squeeze_risk": "LOW"
+    },
+    "AXON": {
+      "short_pct_float": 8.89,
+      "days_to_cover": 4.0,
+      "shares_short": 6110322,
+      "float_shares": 77398535,
       "squeeze_risk": "LOW"
     },
     "FDS": {
@@ -2654,11 +771,1894 @@
       "float_shares": 35127484,
       "squeeze_risk": "MEDIUM"
     },
-    "WELL": {
-      "short_pct_float": 2.42,
+    "JBHT": {
+      "short_pct_float": 3.81,
+      "days_to_cover": 2.6,
+      "shares_short": 2389523,
+      "float_shares": 72536284,
+      "squeeze_risk": "LOW"
+    },
+    "ADC": {
+      "short_pct_float": 0.01,
+      "days_to_cover": 0.0,
+      "shares_short": 9038,
+      "float_shares": 127620763,
+      "squeeze_risk": "LOW"
+    },
+    "HUM": {
+      "short_pct_float": 3.33,
+      "days_to_cover": 2.1,
+      "shares_short": 3516518,
+      "float_shares": 119840224,
+      "squeeze_risk": "LOW"
+    },
+    "SYY": {
+      "short_pct_float": 3.01,
+      "days_to_cover": 3.8,
+      "shares_short": 12972265,
+      "float_shares": 491635727,
+      "squeeze_risk": "LOW"
+    },
+    "NDAQ": {
+      "short_pct_float": 2.38,
+      "days_to_cover": 2.6,
+      "shares_short": 8935743,
+      "float_shares": 492401800,
+      "squeeze_risk": "LOW"
+    },
+    "CME": {
+      "short_pct_float": 1.59,
+      "days_to_cover": 2.5,
+      "shares_short": 5110517,
+      "float_shares": 353101777,
+      "squeeze_risk": "LOW"
+    },
+    "KNSL": {
+      "short_pct_float": 10.21,
+      "days_to_cover": 10.8,
+      "shares_short": 2168589,
+      "float_shares": 21251189,
+      "squeeze_risk": "MEDIUM"
+    },
+    "SYK": {
+      "short_pct_float": 2.05,
+      "days_to_cover": 3.0,
+      "shares_short": 7490534,
+      "float_shares": 365931614,
+      "squeeze_risk": "LOW"
+    },
+    "PG": {
+      "short_pct_float": 1.36,
+      "days_to_cover": 3.5,
+      "shares_short": 31589919,
+      "float_shares": 2313564778,
+      "squeeze_risk": "LOW"
+    },
+    "TSM": {
+      "short_pct_float": 0.67,
+      "days_to_cover": 1.9,
+      "shares_short": 32410950,
+      "float_shares": 37842996515,
+      "squeeze_risk": "LOW"
+    },
+    "BG": {
+      "short_pct_float": 7.35,
+      "days_to_cover": 6.3,
+      "shares_short": 9698073,
+      "float_shares": 130972889,
+      "squeeze_risk": "LOW"
+    },
+    "NSP": {
+      "short_pct_float": 8.4,
+      "days_to_cover": 7.0,
+      "shares_short": 2587800,
+      "float_shares": 35728433,
+      "squeeze_risk": "LOW"
+    },
+    "ETN": {
+      "short_pct_float": 2.2,
+      "days_to_cover": 2.9,
+      "shares_short": 8552414,
+      "float_shares": 387827895,
+      "squeeze_risk": "LOW"
+    },
+    "STZ": {
+      "short_pct_float": 6.56,
       "days_to_cover": 5.2,
-      "shares_short": 15687687,
-      "float_shares": 732590145,
+      "shares_short": 9727861,
+      "float_shares": 153204154,
+      "squeeze_risk": "LOW"
+    },
+    "CB": {
+      "short_pct_float": 0.84,
+      "days_to_cover": 1.7,
+      "shares_short": 3190690,
+      "float_shares": 346205804,
+      "squeeze_risk": "LOW"
+    },
+    "MSCI": {
+      "short_pct_float": 2.48,
+      "days_to_cover": 2.8,
+      "shares_short": 1474559,
+      "float_shares": 67608255,
+      "squeeze_risk": "LOW"
+    },
+    "TFIN": {
+      "short_pct_float": 10.97,
+      "days_to_cover": 8.4,
+      "shares_short": 2127053,
+      "float_shares": 21326983,
+      "squeeze_risk": "MEDIUM"
+    },
+    "KYMR": {
+      "short_pct_float": 8.81,
+      "days_to_cover": 2.7,
+      "shares_short": 7065666,
+      "float_shares": 66973007,
+      "squeeze_risk": "LOW"
+    },
+    "CMS": {
+      "short_pct_float": 0.01,
+      "days_to_cover": 0.0,
+      "shares_short": 23789,
+      "float_shares": 311609005,
+      "squeeze_risk": "LOW"
+    },
+    "AMG": {
+      "short_pct_float": 4.69,
+      "days_to_cover": 3.3,
+      "shares_short": 846026,
+      "float_shares": 23688979,
+      "squeeze_risk": "LOW"
+    },
+    "ELF": {
+      "short_pct_float": 7.81,
+      "days_to_cover": 3.1,
+      "shares_short": 3922195,
+      "float_shares": 57583773,
+      "squeeze_risk": "LOW"
+    },
+    "THFF": {
+      "short_pct_float": 4.22,
+      "days_to_cover": 4.6,
+      "shares_short": 476780,
+      "float_shares": 11293615,
+      "squeeze_risk": "LOW"
+    },
+    "D": {
+      "short_pct_float": 3.2,
+      "days_to_cover": 4.7,
+      "shares_short": 24571495,
+      "float_shares": 877877311,
+      "squeeze_risk": "LOW"
+    },
+    "TMP": {
+      "short_pct_float": 3.94,
+      "days_to_cover": 5.7,
+      "shares_short": 476229,
+      "float_shares": 13021023,
+      "squeeze_risk": "LOW"
+    },
+    "COST": {
+      "short_pct_float": 2.0,
+      "days_to_cover": 3.5,
+      "shares_short": 8881068,
+      "float_shares": 442903440,
+      "squeeze_risk": "LOW"
+    },
+    "PEP": {
+      "short_pct_float": 2.75,
+      "days_to_cover": 3.7,
+      "shares_short": 33686437,
+      "float_shares": 1359729434,
+      "squeeze_risk": "LOW"
+    },
+    "AAON": {
+      "short_pct_float": 8.22,
+      "days_to_cover": 4.6,
+      "shares_short": 5644927,
+      "float_shares": 68951049,
+      "squeeze_risk": "LOW"
+    },
+    "XYL": {
+      "short_pct_float": 5.54,
+      "days_to_cover": 4.0,
+      "shares_short": 9771181,
+      "float_shares": 228612188,
+      "squeeze_risk": "LOW"
+    },
+    "AGYS": {
+      "short_pct_float": 5.78,
+      "days_to_cover": 5.8,
+      "shares_short": 1302403,
+      "float_shares": 26879094,
+      "squeeze_risk": "LOW"
+    },
+    "CASY": {
+      "short_pct_float": 7.15,
+      "days_to_cover": 4.5,
+      "shares_short": 2081848,
+      "float_shares": 36639680,
+      "squeeze_risk": "LOW"
+    },
+    "CHD": {
+      "short_pct_float": 6.01,
+      "days_to_cover": 5.6,
+      "shares_short": 12334113,
+      "float_shares": 235345199,
+      "squeeze_risk": "LOW"
+    },
+    "ALLE": {
+      "short_pct_float": 2.7,
+      "days_to_cover": 2.8,
+      "shares_short": 2272671,
+      "float_shares": 83893079,
+      "squeeze_risk": "LOW"
+    },
+    "ESTC": {
+      "short_pct_float": 7.29,
+      "days_to_cover": 2.5,
+      "shares_short": 6774165,
+      "float_shares": 91462663,
+      "squeeze_risk": "LOW"
+    },
+    "FBK": {
+      "short_pct_float": 8.08,
+      "days_to_cover": 7.9,
+      "shares_short": 2826654,
+      "float_shares": 47842321,
+      "squeeze_risk": "LOW"
+    },
+    "LODE": {
+      "short_pct_float": 12.79,
+      "days_to_cover": 5.2,
+      "shares_short": 9472091,
+      "float_shares": 74612388,
+      "squeeze_risk": "MEDIUM"
+    },
+    "AMR": {
+      "short_pct_float": 17.67,
+      "days_to_cover": 6.8,
+      "shares_short": 1544158,
+      "float_shares": 10714497,
+      "squeeze_risk": "MEDIUM"
+    },
+    "PODD": {
+      "short_pct_float": 11.16,
+      "days_to_cover": 4.3,
+      "shares_short": 6861010,
+      "float_shares": 59666728,
+      "squeeze_risk": "MEDIUM"
+    },
+    "IFF": {
+      "short_pct_float": 6.73,
+      "days_to_cover": 5.7,
+      "shares_short": 12199574,
+      "float_shares": 249737772,
+      "squeeze_risk": "LOW"
+    },
+    "ABBV": {
+      "short_pct_float": 1.17,
+      "days_to_cover": 3.1,
+      "shares_short": 18611058,
+      "float_shares": 1764540654,
+      "squeeze_risk": "LOW"
+    },
+    "BATRK": {
+      "short_pct_float": 6.49,
+      "days_to_cover": 6.7,
+      "shares_short": 3368824,
+      "float_shares": 58607031,
+      "squeeze_risk": "LOW"
+    },
+    "DIS": {
+      "short_pct_float": 1.85,
+      "days_to_cover": 2.4,
+      "shares_short": 31569276,
+      "float_shares": 1705160178,
+      "squeeze_risk": "LOW"
+    },
+    "JPM": {
+      "short_pct_float": 1.0,
+      "days_to_cover": 3.3,
+      "shares_short": 26492146,
+      "float_shares": 2642251793,
+      "squeeze_risk": "LOW"
+    },
+    "SO": {
+      "short_pct_float": 3.22,
+      "days_to_cover": 5.8,
+      "shares_short": 37484015,
+      "float_shares": 1161827723,
+      "squeeze_risk": "LOW"
+    },
+    "SPB": {
+      "short_pct_float": 22.98,
+      "days_to_cover": 9.8,
+      "shares_short": 3888176,
+      "float_shares": 20257707,
+      "squeeze_risk": "HIGH"
+    },
+    "MNPR": {
+      "short_pct_float": 25.36,
+      "days_to_cover": 9.2,
+      "shares_short": 1179442,
+      "float_shares": 4532441,
+      "squeeze_risk": "HIGH"
+    },
+    "SEZL": {
+      "short_pct_float": 28.02,
+      "days_to_cover": 9.2,
+      "shares_short": 5347485,
+      "float_shares": 18738302,
+      "squeeze_risk": "HIGH"
+    },
+    "AVGO": {
+      "short_pct_float": 1.36,
+      "days_to_cover": 1.9,
+      "shares_short": 63680572,
+      "float_shares": 4726233709,
+      "squeeze_risk": "LOW"
+    },
+    "ABT": {
+      "short_pct_float": 1.27,
+      "days_to_cover": 2.8,
+      "shares_short": 19663094,
+      "float_shares": 1721827062,
+      "squeeze_risk": "LOW"
+    },
+    "SXT": {
+      "short_pct_float": 6.76,
+      "days_to_cover": 4.0,
+      "shares_short": 1654575,
+      "float_shares": 42011415,
+      "squeeze_risk": "LOW"
+    },
+    "ESEA": {
+      "short_pct_float": 1.81,
+      "days_to_cover": 1.9,
+      "shares_short": 51169,
+      "float_shares": 2843107,
+      "squeeze_risk": "LOW"
+    },
+    "CECO": {
+      "short_pct_float": 3.35,
+      "days_to_cover": 2.1,
+      "shares_short": 1749975,
+      "float_shares": 51700416,
+      "squeeze_risk": "LOW"
+    },
+    "FOX": {
+      "short_pct_float": 4.13,
+      "days_to_cover": 8.5,
+      "shares_short": 8980892,
+      "float_shares": 344324930,
+      "squeeze_risk": "LOW"
+    },
+    "LMND": {
+      "short_pct_float": 17.83,
+      "days_to_cover": 8.7,
+      "shares_short": 12712586,
+      "float_shares": 72241537,
+      "squeeze_risk": "MEDIUM"
+    },
+    "MIRM": {
+      "short_pct_float": 13.39,
+      "days_to_cover": 9.4,
+      "shares_short": 6799354,
+      "float_shares": 56743805,
+      "squeeze_risk": "MEDIUM"
+    },
+    "EFX": {
+      "short_pct_float": 6.43,
+      "days_to_cover": 5.5,
+      "shares_short": 6480647,
+      "float_shares": 116609954,
+      "squeeze_risk": "LOW"
+    },
+    "LNG": {
+      "short_pct_float": 2.3,
+      "days_to_cover": 2.0,
+      "shares_short": 4662198,
+      "float_shares": 202488601,
+      "squeeze_risk": "LOW"
+    },
+    "LOAR": {
+      "short_pct_float": 13.63,
+      "days_to_cover": 7.2,
+      "shares_short": 6014728,
+      "float_shares": 46087280,
+      "squeeze_risk": "MEDIUM"
+    },
+    "CLH": {
+      "short_pct_float": 3.69,
+      "days_to_cover": 4.2,
+      "shares_short": 1849651,
+      "float_shares": 49991580,
+      "squeeze_risk": "LOW"
+    },
+    "GPN": {
+      "short_pct_float": 5.29,
+      "days_to_cover": 4.4,
+      "shares_short": 11642904,
+      "float_shares": 219618612,
+      "squeeze_risk": "LOW"
+    },
+    "HUBB": {
+      "short_pct_float": 5.99,
+      "days_to_cover": 5.4,
+      "shares_short": 2748964,
+      "float_shares": 52559764,
+      "squeeze_risk": "LOW"
+    },
+    "TMO": {
+      "short_pct_float": 1.42,
+      "days_to_cover": 2.9,
+      "shares_short": 5262734,
+      "float_shares": 369641451,
+      "squeeze_risk": "LOW"
+    },
+    "WFC": {
+      "short_pct_float": 0.0,
+      "days_to_cover": null,
+      "shares_short": 846,
+      "float_shares": 2994255636,
+      "squeeze_risk": "LOW"
+    },
+    "FND": {
+      "short_pct_float": 16.42,
+      "days_to_cover": 6.7,
+      "shares_short": 16885060,
+      "float_shares": 102732196,
+      "squeeze_risk": "MEDIUM"
+    },
+    "MTDR": {
+      "short_pct_float": 12.41,
+      "days_to_cover": 9.0,
+      "shares_short": 14604373,
+      "float_shares": 115551959,
+      "squeeze_risk": "MEDIUM"
+    },
+    "CPAY": {
+      "short_pct_float": 5.85,
+      "days_to_cover": 6.9,
+      "shares_short": 3596418,
+      "float_shares": 61600391,
+      "squeeze_risk": "LOW"
+    },
+    "WM": {
+      "short_pct_float": 1.68,
+      "days_to_cover": 3.5,
+      "shares_short": 6650050,
+      "float_shares": 396386342,
+      "squeeze_risk": "LOW"
+    },
+    "KLAC": {
+      "short_pct_float": 2.29,
+      "days_to_cover": 2.4,
+      "shares_short": 29802185,
+      "float_shares": 1300161066,
+      "squeeze_risk": "LOW"
+    },
+    "DE": {
+      "short_pct_float": 2.0,
+      "days_to_cover": 4.1,
+      "shares_short": 5391870,
+      "float_shares": 269016836,
+      "squeeze_risk": "LOW"
+    },
+    "PM": {
+      "short_pct_float": 0.81,
+      "days_to_cover": 2.0,
+      "shares_short": 12629787,
+      "float_shares": 1554992788,
+      "squeeze_risk": "LOW"
+    },
+    "TEAM": {
+      "short_pct_float": 3.86,
+      "days_to_cover": 2.0,
+      "shares_short": 6065270,
+      "float_shares": 155826472,
+      "squeeze_risk": "LOW"
+    },
+    "GEF": {
+      "short_pct_float": 2.04,
+      "days_to_cover": 1.4,
+      "shares_short": 468381,
+      "float_shares": 26737300,
+      "squeeze_risk": "LOW"
+    },
+    "FTAI": {
+      "short_pct_float": 9.45,
+      "days_to_cover": 4.0,
+      "shares_short": 6039535,
+      "float_shares": 101031379,
+      "squeeze_risk": "LOW"
+    },
+    "MMS": {
+      "short_pct_float": 11.38,
+      "days_to_cover": 4.7,
+      "shares_short": 3356002,
+      "float_shares": 51726453,
+      "squeeze_risk": "MEDIUM"
+    },
+    "NMM": {
+      "short_pct_float": 5.59,
+      "days_to_cover": 6.3,
+      "shares_short": 1003610,
+      "float_shares": 15844989,
+      "squeeze_risk": "LOW"
+    },
+    "NVT": {
+      "short_pct_float": 4.24,
+      "days_to_cover": 2.2,
+      "shares_short": 6020945,
+      "float_shares": 160846629,
+      "squeeze_risk": "LOW"
+    },
+    "ZION": {
+      "short_pct_float": 5.38,
+      "days_to_cover": 3.7,
+      "shares_short": 6639431,
+      "float_shares": 142457245,
+      "squeeze_risk": "LOW"
+    },
+    "CLS": {
+      "short_pct_float": 4.13,
+      "days_to_cover": 1.8,
+      "shares_short": 5160498,
+      "float_shares": 125143269,
+      "squeeze_risk": "LOW"
+    },
+    "JNJ": {
+      "short_pct_float": 0.89,
+      "days_to_cover": 2.3,
+      "shares_short": 19162648,
+      "float_shares": 2403578935,
+      "squeeze_risk": "LOW"
+    },
+    "BLK": {
+      "short_pct_float": 1.35,
+      "days_to_cover": 3.0,
+      "shares_short": 2042969,
+      "float_shares": 143379058,
+      "squeeze_risk": "LOW"
+    },
+    "RHLD": {
+      "short_pct_float": 4.92,
+      "days_to_cover": 2.5,
+      "shares_short": 372738,
+      "float_shares": 2735060,
+      "squeeze_risk": "LOW"
+    },
+    "ARW": {
+      "short_pct_float": 4.71,
+      "days_to_cover": 4.1,
+      "shares_short": 2075153,
+      "float_shares": 46945176,
+      "squeeze_risk": "LOW"
+    },
+    "ICUI": {
+      "short_pct_float": 7.54,
+      "days_to_cover": 6.2,
+      "shares_short": 1574731,
+      "float_shares": 24559167,
+      "squeeze_risk": "LOW"
+    },
+    "APPF": {
+      "short_pct_float": 9.49,
+      "days_to_cover": 8.8,
+      "shares_short": 2283807,
+      "float_shares": 23246580,
+      "squeeze_risk": "LOW"
+    },
+    "ACGL": {
+      "short_pct_float": 3.2,
+      "days_to_cover": 4.6,
+      "shares_short": 8796861,
+      "float_shares": 313863099,
+      "squeeze_risk": "LOW"
+    },
+    "LPX": {
+      "short_pct_float": 11.1,
+      "days_to_cover": 7.8,
+      "shares_short": 7711249,
+      "float_shares": 58508772,
+      "squeeze_risk": "MEDIUM"
+    },
+    "QCOM": {
+      "short_pct_float": 4.22,
+      "days_to_cover": 3.5,
+      "shares_short": 40413256,
+      "float_shares": 1068074000,
+      "squeeze_risk": "LOW"
+    },
+    "MDGL": {
+      "short_pct_float": 15.13,
+      "days_to_cover": 8.0,
+      "shares_short": 2992801,
+      "float_shares": 15804232,
+      "squeeze_risk": "MEDIUM"
+    },
+    "BLDR": {
+      "short_pct_float": 9.67,
+      "days_to_cover": 4.7,
+      "shares_short": 8715462,
+      "float_shares": 104492192,
+      "squeeze_risk": "LOW"
+    },
+    "TJX": {
+      "short_pct_float": 1.53,
+      "days_to_cover": 2.0,
+      "shares_short": 16762923,
+      "float_shares": 1091539080,
+      "squeeze_risk": "LOW"
+    },
+    "CR": {
+      "short_pct_float": 2.02,
+      "days_to_cover": 2.5,
+      "shares_short": 1001548,
+      "float_shares": 54227839,
+      "squeeze_risk": "LOW"
+    },
+    "EEFT": {
+      "short_pct_float": 21.46,
+      "days_to_cover": 7.6,
+      "shares_short": 7312432,
+      "float_shares": 33962945,
+      "squeeze_risk": "HIGH"
+    },
+    "BALL": {
+      "short_pct_float": 4.24,
+      "days_to_cover": 5.2,
+      "shares_short": 9459455,
+      "float_shares": 259312846,
+      "squeeze_risk": "LOW"
+    },
+    "WAT": {
+      "short_pct_float": 3.06,
+      "days_to_cover": 3.3,
+      "shares_short": 3001954,
+      "float_shares": 98104788,
+      "squeeze_risk": "LOW"
+    },
+    "BWFG": {
+      "short_pct_float": 10.26,
+      "days_to_cover": 6.1,
+      "shares_short": 646541,
+      "float_shares": 5967824,
+      "squeeze_risk": "MEDIUM"
+    },
+    "WOR": {
+      "short_pct_float": 2.84,
+      "days_to_cover": 3.8,
+      "shares_short": 862244,
+      "float_shares": 30171413,
+      "squeeze_risk": "LOW"
+    },
+    "FRHC": {
+      "short_pct_float": 5.93,
+      "days_to_cover": 4.1,
+      "shares_short": 1248102,
+      "float_shares": 20744852,
+      "squeeze_risk": "LOW"
+    },
+    "NVR": {
+      "short_pct_float": 10.27,
+      "days_to_cover": 4.4,
+      "shares_short": 177849,
+      "float_shares": 2601894,
+      "squeeze_risk": "MEDIUM"
+    },
+    "MSM": {
+      "short_pct_float": 4.51,
+      "days_to_cover": 2.3,
+      "shares_short": 2040487,
+      "float_shares": 40841880,
+      "squeeze_risk": "LOW"
+    },
+    "SANM": {
+      "short_pct_float": 7.37,
+      "days_to_cover": 2.5,
+      "shares_short": 2180289,
+      "float_shares": 51038762,
+      "squeeze_risk": "LOW"
+    },
+    "J": {
+      "short_pct_float": 3.19,
+      "days_to_cover": 3.6,
+      "shares_short": 3237958,
+      "float_shares": 115262019,
+      "squeeze_risk": "LOW"
+    },
+    "NSC": {
+      "short_pct_float": 3.66,
+      "days_to_cover": 7.5,
+      "shares_short": 8205020,
+      "float_shares": 224250561,
+      "squeeze_risk": "LOW"
+    },
+    "HHH": {
+      "short_pct_float": 13.4,
+      "days_to_cover": 8.5,
+      "shares_short": 4188926,
+      "float_shares": 30444403,
+      "squeeze_risk": "MEDIUM"
+    },
+    "LQDA": {
+      "short_pct_float": 21.03,
+      "days_to_cover": 9.4,
+      "shares_short": 15302522,
+      "float_shares": 60518190,
+      "squeeze_risk": "HIGH"
+    },
+    "ALSN": {
+      "short_pct_float": 3.72,
+      "days_to_cover": 3.3,
+      "shares_short": 2198367,
+      "float_shares": 81405412,
+      "squeeze_risk": "LOW"
+    },
+    "KO": {
+      "short_pct_float": 1.3,
+      "days_to_cover": 2.7,
+      "shares_short": 55377168,
+      "float_shares": 3873389843,
+      "squeeze_risk": "LOW"
+    },
+    "SAIA": {
+      "short_pct_float": 4.09,
+      "days_to_cover": 3.0,
+      "shares_short": 1090584,
+      "float_shares": 26509399,
+      "squeeze_risk": "LOW"
+    },
+    "PFX": {
+      "short_pct_float": 0.24,
+      "days_to_cover": 2.3,
+      "shares_short": 3341,
+      "float_shares": 1374194,
+      "squeeze_risk": "LOW"
+    },
+    "ITW": {
+      "short_pct_float": 3.17,
+      "days_to_cover": 7.6,
+      "shares_short": 8979199,
+      "float_shares": 257149844,
+      "squeeze_risk": "LOW"
+    },
+    "JKHY": {
+      "short_pct_float": 8.36,
+      "days_to_cover": 5.2,
+      "shares_short": 5050140,
+      "float_shares": 69258784,
+      "squeeze_risk": "LOW"
+    },
+    "WHR": {
+      "short_pct_float": 0.03,
+      "days_to_cover": null,
+      "shares_short": 18514,
+      "float_shares": 61674182,
+      "squeeze_risk": "LOW"
+    },
+    "COR": {
+      "short_pct_float": 2.38,
+      "days_to_cover": 3.0,
+      "shares_short": 3976377,
+      "float_shares": 179762297,
+      "squeeze_risk": "LOW"
+    },
+    "HEI": {
+      "short_pct_float": 1.06,
+      "days_to_cover": 1.1,
+      "shares_short": 536775,
+      "float_shares": 124002263,
+      "squeeze_risk": "LOW"
+    },
+    "RYAN": {
+      "short_pct_float": 10.55,
+      "days_to_cover": 7.3,
+      "shares_short": 10845264,
+      "float_shares": 103810706,
+      "squeeze_risk": "MEDIUM"
+    },
+    "XMTR": {
+      "short_pct_float": 6.63,
+      "days_to_cover": 4.8,
+      "shares_short": 3172061,
+      "float_shares": 52479893,
+      "squeeze_risk": "LOW"
+    },
+    "CBZ": {
+      "short_pct_float": 3.36,
+      "days_to_cover": 1.6,
+      "shares_short": 1774483,
+      "float_shares": 49790383,
+      "squeeze_risk": "LOW"
+    },
+    "FRPT": {
+      "short_pct_float": 19.12,
+      "days_to_cover": 8.2,
+      "shares_short": 8034058,
+      "float_shares": 47191570,
+      "squeeze_risk": "MEDIUM"
+    },
+    "MELI": {
+      "short_pct_float": 2.46,
+      "days_to_cover": 2.1,
+      "shares_short": 1245013,
+      "float_shares": 50581720,
+      "squeeze_risk": "LOW"
+    },
+    "MTN": {
+      "short_pct_float": 23.91,
+      "days_to_cover": 7.0,
+      "shares_short": 5903945,
+      "float_shares": 31702955,
+      "squeeze_risk": "HIGH"
+    },
+    "PTN": {
+      "short_pct_float": 21.69,
+      "days_to_cover": 12.5,
+      "shares_short": 288208,
+      "float_shares": 1434155,
+      "squeeze_risk": "HIGH"
+    },
+    "MDT": {
+      "short_pct_float": 1.8,
+      "days_to_cover": 2.4,
+      "shares_short": 22004108,
+      "float_shares": 1224101991,
+      "squeeze_risk": "LOW"
+    },
+    "HRI": {
+      "short_pct_float": 13.19,
+      "days_to_cover": 8.2,
+      "shares_short": 3295727,
+      "float_shares": 30640424,
+      "squeeze_risk": "MEDIUM"
+    },
+    "MUSA": {
+      "short_pct_float": 6.88,
+      "days_to_cover": 4.7,
+      "shares_short": 1205615,
+      "float_shares": 16302592,
+      "squeeze_risk": "LOW"
+    },
+    "CLX": {
+      "short_pct_float": 8.59,
+      "days_to_cover": 4.2,
+      "shares_short": 9036156,
+      "float_shares": 120712477,
+      "squeeze_risk": "LOW"
+    },
+    "TXT": {
+      "short_pct_float": 4.74,
+      "days_to_cover": 2.8,
+      "shares_short": 6914242,
+      "float_shares": 168149807,
+      "squeeze_risk": "LOW"
+    },
+    "HWKN": {
+      "short_pct_float": 7.57,
+      "days_to_cover": 11.2,
+      "shares_short": 1275377,
+      "float_shares": 19914637,
+      "squeeze_risk": "LOW"
+    },
+    "AMD": {
+      "short_pct_float": 2.51,
+      "days_to_cover": 1.2,
+      "shares_short": 41422282,
+      "float_shares": 1631739207,
+      "squeeze_risk": "LOW"
+    },
+    "KKR": {
+      "short_pct_float": 2.74,
+      "days_to_cover": 3.6,
+      "shares_short": 18780698,
+      "float_shares": 685769817,
+      "squeeze_risk": "LOW"
+    },
+    "SON": {
+      "short_pct_float": 12.61,
+      "days_to_cover": 10.8,
+      "shares_short": 9721360,
+      "float_shares": 97746576,
+      "squeeze_risk": "MEDIUM"
+    },
+    "CHTR": {
+      "short_pct_float": 31.82,
+      "days_to_cover": 3.8,
+      "shares_short": 12648647,
+      "float_shares": 110554767,
+      "squeeze_risk": "HIGH"
+    },
+    "CVSA": {
+      "short_pct_float": 18.84,
+      "days_to_cover": 12.7,
+      "shares_short": 3669501,
+      "float_shares": 32338061,
+      "squeeze_risk": "MEDIUM"
+    },
+    "KGS": {
+      "short_pct_float": 11.4,
+      "days_to_cover": 5.5,
+      "shares_short": 9153263,
+      "float_shares": 100719535,
+      "squeeze_risk": "MEDIUM"
+    },
+    "JCI": {
+      "short_pct_float": 1.91,
+      "days_to_cover": 2.0,
+      "shares_short": 8979243,
+      "float_shares": 598249087,
+      "squeeze_risk": "LOW"
+    },
+    "SLGL": {
+      "short_pct_float": 12.33,
+      "days_to_cover": 0.7,
+      "shares_short": 162016,
+      "float_shares": 118604,
+      "squeeze_risk": "MEDIUM"
+    },
+    "AWR": {
+      "short_pct_float": 3.37,
+      "days_to_cover": 3.9,
+      "shares_short": 944069,
+      "float_shares": 39125216,
+      "squeeze_risk": "LOW"
+    },
+    "ASTS": {
+      "short_pct_float": 23.64,
+      "days_to_cover": 4.4,
+      "shares_short": 73371511,
+      "float_shares": 273587438,
+      "squeeze_risk": "HIGH"
+    },
+    "COO": {
+      "short_pct_float": 5.09,
+      "days_to_cover": 2.3,
+      "shares_short": 8308652,
+      "float_shares": 185845373,
+      "squeeze_risk": "LOW"
+    },
+    "PVH": {
+      "short_pct_float": 11.79,
+      "days_to_cover": 4.0,
+      "shares_short": 3555252,
+      "float_shares": 43169511,
+      "squeeze_risk": "MEDIUM"
+    },
+    "MS": {
+      "short_pct_float": 0.01,
+      "days_to_cover": 0.0,
+      "shares_short": 90159,
+      "float_shares": 1184771619,
+      "squeeze_risk": "LOW"
+    },
+    "CVCO": {
+      "short_pct_float": 5.35,
+      "days_to_cover": 3.0,
+      "shares_short": 332614,
+      "float_shares": 7519465,
+      "squeeze_risk": "LOW"
+    },
+    "BRO": {
+      "short_pct_float": 6.68,
+      "days_to_cover": 7.5,
+      "shares_short": 16691501,
+      "float_shares": 284714315,
+      "squeeze_risk": "LOW"
+    },
+    "SAFT": {
+      "short_pct_float": 4.46,
+      "days_to_cover": 3.5,
+      "shares_short": 473143,
+      "float_shares": 13597650,
+      "squeeze_risk": "LOW"
+    },
+    "CDNL": {
+      "short_pct_float": 18.16,
+      "days_to_cover": 2.1,
+      "shares_short": 3572827,
+      "float_shares": 16628820,
+      "squeeze_risk": "MEDIUM"
+    },
+    "AMGN": {
+      "short_pct_float": 2.67,
+      "days_to_cover": 5.3,
+      "shares_short": 14448058,
+      "float_shares": 539445620,
+      "squeeze_risk": "LOW"
+    },
+    "BAH": {
+      "short_pct_float": 8.02,
+      "days_to_cover": 3.1,
+      "shares_short": 7232667,
+      "float_shares": 116986084,
+      "squeeze_risk": "LOW"
+    },
+    "STRA": {
+      "short_pct_float": 10.47,
+      "days_to_cover": 4.9,
+      "shares_short": 1560947,
+      "float_shares": 20790872,
+      "squeeze_risk": "MEDIUM"
+    },
+    "CVX": {
+      "short_pct_float": 1.33,
+      "days_to_cover": 3.2,
+      "shares_short": 25869427,
+      "float_shares": 1858237423,
+      "squeeze_risk": "LOW"
+    },
+    "WDFC": {
+      "short_pct_float": 4.99,
+      "days_to_cover": 4.0,
+      "shares_short": 478633,
+      "float_shares": 13329672,
+      "squeeze_risk": "LOW"
+    },
+    "TXN": {
+      "short_pct_float": 2.82,
+      "days_to_cover": 2.9,
+      "shares_short": 23169470,
+      "float_shares": 911586405,
+      "squeeze_risk": "LOW"
+    },
+    "UNH": {
+      "short_pct_float": 1.67,
+      "days_to_cover": 1.6,
+      "shares_short": 13438209,
+      "float_shares": 893486867,
+      "squeeze_risk": "LOW"
+    },
+    "HSY": {
+      "short_pct_float": 10.29,
+      "days_to_cover": 5.8,
+      "shares_short": 12837955,
+      "float_shares": 145600243,
+      "squeeze_risk": "MEDIUM"
+    },
+    "HCA": {
+      "short_pct_float": 3.7,
+      "days_to_cover": 3.8,
+      "shares_short": 4930224,
+      "float_shares": 136937389,
+      "squeeze_risk": "LOW"
+    },
+    "AXSM": {
+      "short_pct_float": 10.14,
+      "days_to_cover": 4.7,
+      "shares_short": 3449133,
+      "float_shares": 44682109,
+      "squeeze_risk": "MEDIUM"
+    },
+    "V": {
+      "short_pct_float": 1.32,
+      "days_to_cover": 3.4,
+      "shares_short": 22695191,
+      "float_shares": 1699852931,
+      "squeeze_risk": "LOW"
+    },
+    "VRTS": {
+      "short_pct_float": 9.1,
+      "days_to_cover": 3.1,
+      "shares_short": 386528,
+      "float_shares": 6141964,
+      "squeeze_risk": "LOW"
+    },
+    "NFLX": {
+      "short_pct_float": 2.24,
+      "days_to_cover": 2.3,
+      "shares_short": 91251280,
+      "float_shares": 4077458432,
+      "squeeze_risk": "LOW"
+    },
+    "CAVA": {
+      "short_pct_float": 14.56,
+      "days_to_cover": 6.5,
+      "shares_short": 16029459,
+      "float_shares": 107961026,
+      "squeeze_risk": "MEDIUM"
+    },
+    "BAC": {
+      "short_pct_float": 0.0,
+      "days_to_cover": null,
+      "shares_short": 1040,
+      "float_shares": 6873298191,
+      "squeeze_risk": "LOW"
+    },
+    "AJG": {
+      "short_pct_float": 2.81,
+      "days_to_cover": 4.9,
+      "shares_short": 7115907,
+      "float_shares": 253674468,
+      "squeeze_risk": "LOW"
+    },
+    "SSB": {
+      "short_pct_float": 4.25,
+      "days_to_cover": 4.1,
+      "shares_short": 3698319,
+      "float_shares": 95411326,
+      "squeeze_risk": "LOW"
+    },
+    "FCNCA": {
+      "short_pct_float": 5.58,
+      "days_to_cover": 6.5,
+      "shares_short": 480981,
+      "float_shares": 7932484,
+      "squeeze_risk": "LOW"
+    },
+    "DKS": {
+      "short_pct_float": 23.05,
+      "days_to_cover": 4.1,
+      "shares_short": 9994691,
+      "float_shares": 42493213,
+      "squeeze_risk": "HIGH"
+    },
+    "DHR": {
+      "short_pct_float": 1.32,
+      "days_to_cover": 2.6,
+      "shares_short": 8275060,
+      "float_shares": 626381626,
+      "squeeze_risk": "LOW"
+    },
+    "EXE": {
+      "short_pct_float": 6.24,
+      "days_to_cover": 4.6,
+      "shares_short": 14395193,
+      "float_shares": 229763299,
+      "squeeze_risk": "LOW"
+    },
+    "ARES": {
+      "short_pct_float": 13.28,
+      "days_to_cover": 7.6,
+      "shares_short": 14266955,
+      "float_shares": 219981918,
+      "squeeze_risk": "MEDIUM"
+    },
+    "BX": {
+      "short_pct_float": 3.0,
+      "days_to_cover": 5.4,
+      "shares_short": 22408251,
+      "float_shares": 754954561,
+      "squeeze_risk": "LOW"
+    },
+    "HON": {
+      "short_pct_float": 2.73,
+      "days_to_cover": 3.2,
+      "shares_short": 8669086,
+      "float_shares": 297637860,
+      "squeeze_risk": "LOW"
+    },
+    "META": {
+      "short_pct_float": 2.55,
+      "days_to_cover": 3.7,
+      "shares_short": 56445257,
+      "float_shares": 2211225371,
+      "squeeze_risk": "LOW"
+    },
+    "BMI": {
+      "short_pct_float": 17.62,
+      "days_to_cover": 10.0,
+      "shares_short": 3492886,
+      "float_shares": 28381130,
+      "squeeze_risk": "MEDIUM"
+    },
+    "TSLA": {
+      "short_pct_float": 1.77,
+      "days_to_cover": 1.6,
+      "shares_short": 57382164,
+      "float_shares": 3246123408,
+      "squeeze_risk": "LOW"
+    },
+    "AMRZ": {
+      "short_pct_float": 3.17,
+      "days_to_cover": 4.0,
+      "shares_short": 16787856,
+      "float_shares": 472023536,
+      "squeeze_risk": "LOW"
+    },
+    "RSG": {
+      "short_pct_float": 2.43,
+      "days_to_cover": 3.6,
+      "shares_short": 4721699,
+      "float_shares": 304009049,
+      "squeeze_risk": "LOW"
+    },
+    "ZBRA": {
+      "short_pct_float": 3.68,
+      "days_to_cover": 3.4,
+      "shares_short": 1475869,
+      "float_shares": 46643419,
+      "squeeze_risk": "LOW"
+    },
+    "SAIC": {
+      "short_pct_float": 5.84,
+      "days_to_cover": 3.8,
+      "shares_short": 2180056,
+      "float_shares": 41523584,
+      "squeeze_risk": "LOW"
+    },
+    "ZTS": {
+      "short_pct_float": 3.91,
+      "days_to_cover": 3.1,
+      "shares_short": 14019547,
+      "float_shares": 405515704,
+      "squeeze_risk": "LOW"
+    },
+    "CCI": {
+      "short_pct_float": 3.07,
+      "days_to_cover": 3.6,
+      "shares_short": 10954978,
+      "float_shares": 424477053,
+      "squeeze_risk": "LOW"
+    },
+    "TKO": {
+      "short_pct_float": 11.22,
+      "days_to_cover": 6.2,
+      "shares_short": 7365088,
+      "float_shares": 59080804,
+      "squeeze_risk": "MEDIUM"
+    },
+    "NBR": {
+      "short_pct_float": 5.95,
+      "days_to_cover": 3.9,
+      "shares_short": 864919,
+      "float_shares": 14400613,
+      "squeeze_risk": "LOW"
+    },
+    "CMPR": {
+      "short_pct_float": 14.26,
+      "days_to_cover": 8.9,
+      "shares_short": 2134904,
+      "float_shares": 14892737,
+      "squeeze_risk": "MEDIUM"
+    },
+    "GEHC": {
+      "short_pct_float": 4.4,
+      "days_to_cover": 5.7,
+      "shares_short": 17531217,
+      "float_shares": 450681947,
+      "squeeze_risk": "LOW"
+    },
+    "GS": {
+      "short_pct_float": 2.01,
+      "days_to_cover": 2.2,
+      "shares_short": 5776427,
+      "float_shares": 298222316,
+      "squeeze_risk": "LOW"
+    },
+    "IONQ": {
+      "short_pct_float": 11.89,
+      "days_to_cover": 1.8,
+      "shares_short": 54819431,
+      "float_shares": 429690565,
+      "squeeze_risk": "MEDIUM"
+    },
+    "POST": {
+      "short_pct_float": 12.27,
+      "days_to_cover": 6.4,
+      "shares_short": 4449279,
+      "float_shares": 34868371,
+      "squeeze_risk": "MEDIUM"
+    },
+    "ENPH": {
+      "short_pct_float": 24.75,
+      "days_to_cover": 5.8,
+      "shares_short": 27222223,
+      "float_shares": 129781782,
+      "squeeze_risk": "HIGH"
+    },
+    "AUGO": {
+      "short_pct_float": 14.27,
+      "days_to_cover": 6.5,
+      "shares_short": 4940033,
+      "float_shares": 40282189,
+      "squeeze_risk": "MEDIUM"
+    },
+    "DASH": {
+      "short_pct_float": 3.53,
+      "days_to_cover": 3.0,
+      "shares_short": 14463413,
+      "float_shares": 407703266,
+      "squeeze_risk": "LOW"
+    },
+    "CARR": {
+      "short_pct_float": 3.03,
+      "days_to_cover": 2.7,
+      "shares_short": 20397841,
+      "float_shares": 777988540,
+      "squeeze_risk": "LOW"
+    },
+    "ALGN": {
+      "short_pct_float": 7.08,
+      "days_to_cover": 5.0,
+      "shares_short": 4364683,
+      "float_shares": 66398099,
+      "squeeze_risk": "LOW"
+    },
+    "LOW": {
+      "short_pct_float": 1.88,
+      "days_to_cover": 2.9,
+      "shares_short": 9484785,
+      "float_shares": 559836053,
+      "squeeze_risk": "LOW"
+    },
+    "ADSK": {
+      "short_pct_float": 4.85,
+      "days_to_cover": 4.8,
+      "shares_short": 9044046,
+      "float_shares": 207457120,
+      "squeeze_risk": "LOW"
+    },
+    "KMPR": {
+      "short_pct_float": 9.17,
+      "days_to_cover": 6.7,
+      "shares_short": 4822295,
+      "float_shares": 58258153,
+      "squeeze_risk": "LOW"
+    },
+    "CAR": {
+      "short_pct_float": 42.18,
+      "days_to_cover": 10.8,
+      "shares_short": 4101765,
+      "float_shares": 14321713,
+      "squeeze_risk": "HIGH"
+    },
+    "COP": {
+      "short_pct_float": 1.66,
+      "days_to_cover": 2.9,
+      "shares_short": 19617199,
+      "float_shares": 1179852153,
+      "squeeze_risk": "LOW"
+    },
+    "MOH": {
+      "short_pct_float": 6.82,
+      "days_to_cover": 3.9,
+      "shares_short": 3059169,
+      "float_shares": 47962926,
+      "squeeze_risk": "LOW"
+    },
+    "C": {
+      "short_pct_float": 0.03,
+      "days_to_cover": 0.0,
+      "shares_short": 434717,
+      "float_shares": 1650520290,
+      "squeeze_risk": "LOW"
+    },
+    "PAYX": {
+      "short_pct_float": 6.76,
+      "days_to_cover": 9.7,
+      "shares_short": 21575219,
+      "float_shares": 319668403,
+      "squeeze_risk": "LOW"
+    },
+    "AZO": {
+      "short_pct_float": 3.79,
+      "days_to_cover": 2.9,
+      "shares_short": 601141,
+      "float_shares": 15845446,
+      "squeeze_risk": "LOW"
+    },
+    "L": {
+      "short_pct_float": 3.04,
+      "days_to_cover": 4.5,
+      "shares_short": 4971681,
+      "float_shares": 162489995,
+      "squeeze_risk": "LOW"
+    },
+    "LULU": {
+      "short_pct_float": 11.66,
+      "days_to_cover": 3.0,
+      "shares_short": 11965501,
+      "float_shares": 98926963,
+      "squeeze_risk": "MEDIUM"
+    },
+    "SIGI": {
+      "short_pct_float": 2.74,
+      "days_to_cover": 3.1,
+      "shares_short": 1220847,
+      "float_shares": 55346722,
+      "squeeze_risk": "LOW"
+    },
+    "ISRG": {
+      "short_pct_float": 2.28,
+      "days_to_cover": 3.6,
+      "shares_short": 7862874,
+      "float_shares": 344622785,
+      "squeeze_risk": "LOW"
+    },
+    "ES": {
+      "short_pct_float": 3.32,
+      "days_to_cover": 3.3,
+      "shares_short": 9508850,
+      "float_shares": 376326284,
+      "squeeze_risk": "LOW"
+    },
+    "NIC": {
+      "short_pct_float": 6.51,
+      "days_to_cover": 8.8,
+      "shares_short": 1285522,
+      "float_shares": 19682869,
+      "squeeze_risk": "LOW"
+    },
+    "CABO": {
+      "short_pct_float": 53.91,
+      "days_to_cover": 0.7,
+      "shares_short": 2660535,
+      "float_shares": 4533730,
+      "squeeze_risk": "HIGH"
+    },
+    "PLMR": {
+      "short_pct_float": 4.64,
+      "days_to_cover": 3.8,
+      "shares_short": 1025038,
+      "float_shares": 25618380,
+      "squeeze_risk": "LOW"
+    },
+    "PVLA": {
+      "short_pct_float": 18.91,
+      "days_to_cover": 12.3,
+      "shares_short": 2449041,
+      "float_shares": 11014130,
+      "squeeze_risk": "MEDIUM"
+    },
+    "SPGI": {
+      "short_pct_float": 2.6,
+      "days_to_cover": 5.2,
+      "shares_short": 7547176,
+      "float_shares": 289302806,
+      "squeeze_risk": "LOW"
+    },
+    "WTW": {
+      "short_pct_float": 2.64,
+      "days_to_cover": 3.7,
+      "shares_short": 2127187,
+      "float_shares": 91760684,
+      "squeeze_risk": "LOW"
+    },
+    "EXP": {
+      "short_pct_float": 9.5,
+      "days_to_cover": 5.8,
+      "shares_short": 2207578,
+      "float_shares": 29981588,
+      "squeeze_risk": "LOW"
+    },
+    "GGG": {
+      "short_pct_float": 4.31,
+      "days_to_cover": 3.0,
+      "shares_short": 5386357,
+      "float_shares": 158941378,
+      "squeeze_risk": "LOW"
+    },
+    "SJM": {
+      "short_pct_float": 5.24,
+      "days_to_cover": 3.6,
+      "shares_short": 5473426,
+      "float_shares": 104702164,
+      "squeeze_risk": "LOW"
+    },
+    "GVH": {
+      "short_pct_float": 4.23,
+      "days_to_cover": 0.1,
+      "shares_short": 179487,
+      "float_shares": 2348636,
+      "squeeze_risk": "LOW"
+    },
+    "ABG": {
+      "short_pct_float": 15.52,
+      "days_to_cover": 7.9,
+      "shares_short": 1620443,
+      "float_shares": 15643641,
+      "squeeze_risk": "MEDIUM"
+    },
+    "CSW": {
+      "short_pct_float": 7.31,
+      "days_to_cover": 7.7,
+      "shares_short": 877109,
+      "float_shares": 16078880,
+      "squeeze_risk": "LOW"
+    },
+    "TCI": {
+      "short_pct_float": 1.54,
+      "days_to_cover": 1.3,
+      "shares_short": 29687,
+      "float_shares": 1072657,
+      "squeeze_risk": "LOW"
+    },
+    "CHMG": {
+      "short_pct_float": 4.73,
+      "days_to_cover": 5.0,
+      "shares_short": 199353,
+      "float_shares": 3304452,
+      "squeeze_risk": "LOW"
+    },
+    "STC": {
+      "short_pct_float": 5.96,
+      "days_to_cover": 2.9,
+      "shares_short": 1523157,
+      "float_shares": 29881960,
+      "squeeze_risk": "LOW"
+    },
+    "AIN": {
+      "short_pct_float": 3.88,
+      "days_to_cover": 4.2,
+      "shares_short": 809699,
+      "float_shares": 28215684,
+      "squeeze_risk": "LOW"
+    },
+    "SXI": {
+      "short_pct_float": 5.2,
+      "days_to_cover": 2.9,
+      "shares_short": 456378,
+      "float_shares": 11878823,
+      "squeeze_risk": "LOW"
+    },
+    "ITGR": {
+      "short_pct_float": 11.99,
+      "days_to_cover": 4.1,
+      "shares_short": 3432036,
+      "float_shares": 28900796,
+      "squeeze_risk": "MEDIUM"
+    },
+    "SRE": {
+      "short_pct_float": 2.28,
+      "days_to_cover": 2.6,
+      "shares_short": 13169368,
+      "float_shares": 652844058,
+      "squeeze_risk": "LOW"
+    },
+    "TMCI": {
+      "short_pct_float": 5.29,
+      "days_to_cover": 4.6,
+      "shares_short": 2773676,
+      "float_shares": 50145880,
+      "squeeze_risk": "LOW"
+    },
+    "AMZN": {
+      "short_pct_float": 1.08,
+      "days_to_cover": 2.5,
+      "shares_short": 106380880,
+      "float_shares": 9838658282,
+      "squeeze_risk": "LOW"
+    },
+    "RDDT": {
+      "short_pct_float": 16.9,
+      "days_to_cover": 6.1,
+      "shares_short": 24643208,
+      "float_shares": 141450813,
+      "squeeze_risk": "MEDIUM"
+    },
+    "MIDD": {
+      "short_pct_float": 5.31,
+      "days_to_cover": 4.0,
+      "shares_short": 1766027,
+      "float_shares": 36033022,
+      "squeeze_risk": "LOW"
+    },
+    "MRK": {
+      "short_pct_float": 1.24,
+      "days_to_cover": 2.6,
+      "shares_short": 30551730,
+      "float_shares": 2461227338,
+      "squeeze_risk": "LOW"
+    },
+    "SUI": {
+      "short_pct_float": 8.81,
+      "days_to_cover": 4.9,
+      "shares_short": 7599971,
+      "float_shares": 117731666,
+      "squeeze_risk": "LOW"
+    },
+    "NEE": {
+      "short_pct_float": 0.0,
+      "days_to_cover": null,
+      "shares_short": 40565,
+      "float_shares": 2092922679,
+      "squeeze_risk": "LOW"
+    },
+    "PLD": {
+      "short_pct_float": 2.28,
+      "days_to_cover": 5.2,
+      "shares_short": 18954669,
+      "float_shares": 945912517,
+      "squeeze_risk": "LOW"
+    },
+    "WCC": {
+      "short_pct_float": 2.98,
+      "days_to_cover": 2.1,
+      "shares_short": 1282661,
+      "float_shares": 47845847,
+      "squeeze_risk": "LOW"
+    },
+    "CRSP": {
+      "short_pct_float": 16.33,
+      "days_to_cover": 6.6,
+      "shares_short": 13841168,
+      "float_shares": 96592440,
+      "squeeze_risk": "MEDIUM"
+    },
+    "AXP": {
+      "short_pct_float": 2.03,
+      "days_to_cover": 3.8,
+      "shares_short": 10515586,
+      "float_shares": 517619219,
+      "squeeze_risk": "LOW"
+    },
+    "AAPL": {
+      "short_pct_float": 1.03,
+      "days_to_cover": 3.5,
+      "shares_short": 149531875,
+      "float_shares": 14507913256,
+      "squeeze_risk": "LOW"
+    },
+    "SPG": {
+      "short_pct_float": 0.0,
+      "days_to_cover": null,
+      "shares_short": 654,
+      "float_shares": 318803725,
+      "squeeze_risk": "LOW"
+    },
+    "TNC": {
+      "short_pct_float": 13.51,
+      "days_to_cover": 9.2,
+      "shares_short": 1560263,
+      "float_shares": 16599219,
+      "squeeze_risk": "MEDIUM"
+    },
+    "AIG": {
+      "short_pct_float": 2.68,
+      "days_to_cover": 3.6,
+      "shares_short": 12005414,
+      "float_shares": 516909483,
+      "squeeze_risk": "LOW"
+    },
+    "UBER": {
+      "short_pct_float": 2.28,
+      "days_to_cover": 2.1,
+      "shares_short": 44891269,
+      "float_shares": 2035833633,
+      "squeeze_risk": "LOW"
+    },
+    "EFSC": {
+      "short_pct_float": 3.86,
+      "days_to_cover": 4.6,
+      "shares_short": 1349592,
+      "float_shares": 34505688,
+      "squeeze_risk": "LOW"
+    },
+    "LKFN": {
+      "short_pct_float": 8.89,
+      "days_to_cover": 10.0,
+      "shares_short": 1782714,
+      "float_shares": 23672347,
+      "squeeze_risk": "LOW"
+    },
+    "SNPS": {
+      "short_pct_float": 2.71,
+      "days_to_cover": 2.5,
+      "shares_short": 5145004,
+      "float_shares": 189225048,
+      "squeeze_risk": "LOW"
+    },
+    "ERIE": {
+      "short_pct_float": 9.79,
+      "days_to_cover": 17.2,
+      "shares_short": 2451900,
+      "float_shares": 25150381,
+      "squeeze_risk": "LOW"
+    },
+    "MORN": {
+      "short_pct_float": 4.12,
+      "days_to_cover": 3.8,
+      "shares_short": 908693,
+      "float_shares": 19355093,
+      "squeeze_risk": "LOW"
+    },
+    "ELV": {
+      "short_pct_float": 2.85,
+      "days_to_cover": 3.3,
+      "shares_short": 5503432,
+      "float_shares": 215576247,
+      "squeeze_risk": "LOW"
+    },
+    "TMDX": {
+      "short_pct_float": 42.96,
+      "days_to_cover": 12.2,
+      "shares_short": 9594154,
+      "float_shares": 33580371,
+      "squeeze_risk": "HIGH"
+    },
+    "MAA": {
+      "short_pct_float": 3.0,
+      "days_to_cover": 2.3,
+      "shares_short": 3461777,
+      "float_shares": 101919755,
+      "squeeze_risk": "LOW"
+    },
+    "RLI": {
+      "short_pct_float": 8.75,
+      "days_to_cover": 9.4,
+      "shares_short": 7095182,
+      "float_shares": 81615824,
+      "squeeze_risk": "LOW"
+    },
+    "Q": {
+      "short_pct_float": 2.89,
+      "days_to_cover": 2.7,
+      "shares_short": 5240840,
+      "float_shares": 208478938,
+      "squeeze_risk": "LOW"
+    },
+    "CNS": {
+      "short_pct_float": 7.29,
+      "days_to_cover": 7.0,
+      "shares_short": 2060035,
+      "float_shares": 27833954,
+      "squeeze_risk": "LOW"
+    },
+    "DBD": {
+      "short_pct_float": 20.88,
+      "days_to_cover": 14.1,
+      "shares_short": 3404133,
+      "float_shares": 29128370,
+      "squeeze_risk": "HIGH"
+    },
+    "NOW": {
+      "short_pct_float": 2.37,
+      "days_to_cover": 1.3,
+      "shares_short": 24577180,
+      "float_shares": 1035311828,
+      "squeeze_risk": "LOW"
+    },
+    "HOOD": {
+      "short_pct_float": 5.48,
+      "days_to_cover": 2.1,
+      "shares_short": 43047897,
+      "float_shares": 787047386,
+      "squeeze_risk": "LOW"
+    },
+    "BSX": {
+      "short_pct_float": 2.4,
+      "days_to_cover": 2.5,
+      "shares_short": 34744571,
+      "float_shares": 1445240760,
+      "squeeze_risk": "LOW"
+    },
+    "GLP": {
+      "short_pct_float": 0.81,
+      "days_to_cover": 1.9,
+      "shares_short": 188781,
+      "float_shares": 27324701,
+      "squeeze_risk": "LOW"
+    },
+    "MP": {
+      "short_pct_float": 22.29,
+      "days_to_cover": 5.4,
+      "shares_short": 36530587,
+      "float_shares": 144395278,
+      "squeeze_risk": "HIGH"
+    },
+    "PANW": {
+      "short_pct_float": 2.85,
+      "days_to_cover": 2.5,
+      "shares_short": 23284732,
+      "float_shares": 815762020,
+      "squeeze_risk": "LOW"
+    },
+    "CALM": {
+      "short_pct_float": 14.98,
+      "days_to_cover": 6.2,
+      "shares_short": 5782921,
+      "float_shares": 41593932,
+      "squeeze_risk": "MEDIUM"
+    },
+    "EOG": {
+      "short_pct_float": 3.72,
+      "days_to_cover": 4.7,
+      "shares_short": 17223870,
+      "float_shares": 516280666,
+      "squeeze_risk": "LOW"
+    },
+    "IT": {
+      "short_pct_float": 13.9,
+      "days_to_cover": 6.9,
+      "shares_short": 6190538,
+      "float_shares": 57271559,
+      "squeeze_risk": "MEDIUM"
+    },
+    "AYI": {
+      "short_pct_float": 2.88,
+      "days_to_cover": 3.0,
+      "shares_short": 738053,
+      "float_shares": 29299081,
+      "squeeze_risk": "LOW"
+    },
+    "CTAS": {
+      "short_pct_float": 3.93,
+      "days_to_cover": 5.4,
+      "shares_short": 11637266,
+      "float_shares": 339208840,
+      "squeeze_risk": "LOW"
+    },
+    "MSFT": {
+      "short_pct_float": 0.99,
+      "days_to_cover": 2.6,
+      "shares_short": 73359792,
+      "float_shares": 7415500832,
+      "squeeze_risk": "LOW"
+    },
+    "MTH": {
+      "short_pct_float": 8.79,
+      "days_to_cover": 5.5,
+      "shares_short": 3833094,
+      "float_shares": 62705702,
+      "squeeze_risk": "LOW"
+    },
+    "MA": {
+      "short_pct_float": 0.89,
+      "days_to_cover": 2.7,
+      "shares_short": 7735371,
+      "float_shares": 863570747,
+      "squeeze_risk": "LOW"
+    },
+    "GE": {
+      "short_pct_float": 1.37,
+      "days_to_cover": 3.4,
+      "shares_short": 14134677,
+      "float_shares": 1029590520,
+      "squeeze_risk": "LOW"
+    },
+    "FCN": {
+      "short_pct_float": 5.96,
+      "days_to_cover": 2.6,
+      "shares_short": 999802,
+      "float_shares": 26014516,
+      "squeeze_risk": "LOW"
+    },
+    "PRIM": {
+      "short_pct_float": 12.7,
+      "days_to_cover": 4.5,
+      "shares_short": 4819760,
+      "float_shares": 52007092,
+      "squeeze_risk": "MEDIUM"
+    },
+    "ASND": {
+      "short_pct_float": 4.46,
+      "days_to_cover": 3.7,
+      "shares_short": 2480407,
+      "float_shares": 65541422,
+      "squeeze_risk": "LOW"
+    },
+    "AWI": {
+      "short_pct_float": 4.01,
+      "days_to_cover": 2.6,
+      "shares_short": 1432028,
+      "float_shares": 41125233,
+      "squeeze_risk": "LOW"
+    },
+    "NTB": {
+      "short_pct_float": 2.26,
+      "days_to_cover": 4.1,
+      "shares_short": 881485,
+      "float_shares": 38865393,
+      "squeeze_risk": "LOW"
+    },
+    "IEX": {
+      "short_pct_float": 3.27,
+      "days_to_cover": 3.0,
+      "shares_short": 2100883,
+      "float_shares": 73266231,
+      "squeeze_risk": "LOW"
+    },
+    "AMAT": {
+      "short_pct_float": 3.1,
+      "days_to_cover": 3.1,
+      "shares_short": 24338737,
+      "float_shares": 783829506,
       "squeeze_risk": "LOW"
     }
   }
