@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T03:57:44.124048",
+  "last_updated": "2026-12-27T12:33:24.888788",
   "events": [
     {
       "ticker": "UNH",
@@ -7,7 +7,7 @@
       "implied_move": 0.0716,
       "implied_move_pct": 7.16,
       "stock_price": 350.35,
-      "straddle_cost": 25.08,
+      "straddle_cost": 25.1,
       "options_expiry": "2027-01-15",
       "avg_realized_move": 0.1076,
       "avg_realized_pct": 10.76,
@@ -19,80 +19,46 @@
       "last_surprise": null
     },
     {
-      "ticker": "LLY",
-      "earnings_date": "2027-02-03",
-      "implied_move": 0.1092,
-      "implied_move_pct": 10.92,
-      "stock_price": 1349.81,
-      "straddle_cost": 147.43,
-      "options_expiry": "2027-02-19",
-      "avg_realized_move": 0.0769,
-      "avg_realized_pct": 7.69,
-      "mispricing": {
-        "ratio": 1.42,
-        "signal": "FAIR"
-      },
-      "beat_rate": 1.0,
-      "last_surprise": 6.6704
-    },
-    {
       "ticker": "WFC",
       "earnings_date": "2027-01-14",
-      "implied_move": 0.0594,
-      "implied_move_pct": 5.94,
+      "implied_move": 0.0587,
+      "implied_move_pct": 5.87,
       "stock_price": 79.84,
-      "straddle_cost": 4.74,
+      "straddle_cost": 4.69,
       "options_expiry": "2027-01-15",
       "avg_realized_move": 0.0482,
       "avg_realized_pct": 4.82,
       "mispricing": {
-        "ratio": 1.23,
+        "ratio": 1.22,
         "signal": "FAIR"
       },
       "beat_rate": null,
       "last_surprise": null
     },
     {
-      "ticker": "PM",
-      "earnings_date": "2027-02-04",
-      "implied_move": 0.0871,
-      "implied_move_pct": 8.71,
-      "stock_price": 184.37,
-      "straddle_cost": 16.05,
-      "options_expiry": "2027-02-19",
-      "avg_realized_move": 0.0651,
-      "avg_realized_pct": 6.51,
+      "ticker": "GE",
+      "earnings_date": "2027-01-21",
+      "implied_move": 0.071,
+      "implied_move_pct": 7.1,
+      "stock_price": 360.12,
+      "straddle_cost": 25.58,
+      "options_expiry": "2027-01-22",
+      "avg_realized_move": 0.0685,
+      "avg_realized_pct": 6.85,
       "mispricing": {
-        "ratio": 1.34,
+        "ratio": 1.04,
         "signal": "FAIR"
       },
-      "beat_rate": null,
-      "last_surprise": null
-    },
-    {
-      "ticker": "USB",
-      "earnings_date": "2027-01-15",
-      "implied_move": 0.0505,
-      "implied_move_pct": 5.05,
-      "stock_price": 53.56,
-      "straddle_cost": 2.7,
-      "options_expiry": "2027-01-15",
-      "avg_realized_move": 0.0425,
-      "avg_realized_pct": 4.25,
-      "mispricing": {
-        "ratio": 1.19,
-        "signal": "FAIR"
-      },
-      "beat_rate": null,
-      "last_surprise": null
+      "beat_rate": 1.0,
+      "last_surprise": 17.16
     },
     {
       "ticker": "AAPL",
       "earnings_date": "2027-01-28",
-      "implied_move": 0.057,
-      "implied_move_pct": 5.7,
+      "implied_move": 0.0569,
+      "implied_move_pct": 5.69,
       "stock_price": 345.67,
-      "straddle_cost": 19.7,
+      "straddle_cost": 19.67,
       "options_expiry": "2027-01-29",
       "avg_realized_move": 0.0116,
       "avg_realized_pct": 1.16,
@@ -123,15 +89,15 @@
     {
       "ticker": "GOOGL",
       "earnings_date": "2027-02-03",
-      "implied_move": 0.1199,
-      "implied_move_pct": 11.99,
+      "implied_move": 0.104,
+      "implied_move_pct": 10.4,
       "stock_price": 292.91,
-      "straddle_cost": 35.12,
-      "options_expiry": "2027-02-19",
+      "straddle_cost": 30.48,
+      "options_expiry": "2027-02-05",
       "avg_realized_move": 0.0173,
       "avg_realized_pct": 1.73,
       "mispricing": {
-        "ratio": 6.93,
+        "ratio": 6.01,
         "signal": "RICH"
       },
       "beat_rate": null,
@@ -140,15 +106,15 @@
     {
       "ticker": "AMZN",
       "earnings_date": "2027-02-04",
-      "implied_move": 0.111,
-      "implied_move_pct": 11.1,
+      "implied_move": 0.0959,
+      "implied_move_pct": 9.59,
       "stock_price": 274.21,
-      "straddle_cost": 30.42,
-      "options_expiry": "2027-02-19",
+      "straddle_cost": 26.3,
+      "options_expiry": "2027-02-05",
       "avg_realized_move": 0.0228,
       "avg_realized_pct": 2.28,
       "mispricing": {
-        "ratio": 4.87,
+        "ratio": 4.21,
         "signal": "RICH"
       },
       "beat_rate": 0.875,
@@ -157,15 +123,15 @@
     {
       "ticker": "NVDA",
       "earnings_date": "2027-02-24",
-      "implied_move": 0.1874,
-      "implied_move_pct": 18.74,
+      "implied_move": 0.189,
+      "implied_move_pct": 18.9,
       "stock_price": 141.83,
-      "straddle_cost": 26.58,
+      "straddle_cost": 26.8,
       "options_expiry": "2027-03-19",
       "avg_realized_move": 0.015,
       "avg_realized_pct": 1.5,
       "mispricing": {
-        "ratio": 12.49,
+        "ratio": 12.6,
         "signal": "RICH"
       },
       "beat_rate": 1.0,
@@ -174,15 +140,15 @@
     {
       "ticker": "META",
       "earnings_date": "2027-01-27",
-      "implied_move": 0.1005,
-      "implied_move_pct": 10.05,
+      "implied_move": 0.1007,
+      "implied_move_pct": 10.07,
       "stock_price": 736.89,
-      "straddle_cost": 74.07,
+      "straddle_cost": 74.18,
       "options_expiry": "2027-01-29",
       "avg_realized_move": 0.0102,
       "avg_realized_pct": 1.02,
       "mispricing": {
-        "ratio": 9.85,
+        "ratio": 9.87,
         "signal": "RICH"
       },
       "beat_rate": null,
@@ -191,10 +157,10 @@
     {
       "ticker": "TSLA",
       "earnings_date": "2027-01-27",
-      "implied_move": 0.1057,
-      "implied_move_pct": 10.57,
+      "implied_move": 0.1058,
+      "implied_move_pct": 10.58,
       "stock_price": 393.52,
-      "straddle_cost": 41.6,
+      "straddle_cost": 41.65,
       "options_expiry": "2027-01-29",
       "avg_realized_move": 0.0272,
       "avg_realized_pct": 2.72,
@@ -208,15 +174,15 @@
     {
       "ticker": "JPM",
       "earnings_date": "2027-01-14",
-      "implied_move": 0.054,
-      "implied_move_pct": 5.4,
+      "implied_move": 0.0535,
+      "implied_move_pct": 5.35,
       "stock_price": 311.5,
-      "straddle_cost": 16.82,
+      "straddle_cost": 16.68,
       "options_expiry": "2027-01-15",
       "avg_realized_move": 0.0291,
       "avg_realized_pct": 2.91,
       "mispricing": {
-        "ratio": 1.86,
+        "ratio": 1.84,
         "signal": "RICH"
       },
       "beat_rate": null,
@@ -228,7 +194,7 @@
       "implied_move": 0.0578,
       "implied_move_pct": 5.78,
       "stock_price": 447.41,
-      "straddle_cost": 25.85,
+      "straddle_cost": 25.88,
       "options_expiry": "2027-01-29",
       "avg_realized_move": 0.0131,
       "avg_realized_pct": 1.31,
@@ -242,15 +208,15 @@
     {
       "ticker": "XOM",
       "earnings_date": "2027-01-29",
-      "implied_move": 0.0635,
-      "implied_move_pct": 6.35,
+      "implied_move": 0.0638,
+      "implied_move_pct": 6.38,
       "stock_price": 160.16,
-      "straddle_cost": 10.17,
+      "straddle_cost": 10.22,
       "options_expiry": "2027-01-29",
       "avg_realized_move": 0.0113,
       "avg_realized_pct": 1.13,
       "mispricing": {
-        "ratio": 5.62,
+        "ratio": 5.65,
         "signal": "RICH"
       },
       "beat_rate": null,
@@ -276,10 +242,10 @@
     {
       "ticker": "WMT",
       "earnings_date": "2027-02-18",
-      "implied_move": 0.087,
-      "implied_move_pct": 8.7,
+      "implied_move": 0.0868,
+      "implied_move_pct": 8.68,
       "stock_price": 124.71,
-      "straddle_cost": 10.85,
+      "straddle_cost": 10.82,
       "options_expiry": "2027-02-19",
       "avg_realized_move": 0.0472,
       "avg_realized_pct": 4.72,
@@ -293,15 +259,15 @@
     {
       "ticker": "MA",
       "earnings_date": "2027-01-28",
-      "implied_move": 0.054,
-      "implied_move_pct": 5.4,
+      "implied_move": 0.0546,
+      "implied_move_pct": 5.46,
       "stock_price": 685.49,
-      "straddle_cost": 37.05,
+      "straddle_cost": 37.45,
       "options_expiry": "2027-01-29",
       "avg_realized_move": 0.0244,
       "avg_realized_pct": 2.44,
       "mispricing": {
-        "ratio": 2.21,
+        "ratio": 2.24,
         "signal": "RICH"
       },
       "beat_rate": null,
@@ -310,15 +276,15 @@
     {
       "ticker": "PG",
       "earnings_date": "2027-01-22",
-      "implied_move": 0.0462,
-      "implied_move_pct": 4.62,
+      "implied_move": 0.0455,
+      "implied_move_pct": 4.55,
       "stock_price": 176.49,
-      "straddle_cost": 8.15,
+      "straddle_cost": 8.02,
       "options_expiry": "2027-01-22",
       "avg_realized_move": 0.0261,
       "avg_realized_pct": 2.61,
       "mispricing": {
-        "ratio": 1.77,
+        "ratio": 1.74,
         "signal": "RICH"
       },
       "beat_rate": 1.0,
@@ -342,34 +308,17 @@
       "last_surprise": 12.46
     },
     {
-      "ticker": "MRK",
-      "earnings_date": "2027-02-02",
-      "implied_move": 0.0961,
-      "implied_move_pct": 9.61,
-      "stock_price": 138.86,
-      "straddle_cost": 13.35,
-      "options_expiry": "2027-02-19",
-      "avg_realized_move": 0.0567,
-      "avg_realized_pct": 5.67,
-      "mispricing": {
-        "ratio": 1.69,
-        "signal": "RICH"
-      },
-      "beat_rate": 1.0,
-      "last_surprise": 4.69
-    },
-    {
       "ticker": "ORCL",
       "earnings_date": "2027-03-11",
-      "implied_move": 0.2224,
-      "implied_move_pct": 22.24,
+      "implied_move": 0.2226,
+      "implied_move_pct": 22.26,
       "stock_price": 120.04,
-      "straddle_cost": 26.7,
+      "straddle_cost": 26.72,
       "options_expiry": "2027-03-19",
       "avg_realized_move": 0.0144,
       "avg_realized_pct": 1.44,
       "mispricing": {
-        "ratio": 15.44,
+        "ratio": 15.46,
         "signal": "RICH"
       },
       "beat_rate": 1.0,
@@ -378,49 +327,32 @@
     {
       "ticker": "BAC",
       "earnings_date": "2027-01-15",
-      "implied_move": 0.0606,
-      "implied_move_pct": 6.06,
+      "implied_move": 0.0599,
+      "implied_move_pct": 5.99,
       "stock_price": 47.45,
-      "straddle_cost": 2.88,
+      "straddle_cost": 2.84,
       "options_expiry": "2027-01-15",
       "avg_realized_move": 0.0262,
       "avg_realized_pct": 2.62,
       "mispricing": {
-        "ratio": 2.31,
+        "ratio": 2.29,
         "signal": "RICH"
       },
       "beat_rate": null,
       "last_surprise": null
     },
     {
-      "ticker": "ABBV",
-      "earnings_date": "2027-02-03",
-      "implied_move": 0.0888,
-      "implied_move_pct": 8.88,
-      "stock_price": 292.62,
-      "straddle_cost": 25.98,
-      "options_expiry": "2027-02-19",
-      "avg_realized_move": 0.044,
-      "avg_realized_pct": 4.4,
-      "mispricing": {
-        "ratio": 2.02,
-        "signal": "RICH"
-      },
-      "beat_rate": 0.875,
-      "last_surprise": 2.6522
-    },
-    {
       "ticker": "KO",
       "earnings_date": "2027-02-09",
-      "implied_move": 0.0644,
-      "implied_move_pct": 6.44,
+      "implied_move": 0.0643,
+      "implied_move_pct": 6.43,
       "stock_price": 94.07,
-      "straddle_cost": 6.06,
+      "straddle_cost": 6.05,
       "options_expiry": "2027-02-19",
       "avg_realized_move": 0.0197,
       "avg_realized_pct": 1.97,
       "mispricing": {
-        "ratio": 3.27,
+        "ratio": 3.26,
         "signal": "RICH"
       },
       "beat_rate": 1.0,
@@ -429,15 +361,15 @@
     {
       "ticker": "CVX",
       "earnings_date": "2027-01-29",
-      "implied_move": 0.0612,
-      "implied_move_pct": 6.12,
+      "implied_move": 0.0615,
+      "implied_move_pct": 6.15,
       "stock_price": 209.73,
-      "straddle_cost": 12.82,
+      "straddle_cost": 12.9,
       "options_expiry": "2027-01-29",
       "avg_realized_move": 0.0293,
       "avg_realized_pct": 2.93,
       "mispricing": {
-        "ratio": 2.09,
+        "ratio": 2.1,
         "signal": "RICH"
       },
       "beat_rate": null,
@@ -446,15 +378,15 @@
     {
       "ticker": "PEP",
       "earnings_date": "2027-02-10",
-      "implied_move": 0.0742,
-      "implied_move_pct": 7.42,
+      "implied_move": 0.0749,
+      "implied_move_pct": 7.49,
       "stock_price": 141.93,
-      "straddle_cost": 10.52,
+      "straddle_cost": 10.62,
       "options_expiry": "2027-02-19",
       "avg_realized_move": 0.0288,
       "avg_realized_pct": 2.88,
       "mispricing": {
-        "ratio": 2.58,
+        "ratio": 2.6,
         "signal": "RICH"
       },
       "beat_rate": 1.0,
@@ -463,15 +395,15 @@
     {
       "ticker": "COST",
       "earnings_date": "2027-03-04",
-      "implied_move": 0.082,
-      "implied_move_pct": 8.2,
+      "implied_move": 0.0819,
+      "implied_move_pct": 8.19,
       "stock_price": 1051.81,
-      "straddle_cost": 86.2,
+      "straddle_cost": 86.1,
       "options_expiry": "2027-03-19",
       "avg_realized_move": 0.0111,
       "avg_realized_pct": 1.11,
       "mispricing": {
-        "ratio": 7.39,
+        "ratio": 7.38,
         "signal": "RICH"
       },
       "beat_rate": null,
@@ -480,15 +412,15 @@
     {
       "ticker": "MCD",
       "earnings_date": "2027-02-11",
-      "implied_move": 0.0658,
-      "implied_move_pct": 6.58,
+      "implied_move": 0.0667,
+      "implied_move_pct": 6.67,
       "stock_price": 287.03,
-      "straddle_cost": 18.9,
+      "straddle_cost": 19.15,
       "options_expiry": "2027-02-19",
       "avg_realized_move": 0.0275,
       "avg_realized_pct": 2.75,
       "mispricing": {
-        "ratio": 2.39,
+        "ratio": 2.43,
         "signal": "RICH"
       },
       "beat_rate": 0.875,
@@ -497,15 +429,15 @@
     {
       "ticker": "CRM",
       "earnings_date": "2027-02-24",
-      "implied_move": 0.179,
-      "implied_move_pct": 17.9,
+      "implied_move": 0.1789,
+      "implied_move_pct": 17.89,
       "stock_price": 156.67,
-      "straddle_cost": 28.05,
+      "straddle_cost": 28.02,
       "options_expiry": "2027-03-19",
       "avg_realized_move": 0.0074,
       "avg_realized_pct": 0.74,
       "mispricing": {
-        "ratio": 24.19,
+        "ratio": 24.18,
         "signal": "RICH"
       },
       "beat_rate": null,
@@ -514,15 +446,15 @@
     {
       "ticker": "NFLX",
       "earnings_date": "2027-01-21",
-      "implied_move": 0.1071,
-      "implied_move_pct": 10.71,
+      "implied_move": 0.1067,
+      "implied_move_pct": 10.67,
       "stock_price": 65.59,
-      "straddle_cost": 7.02,
+      "straddle_cost": 7.0,
       "options_expiry": "2027-01-22",
       "avg_realized_move": 0.0132,
       "avg_realized_pct": 1.32,
       "mispricing": {
-        "ratio": 8.11,
+        "ratio": 8.08,
         "signal": "RICH"
       },
       "beat_rate": 0.75,
@@ -531,15 +463,15 @@
     {
       "ticker": "AMD",
       "earnings_date": "2027-02-02",
-      "implied_move": 0.1912,
-      "implied_move_pct": 19.12,
+      "implied_move": 0.1677,
+      "implied_move_pct": 16.77,
       "stock_price": 481.1,
-      "straddle_cost": 91.98,
-      "options_expiry": "2027-02-19",
+      "straddle_cost": 80.68,
+      "options_expiry": "2027-02-05",
       "avg_realized_move": 0.0286,
       "avg_realized_pct": 2.86,
       "mispricing": {
-        "ratio": 6.69,
+        "ratio": 5.86,
         "signal": "RICH"
       },
       "beat_rate": 0.875,
@@ -548,15 +480,15 @@
     {
       "ticker": "ADBE",
       "earnings_date": "2027-03-11",
-      "implied_move": 0.1597,
-      "implied_move_pct": 15.97,
+      "implied_move": 0.1598,
+      "implied_move_pct": 15.98,
       "stock_price": 209.3,
-      "straddle_cost": 33.42,
+      "straddle_cost": 33.45,
       "options_expiry": "2027-03-19",
       "avg_realized_move": 0.0064,
       "avg_realized_pct": 0.64,
       "mispricing": {
-        "ratio": 24.95,
+        "ratio": 24.97,
         "signal": "RICH"
       },
       "beat_rate": 0.875,
@@ -565,15 +497,15 @@
     {
       "ticker": "TXN",
       "earnings_date": "2027-01-26",
-      "implied_move": 0.1099,
-      "implied_move_pct": 10.99,
+      "implied_move": 0.1089,
+      "implied_move_pct": 10.89,
       "stock_price": 293.69,
-      "straddle_cost": 32.28,
+      "straddle_cost": 31.98,
       "options_expiry": "2027-01-29",
       "avg_realized_move": 0.0252,
       "avg_realized_pct": 2.52,
       "mispricing": {
-        "ratio": 4.36,
+        "ratio": 4.32,
         "signal": "RICH"
       },
       "beat_rate": 1.0,
@@ -582,53 +514,19 @@
     {
       "ticker": "INTC",
       "earnings_date": "2027-01-28",
-      "implied_move": 0.1691,
-      "implied_move_pct": 16.91,
+      "implied_move": 0.17,
+      "implied_move_pct": 17.0,
       "stock_price": 57.07,
-      "straddle_cost": 9.65,
+      "straddle_cost": 9.7,
       "options_expiry": "2027-01-29",
       "avg_realized_move": 0.0367,
       "avg_realized_pct": 3.67,
       "mispricing": {
-        "ratio": 4.61,
+        "ratio": 4.63,
         "signal": "RICH"
       },
       "beat_rate": 0.625,
       "last_surprise": 0.0
-    },
-    {
-      "ticker": "QCOM",
-      "earnings_date": "2027-02-03",
-      "implied_move": 0.1548,
-      "implied_move_pct": 15.48,
-      "stock_price": 164.86,
-      "straddle_cost": 25.52,
-      "options_expiry": "2027-02-19",
-      "avg_realized_move": 0.0384,
-      "avg_realized_pct": 3.84,
-      "mispricing": {
-        "ratio": 4.03,
-        "signal": "RICH"
-      },
-      "beat_rate": 1.0,
-      "last_surprise": 0.9033
-    },
-    {
-      "ticker": "AMGN",
-      "earnings_date": "2027-02-02",
-      "implied_move": 0.0939,
-      "implied_move_pct": 9.39,
-      "stock_price": 476.44,
-      "straddle_cost": 44.72,
-      "options_expiry": "2027-02-19",
-      "avg_realized_move": 0.0095,
-      "avg_realized_pct": 0.95,
-      "mispricing": {
-        "ratio": 9.88,
-        "signal": "RICH"
-      },
-      "beat_rate": 1.0,
-      "last_surprise": 4.78
     },
     {
       "ticker": "IBM",
@@ -650,15 +548,15 @@
     {
       "ticker": "CAT",
       "earnings_date": "2027-02-02",
-      "implied_move": 0.1268,
-      "implied_move_pct": 12.68,
+      "implied_move": 0.115,
+      "implied_move_pct": 11.5,
       "stock_price": 588.78,
-      "straddle_cost": 74.68,
-      "options_expiry": "2027-02-19",
+      "straddle_cost": 67.72,
+      "options_expiry": "2027-02-05",
       "avg_realized_move": 0.0261,
       "avg_realized_pct": 2.61,
       "mispricing": {
-        "ratio": 4.86,
+        "ratio": 4.41,
         "signal": "RICH"
       },
       "beat_rate": 1.0,
@@ -701,15 +599,15 @@
     {
       "ticker": "MS",
       "earnings_date": "2027-01-14",
-      "implied_move": 0.0623,
-      "implied_move_pct": 6.23,
+      "implied_move": 0.0631,
+      "implied_move_pct": 6.31,
       "stock_price": 168.66,
-      "straddle_cost": 10.5,
+      "straddle_cost": 10.65,
       "options_expiry": "2027-01-15",
       "avg_realized_move": 0.0322,
       "avg_realized_pct": 3.22,
       "mispricing": {
-        "ratio": 1.93,
+        "ratio": 1.96,
         "signal": "RICH"
       },
       "beat_rate": null,
@@ -718,15 +616,15 @@
     {
       "ticker": "BLK",
       "earnings_date": "2027-01-14",
-      "implied_move": 0.0572,
-      "implied_move_pct": 5.72,
+      "implied_move": 0.0571,
+      "implied_move_pct": 5.71,
       "stock_price": 1142.03,
-      "straddle_cost": 65.3,
+      "straddle_cost": 65.2,
       "options_expiry": "2027-01-15",
       "avg_realized_move": 0.0294,
       "avg_realized_pct": 2.94,
       "mispricing": {
-        "ratio": 1.95,
+        "ratio": 1.94,
         "signal": "RICH"
       },
       "beat_rate": null,
@@ -752,15 +650,15 @@
     {
       "ticker": "AXP",
       "earnings_date": "2027-01-29",
-      "implied_move": 0.0686,
-      "implied_move_pct": 6.86,
+      "implied_move": 0.0682,
+      "implied_move_pct": 6.82,
       "stock_price": 306.66,
-      "straddle_cost": 21.05,
+      "straddle_cost": 20.92,
       "options_expiry": "2027-01-29",
       "avg_realized_move": 0.0198,
       "avg_realized_pct": 1.98,
       "mispricing": {
-        "ratio": 3.46,
+        "ratio": 3.44,
         "signal": "RICH"
       },
       "beat_rate": 1.0,
@@ -769,15 +667,15 @@
     {
       "ticker": "SBUX",
       "earnings_date": "2027-01-27",
-      "implied_move": 0.0741,
-      "implied_move_pct": 7.41,
+      "implied_move": 0.0773,
+      "implied_move_pct": 7.73,
       "stock_price": 106.66,
-      "straddle_cost": 7.9,
+      "straddle_cost": 8.25,
       "options_expiry": "2027-01-29",
       "avg_realized_move": 0.0064,
       "avg_realized_pct": 0.64,
       "mispricing": {
-        "ratio": 11.58,
+        "ratio": 12.08,
         "signal": "RICH"
       },
       "beat_rate": 0.875,
@@ -801,17 +699,34 @@
       "last_surprise": null
     },
     {
+      "ticker": "ISRG",
+      "earnings_date": "2027-01-21",
+      "implied_move": 0.0824,
+      "implied_move_pct": 8.24,
+      "stock_price": 438.28,
+      "straddle_cost": 36.1,
+      "options_expiry": "2027-01-22",
+      "avg_realized_move": 0.0137,
+      "avg_realized_pct": 1.37,
+      "mispricing": {
+        "ratio": 6.01,
+        "signal": "RICH"
+      },
+      "beat_rate": 0.875,
+      "last_surprise": 3.38
+    },
+    {
       "ticker": "PLD",
       "earnings_date": "2027-01-21",
-      "implied_move": 0.0737,
-      "implied_move_pct": 7.37,
+      "implied_move": 0.0729,
+      "implied_move_pct": 7.29,
       "stock_price": 133.04,
-      "straddle_cost": 9.8,
+      "straddle_cost": 9.7,
       "options_expiry": "2027-02-19",
       "avg_realized_move": 0.0374,
       "avg_realized_pct": 3.74,
       "mispricing": {
-        "ratio": 1.97,
+        "ratio": 1.95,
         "signal": "RICH"
       },
       "beat_rate": null,
@@ -820,10 +735,10 @@
     {
       "ticker": "DE",
       "earnings_date": "2027-02-11",
-      "implied_move": 0.0997,
-      "implied_move_pct": 9.97,
+      "implied_move": 0.0995,
+      "implied_move_pct": 9.95,
       "stock_price": 641.24,
-      "straddle_cost": 63.9,
+      "straddle_cost": 63.8,
       "options_expiry": "2027-02-19",
       "avg_realized_move": 0.05,
       "avg_realized_pct": 5.0,
@@ -837,15 +752,15 @@
     {
       "ticker": "CI",
       "earnings_date": "2027-02-04",
-      "implied_move": 0.0992,
-      "implied_move_pct": 9.92,
+      "implied_move": 0.0977,
+      "implied_move_pct": 9.77,
       "stock_price": 264.71,
-      "straddle_cost": 26.25,
+      "straddle_cost": 25.85,
       "options_expiry": "2027-02-19",
       "avg_realized_move": 0.0301,
       "avg_realized_pct": 3.01,
       "mispricing": {
-        "ratio": 3.3,
+        "ratio": 3.25,
         "signal": "RICH"
       },
       "beat_rate": 1.0,
@@ -854,49 +769,49 @@
     {
       "ticker": "SYK",
       "earnings_date": "2027-01-28",
-      "implied_move": 0.1008,
-      "implied_move_pct": 10.08,
+      "implied_move": 0.098,
+      "implied_move_pct": 9.8,
       "stock_price": 298.98,
-      "straddle_cost": 30.15,
+      "straddle_cost": 29.3,
       "options_expiry": "2027-02-19",
       "avg_realized_move": 0.0074,
       "avg_realized_pct": 0.74,
       "mispricing": {
-        "ratio": 13.62,
+        "ratio": 13.24,
         "signal": "RICH"
       },
       "beat_rate": null,
       "last_surprise": null
     },
     {
-      "ticker": "MDLZ",
-      "earnings_date": "2027-02-02",
-      "implied_move": 0.07,
-      "implied_move_pct": 7.0,
-      "stock_price": 63.89,
-      "straddle_cost": 4.47,
+      "ticker": "ADI",
+      "earnings_date": "2027-02-17",
+      "implied_move": 0.1319,
+      "implied_move_pct": 13.19,
+      "stock_price": 359.32,
+      "straddle_cost": 47.4,
       "options_expiry": "2027-02-19",
-      "avg_realized_move": 0.0093,
-      "avg_realized_pct": 0.93,
+      "avg_realized_move": 0.0581,
+      "avg_realized_pct": 5.81,
       "mispricing": {
-        "ratio": 7.53,
+        "ratio": 2.27,
         "signal": "RICH"
       },
-      "beat_rate": null,
-      "last_surprise": null
+      "beat_rate": 1.0,
+      "last_surprise": 2.3112
     },
     {
       "ticker": "TJX",
       "earnings_date": "2027-02-24",
-      "implied_move": 0.1017,
-      "implied_move_pct": 10.17,
+      "implied_move": 0.1014,
+      "implied_move_pct": 10.14,
       "stock_price": 139.58,
-      "straddle_cost": 14.2,
+      "straddle_cost": 14.15,
       "options_expiry": "2027-03-19",
       "avg_realized_move": 0.0289,
       "avg_realized_pct": 2.89,
       "mispricing": {
-        "ratio": 3.52,
+        "ratio": 3.51,
         "signal": "RICH"
       },
       "beat_rate": null,
@@ -905,49 +820,32 @@
     {
       "ticker": "C",
       "earnings_date": "2027-01-14",
-      "implied_move": 0.0642,
-      "implied_move_pct": 6.42,
+      "implied_move": 0.0599,
+      "implied_move_pct": 5.99,
       "stock_price": 112.22,
-      "straddle_cost": 7.21,
+      "straddle_cost": 6.72,
       "options_expiry": "2027-01-15",
       "avg_realized_move": 0.0379,
       "avg_realized_pct": 3.79,
       "mispricing": {
-        "ratio": 1.69,
+        "ratio": 1.58,
         "signal": "RICH"
       },
       "beat_rate": null,
       "last_surprise": null
     },
     {
-      "ticker": "CME",
-      "earnings_date": "2027-02-03",
-      "implied_move": 0.0744,
-      "implied_move_pct": 7.44,
-      "stock_price": 321.96,
-      "straddle_cost": 23.95,
-      "options_expiry": "2027-02-19",
-      "avg_realized_move": 0.0126,
-      "avg_realized_pct": 1.26,
-      "mispricing": {
-        "ratio": 5.9,
-        "signal": "RICH"
-      },
-      "beat_rate": 1.0,
-      "last_surprise": 79.02
-    },
-    {
       "ticker": "EOG",
       "earnings_date": "2027-02-23",
-      "implied_move": 0.1093,
-      "implied_move_pct": 10.93,
+      "implied_move": 0.11,
+      "implied_move_pct": 11.0,
       "stock_price": 147.72,
-      "straddle_cost": 16.15,
+      "straddle_cost": 16.25,
       "options_expiry": "2027-03-19",
       "avg_realized_move": 0.0133,
       "avg_realized_pct": 1.33,
       "mispricing": {
-        "ratio": 8.22,
+        "ratio": 8.27,
         "signal": "RICH"
       },
       "beat_rate": 1.0,
@@ -956,32 +854,49 @@
     {
       "ticker": "SO",
       "earnings_date": "2027-02-25",
-      "implied_move": 0.0681,
-      "implied_move_pct": 6.81,
+      "implied_move": 0.0744,
+      "implied_move_pct": 7.44,
       "stock_price": 94.38,
-      "straddle_cost": 6.42,
+      "straddle_cost": 7.02,
       "options_expiry": "2027-03-19",
       "avg_realized_move": 0.0218,
       "avg_realized_pct": 2.18,
       "mispricing": {
-        "ratio": 3.12,
+        "ratio": 3.41,
         "signal": "RICH"
       },
       "beat_rate": 1.0,
       "last_surprise": 0.765
     },
     {
+      "ticker": "DUK",
+      "earnings_date": "2027-02-09",
+      "implied_move": 0.0592,
+      "implied_move_pct": 5.92,
+      "stock_price": 129.14,
+      "straddle_cost": 7.65,
+      "options_expiry": "2027-02-19",
+      "avg_realized_move": 0.0196,
+      "avg_realized_pct": 1.96,
+      "mispricing": {
+        "ratio": 3.02,
+        "signal": "RICH"
+      },
+      "beat_rate": 1.0,
+      "last_surprise": 1.0728
+    },
+    {
       "ticker": "ZTS",
       "earnings_date": "2027-02-11",
-      "implied_move": 0.1239,
-      "implied_move_pct": 12.39,
+      "implied_move": 0.1227,
+      "implied_move_pct": 12.27,
       "stock_price": 84.35,
-      "straddle_cost": 10.45,
+      "straddle_cost": 10.35,
       "options_expiry": "2027-02-19",
       "avg_realized_move": 0.0501,
       "avg_realized_pct": 5.01,
       "mispricing": {
-        "ratio": 2.47,
+        "ratio": 2.45,
         "signal": "RICH"
       },
       "beat_rate": null,
@@ -990,15 +905,15 @@
     {
       "ticker": "BSX",
       "earnings_date": "2027-02-10",
-      "implied_move": 0.1275,
-      "implied_move_pct": 12.75,
+      "implied_move": 0.127,
+      "implied_move_pct": 12.7,
       "stock_price": 47.05,
-      "straddle_cost": 6.0,
+      "straddle_cost": 5.98,
       "options_expiry": "2027-02-19",
       "avg_realized_move": 0.0179,
       "avg_realized_pct": 1.79,
       "mispricing": {
-        "ratio": 7.12,
+        "ratio": 7.09,
         "signal": "RICH"
       },
       "beat_rate": 0.75,
@@ -1007,15 +922,49 @@
     {
       "ticker": "HCA",
       "earnings_date": "2027-01-26",
-      "implied_move": 0.105,
-      "implied_move_pct": 10.5,
+      "implied_move": 0.1043,
+      "implied_move_pct": 10.43,
       "stock_price": 515.47,
-      "straddle_cost": 54.1,
+      "straddle_cost": 53.75,
       "options_expiry": "2027-02-19",
       "avg_realized_move": 0.0528,
       "avg_realized_pct": 5.28,
       "mispricing": {
-        "ratio": 1.99,
+        "ratio": 1.98,
+        "signal": "RICH"
+      },
+      "beat_rate": null,
+      "last_surprise": null
+    },
+    {
+      "ticker": "REGN",
+      "earnings_date": "2027-01-29",
+      "implied_move": 0.0878,
+      "implied_move_pct": 8.78,
+      "stock_price": 1049.51,
+      "straddle_cost": 92.1,
+      "options_expiry": "2027-01-29",
+      "avg_realized_move": 0.0546,
+      "avg_realized_pct": 5.46,
+      "mispricing": {
+        "ratio": 1.61,
+        "signal": "RICH"
+      },
+      "beat_rate": 1.0,
+      "last_surprise": 0.88
+    },
+    {
+      "ticker": "VRTX",
+      "earnings_date": "2027-02-11",
+      "implied_move": 0.1082,
+      "implied_move_pct": 10.82,
+      "stock_price": 525.41,
+      "straddle_cost": 56.85,
+      "options_expiry": "2027-02-19",
+      "avg_realized_move": 0.0068,
+      "avg_realized_pct": 0.68,
+      "mispricing": {
+        "ratio": 15.91,
         "signal": "RICH"
       },
       "beat_rate": null,
@@ -1075,15 +1024,15 @@
     {
       "ticker": "LRCX",
       "earnings_date": "2027-01-27",
-      "implied_move": 0.1657,
-      "implied_move_pct": 16.57,
+      "implied_move": 0.166,
+      "implied_move_pct": 16.6,
       "stock_price": 179.05,
-      "straddle_cost": 29.67,
+      "straddle_cost": 29.72,
       "options_expiry": "2027-01-29",
       "avg_realized_move": 0.0348,
       "avg_realized_pct": 3.48,
       "mispricing": {
-        "ratio": 4.76,
+        "ratio": 4.77,
         "signal": "RICH"
       },
       "beat_rate": 1.0,
@@ -1092,15 +1041,15 @@
     {
       "ticker": "MU",
       "earnings_date": "2027-03-24",
-      "implied_move": 0.2441,
-      "implied_move_pct": 24.41,
+      "implied_move": 0.2466,
+      "implied_move_pct": 24.66,
       "stock_price": 760.19,
-      "straddle_cost": 185.55,
+      "straddle_cost": 187.45,
       "options_expiry": "2027-04-16",
       "avg_realized_move": 0.0171,
       "avg_realized_pct": 1.71,
       "mispricing": {
-        "ratio": 14.27,
+        "ratio": 14.42,
         "signal": "RICH"
       },
       "beat_rate": null,
@@ -1143,19 +1092,61 @@
     {
       "ticker": "FTNT",
       "earnings_date": "2027-02-04",
-      "implied_move": 0.1891,
-      "implied_move_pct": 18.91,
+      "implied_move": 0.1646,
+      "implied_move_pct": 16.46,
       "stock_price": 202.14,
-      "straddle_cost": 38.22,
-      "options_expiry": "2027-02-19",
+      "straddle_cost": 33.28,
+      "options_expiry": "2027-02-05",
       "avg_realized_move": 0.0124,
       "avg_realized_pct": 1.24,
       "mispricing": {
-        "ratio": 15.25,
+        "ratio": 13.27,
         "signal": "RICH"
       },
       "beat_rate": 0.75,
       "last_surprise": 0.6453
+    },
+    {
+      "ticker": "LLY",
+      "earnings_date": "2027-02-03",
+      "implied_move": null,
+      "implied_move_pct": null,
+      "stock_price": null,
+      "straddle_cost": null,
+      "options_expiry": null,
+      "avg_realized_move": 0.0769,
+      "avg_realized_pct": 7.69,
+      "mispricing": null,
+      "beat_rate": 1.0,
+      "last_surprise": 6.6704
+    },
+    {
+      "ticker": "MRK",
+      "earnings_date": "2027-02-02",
+      "implied_move": null,
+      "implied_move_pct": null,
+      "stock_price": null,
+      "straddle_cost": null,
+      "options_expiry": null,
+      "avg_realized_move": 0.0567,
+      "avg_realized_pct": 5.67,
+      "mispricing": null,
+      "beat_rate": 1.0,
+      "last_surprise": 4.69
+    },
+    {
+      "ticker": "ABBV",
+      "earnings_date": "2027-02-03",
+      "implied_move": null,
+      "implied_move_pct": null,
+      "stock_price": null,
+      "straddle_cost": null,
+      "options_expiry": null,
+      "avg_realized_move": 0.044,
+      "avg_realized_pct": 4.4,
+      "mispricing": null,
+      "beat_rate": 0.875,
+      "last_surprise": 2.6522
     },
     {
       "ticker": "TMO",
@@ -1181,6 +1172,20 @@
       "options_expiry": null,
       "avg_realized_move": 0.0162,
       "avg_realized_pct": 1.62,
+      "mispricing": null,
+      "beat_rate": null,
+      "last_surprise": null
+    },
+    {
+      "ticker": "PM",
+      "earnings_date": "2027-02-04",
+      "implied_move": null,
+      "implied_move_pct": null,
+      "stock_price": null,
+      "straddle_cost": null,
+      "options_expiry": null,
+      "avg_realized_move": 0.0651,
+      "avg_realized_pct": 6.51,
       "mispricing": null,
       "beat_rate": null,
       "last_surprise": null
@@ -1214,6 +1219,20 @@
       "last_surprise": null
     },
     {
+      "ticker": "QCOM",
+      "earnings_date": "2027-02-03",
+      "implied_move": null,
+      "implied_move_pct": null,
+      "stock_price": null,
+      "straddle_cost": null,
+      "options_expiry": null,
+      "avg_realized_move": 0.0384,
+      "avg_realized_pct": 3.84,
+      "mispricing": null,
+      "beat_rate": 1.0,
+      "last_surprise": 0.9033
+    },
+    {
       "ticker": "HON",
       "earnings_date": "2027-01-28",
       "implied_move": null,
@@ -1228,88 +1247,60 @@
       "last_surprise": null
     },
     {
-      "ticker": "GE",
-      "earnings_date": "2027-01-21",
+      "ticker": "AMGN",
+      "earnings_date": "2027-02-02",
       "implied_move": null,
       "implied_move_pct": null,
       "stock_price": null,
       "straddle_cost": null,
       "options_expiry": null,
-      "avg_realized_move": 0.0685,
-      "avg_realized_pct": 6.85,
+      "avg_realized_move": 0.0095,
+      "avg_realized_pct": 0.95,
       "mispricing": null,
       "beat_rate": 1.0,
-      "last_surprise": 17.16
+      "last_surprise": 4.78
     },
     {
-      "ticker": "ISRG",
-      "earnings_date": "2027-01-21",
+      "ticker": "MDLZ",
+      "earnings_date": "2027-02-02",
       "implied_move": null,
       "implied_move_pct": null,
       "stock_price": null,
       "straddle_cost": null,
       "options_expiry": null,
-      "avg_realized_move": 0.0137,
-      "avg_realized_pct": 1.37,
-      "mispricing": null,
-      "beat_rate": 0.875,
-      "last_surprise": 3.38
-    },
-    {
-      "ticker": "ADI",
-      "earnings_date": "2027-02-17",
-      "implied_move": null,
-      "implied_move_pct": null,
-      "stock_price": null,
-      "straddle_cost": null,
-      "options_expiry": null,
-      "avg_realized_move": 0.0581,
-      "avg_realized_pct": 5.81,
-      "mispricing": null,
-      "beat_rate": 1.0,
-      "last_surprise": 2.3112
-    },
-    {
-      "ticker": "DUK",
-      "earnings_date": "2027-02-09",
-      "implied_move": null,
-      "implied_move_pct": null,
-      "stock_price": null,
-      "straddle_cost": null,
-      "options_expiry": null,
-      "avg_realized_move": 0.0196,
-      "avg_realized_pct": 1.96,
-      "mispricing": null,
-      "beat_rate": 1.0,
-      "last_surprise": 1.0728
-    },
-    {
-      "ticker": "REGN",
-      "earnings_date": "2027-01-29",
-      "implied_move": null,
-      "implied_move_pct": null,
-      "stock_price": null,
-      "straddle_cost": null,
-      "options_expiry": null,
-      "avg_realized_move": 0.0546,
-      "avg_realized_pct": 5.46,
-      "mispricing": null,
-      "beat_rate": 1.0,
-      "last_surprise": 0.88
-    },
-    {
-      "ticker": "VRTX",
-      "earnings_date": "2027-02-11",
-      "implied_move": null,
-      "implied_move_pct": null,
-      "stock_price": null,
-      "straddle_cost": null,
-      "options_expiry": null,
-      "avg_realized_move": 0.0068,
-      "avg_realized_pct": 0.68,
+      "avg_realized_move": 0.0093,
+      "avg_realized_pct": 0.93,
       "mispricing": null,
       "beat_rate": null,
       "last_surprise": null
+    },
+    {
+      "ticker": "USB",
+      "earnings_date": "2027-01-15",
+      "implied_move": null,
+      "implied_move_pct": null,
+      "stock_price": null,
+      "straddle_cost": null,
+      "options_expiry": null,
+      "avg_realized_move": 0.0425,
+      "avg_realized_pct": 4.25,
+      "mispricing": null,
+      "beat_rate": null,
+      "last_surprise": null
+    },
+    {
+      "ticker": "CME",
+      "earnings_date": "2027-02-03",
+      "implied_move": null,
+      "implied_move_pct": null,
+      "stock_price": null,
+      "straddle_cost": null,
+      "options_expiry": null,
+      "avg_realized_move": 0.0126,
+      "avg_realized_pct": 1.26,
+      "mispricing": null,
+      "beat_rate": 1.0,
+      "last_surprise": 79.02
     }
   ]
 }
